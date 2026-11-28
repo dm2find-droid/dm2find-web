@@ -1,0 +1,324 @@
+---
+// dm2find.ai/onboard
+//   ?invite=<code>  register a new destination (invitation from DM2find, used once)
+//   ?c=<code>       the onboarding checklist of a registered destination (same code as the /connect pages)
+import ConnectLayout from '../layouts/ConnectLayout.astro';
+import { LANGUAGES } from '../lib/onboard';
+---
+<ConnectLayout title="Set up your AI Travel Concierge" description="Register your destination with the DM2find AI Travel Concierge.">
+  <h1 id="title">Set up your AI Travel Concierge</h1>
+  <p class="lead" id="lead">Loading…</p>
+  <div id="status" class="status" hidden></div>
+
+  <!-- 1. Register (with an invitation) -->
+  <form id="create" class="card" hidden novalidate>
+    <h2>Your destination</h2>
+
+    <label for="f-name">Organisation name</label>
+    <input id="f-name" type="text" maxlength="120" placeholder="Office de Tourisme du Lac d'Annecy" required />
+
+    <label for="f-country">Country</label>
+    <select id="f-country" required></select>
+
+    <label for="f-q">City or area</label>
+    <div class="row">
+      <input id="f-q" type="text" maxlength="120" placeholder="Annecy" />
+      <button id="f-search" type="button" class="secondary">Find</button>
+    </div>
+    <div id="places" class="places" role="radiogroup" aria-label="Choose your place" hidden></div>
+    <p id="chosen" class="hint" hidden></p>
+
+    <label for="f-brand">Name visitors see</label>
+    <input id="f-brand" type="text" maxlength="80" placeholder="Annecy" />
+    <p class="hint">The concierge introduces itself with this name, for example "Welcome to Annecy".</p>
+
+    <label for="f-level">Your area is a</label>
+    <select id="f-level">
+      <option value="city">city or town (area around a point)</option>
+      <option value="province">département / province</option>
+      <option value="region">region</option>
+      <option value="country">country</option>
+    </select>
+    <div id="radius-row">
+      <label for="f-radius">Radius around the centre (km)</label>
+      <input id="f-radius" type="number" min="1" max="300" value="20" />
+    </div>
+
+    <label for="f-main">Main language of your visitors</label>
+    <select id="f-main">
+      {LANGUAGES.map(([code, name]) => <option value={code}>{name}</option>)}
+    </select>
+    <fieldset class="langs">
+      <legend>Other languages the concierge should speak</legend>
+      {LANGUAGES.map(([code, name]) => (
+        <label class="check"><input type="checkbox" name="lang" value={code} /> {name}</label>
+      ))}
+    </fieldset>
+
+    <label for="f-website">Website</label>
+    <input id="f-website" type="text" inputmode="url" maxlength="200" placeholder="https://www.example.org" />
+
+    <label for="f-email">Contact email</label>
+    <input id="f-email" type="text" inputmode="email" maxlength="120" placeholder="you@example.org" />
+
+    <details id="advanced">
+      <summary>Advanced</summary>
+      <label for="f-slug">Short name for links (optional)</label>
+      <input id="f-slug" type="text" maxlength="50" placeholder="annecy" />
+      <p class="hint">Lowercase letters, digits and dashes; may not start with "t".</p>
+      <label for="f-tz">Time zone (only when asked)</label>
+      <input id="f-tz" type="text" maxlength="60" placeholder="Indian/Reunion" />
+    </details>
+
+    <button id="submit" type="submit">Register destination</button>
+  </form>
+
+  <!-- 2. Checklist (with a connect code) -->
+  <section id="checklist" hidden>
+    <div class="card">
+      <h2>Getting started</h2>
+      <ol id="setup" class="steps"></ol>
+    </div>
+    <div class="card">
+      <h2>Channels</h2>
+      <p id="channels-note" class="hint"></p>
+      <ul id="channels" class="steps"></ul>
+    </div>
+    <p class="hint">Keep this page's link: it is your access to the onboarding and the channel connections.</p>
+  </section>
+</ConnectLayout>
+
+<style is:global>
+  /* global (prefixed with the page's own ids): the checklist and the place list are built by the script */
+  #create select, #create input[type=number] { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--bg); color: var(--text); font: inherit; }
+  #create input[type=text] { font-family: inherit; font-size: 1rem; }
+  #create .row { display: flex; gap: 8px; }
+  #create .row input { flex: 1; min-width: 0; }
+  #create .row button { margin-top: 0; }
+  #create button.secondary { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
+  #create .hint, #checklist .hint, #channels-note { color: var(--muted); font-size: .9rem; margin: 6px 0 0; }
+  #places { display: grid; gap: 6px; margin-top: 10px; }
+  #places label { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; margin: 0; padding: 8px 10px;
+    border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  #places input { margin-top: 4px; }
+  #create .langs { border: 0; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 4px 12px; }
+  #create .langs legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+  #create label.check { display: flex; gap: 6px; align-items: center; font-weight: 400; margin: 0; }
+  #create details { margin-top: 16px; }
+  #create summary { cursor: pointer; color: var(--muted); }
+  #checklist .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  #checklist .steps li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; }
+  #checklist .mark { width: 24px; height: 24px; border-radius: 999px; display: grid; place-items: center; font-size: 13px;
+    border: 1px solid var(--line); color: var(--muted); }
+  #checklist li[data-state=done] .mark { background: var(--ok); border-color: var(--ok); color: #fff; }
+  #checklist li[data-state=open] .mark { border-color: var(--accent); color: var(--accent); }
+  #checklist .what strong, #checklist .what span, #checklist .what a { display: block; }
+  #checklist .what span { color: var(--muted); font-size: .92rem; }
+  #checklist .what .warn { color: var(--err); }
+  #checklist .what a { color: var(--accent); font-weight: 600; font-size: .92rem; }
+  #checklist .card + .card { margin-top: 16px; }
+</style>
+
+<script>
+  import { readCode, callOnboard, languageList, STEP_TEXT, safeConnectLink, dataSummary, type Place, type Step } from '../lib/onboard';
+  import { setStatus } from '../lib/connect';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const status = $('status');
+  const lead = $('lead');
+  const invite = readCode('invite');
+  const code = readCode('c');
+
+  // ── checklist ──────────────────────────────────────────────────────────────
+  function stepItem(s: Step, live: boolean): HTMLLIElement {
+    const t = STEP_TEXT[s.key] ?? { title: s.key, todo: '', group: 'setup' as const };
+    const li = document.createElement('li');
+    li.dataset.state = s.done ? 'done' : s.locked ? 'locked' : 'open';
+    const mark = document.createElement('span');
+    mark.className = 'mark';
+    mark.textContent = s.done ? '✓' : s.locked ? '·' : '→';
+    mark.setAttribute('aria-hidden', 'true');
+    const what = document.createElement('div');
+    what.className = 'what';
+    const title = document.createElement('strong');
+    title.textContent = t.title;
+    what.append(title);
+    const line = (text: string, cls = '') => {
+      const sp = document.createElement('span');
+      sp.textContent = text;
+      if (cls) sp.className = cls;
+      what.append(sp);
+    };
+    if (s.key === 'destination' && typeof s.detail === 'string') line(s.detail);
+    if (s.key === 'data') {
+      const d = dataSummary(s.detail);
+      line(d.text);
+      d.warnings.forEach((w) => line(w, 'warn'));
+      if (!s.done) line(t.todo);
+    } else if (!s.done && s.key !== 'destination') {
+      const link = safeConnectLink(s.link);
+      if (t.group === 'channel' && s.locked) line(live ? t.todo : 'Available once your concierge is live.');
+      else if (link) {
+        const a = document.createElement('a');
+        a.href = link;
+        a.textContent = `${t.todo} Connect →`;
+        what.append(a);
+      } else line(t.todo);
+    }
+    li.append(mark, what);
+    return li;
+  }
+
+  async function showChecklist(c: string) {
+    lead.textContent = 'Loading your checklist…';
+    const r = await callOnboard({ action: 'status', c });
+    if (!r.success) {
+      lead.textContent = '';
+      setStatus(status, 'error', r.message ?? 'This link is invalid or has expired.', 'Ask DM2find for a new link: sales@dm2find.ai');
+      return;
+    }
+    const steps = (Array.isArray(r.steps) ? r.steps : []) as Step[];
+    const live = String(r.status) === 'live';
+    $('title').textContent = String(r.name ?? 'Your destination');
+    lead.textContent = live
+      ? 'Your concierge is live. Connect the channels your visitors use.'
+      : 'Your destination is registered. This is what happens next.';
+    $('channels-note').textContent = live ? '' : 'You can connect channels once your concierge is live. We will let you know.';
+    const setup = $('setup'), channels = $('channels');
+    setup.replaceChildren(); channels.replaceChildren();
+    for (const s of steps) {
+      const group = STEP_TEXT[s.key]?.group ?? 'setup';
+      (group === 'channel' ? channels : setup).append(stepItem(s, live));
+    }
+    $('checklist').hidden = false;
+  }
+
+  // ── registration ───────────────────────────────────────────────────────────
+  let chosen: Place | null = null;
+
+  function choosePlace(p: Place) {
+    chosen = p;
+    const brand = $<HTMLInputElement>('f-brand');
+    if (!brand.value.trim()) brand.value = p.cityname;
+    const c = $('chosen');
+    c.textContent = `Chosen: ${p.label} (${p.latitude}, ${p.longitude})`;
+    c.hidden = false;
+  }
+
+  async function searchPlaces() {
+    const q = $<HTMLInputElement>('f-q').value.trim();
+    const iso = $<HTMLSelectElement>('f-country').value;
+    const box = $('places');
+    if (q.length < 2) { setStatus(status, 'error', 'Type the name of your city or area first.'); return; }
+    status.hidden = true;
+    const btn = $<HTMLButtonElement>('f-search');
+    btn.disabled = true;
+    const r = await callOnboard({ action: 'geocode', invite, q, iso });
+    btn.disabled = false;
+    box.replaceChildren();
+    chosen = null;
+    $('chosen').hidden = true;
+    const places = (Array.isArray(r.places) ? r.places : []) as Place[];
+    if (!r.success) { setStatus(status, 'error', r.message ?? 'The search failed. Try again.'); return; }
+    if (!places.length) { setStatus(status, 'error', 'No place found. Try another spelling or a nearby town.'); box.hidden = true; return; }
+    places.forEach((p, i) => {
+      const label = document.createElement('label');
+      const radio = document.createElement('input');
+      radio.type = 'radio';
+      radio.name = 'place';
+      radio.value = String(i);
+      radio.addEventListener('change', () => choosePlace(p));
+      const text = document.createElement('span');
+      text.textContent = p.label;
+      label.append(radio, text);
+      box.append(label);
+    });
+    box.hidden = false;
+    if (places.length === 1) {
+      (box.querySelector('input') as HTMLInputElement).checked = true;
+      choosePlace(places[0]);
+    }
+  }
+
+  async function submit(ev: Event) {
+    ev.preventDefault();
+    const v = (id: string) => $<HTMLInputElement>(id).value.trim();
+    const name = v('f-name');
+    if (!name) { setStatus(status, 'error', 'Please fill in the organisation name.'); return; }
+    if (!chosen) { setStatus(status, 'error', 'Find your city or area and choose it from the list.'); return; }
+    const level = $<HTMLSelectElement>('f-level').value;
+    const main = $<HTMLSelectElement>('f-main').value;
+    const others = [...document.querySelectorAll<HTMLInputElement>('input[name=lang]:checked')].map((x) => x.value);
+    const email = v('f-email');
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setStatus(status, 'error', 'The contact email does not look right.'); return; }
+    const destination: Record<string, unknown> = {
+      name,
+      brand_name: v('f-brand') || chosen.cityname,
+      cityname: chosen.cityname,
+      iso: $<HTMLSelectElement>('f-country').value,
+      latitude: chosen.latitude,
+      longitude: chosen.longitude,
+      tenant_level: level,
+      languages: languageList(main, others),
+    };
+    if (level === 'city') destination.radius_km = Math.min(300, Math.max(1, Number(v('f-radius')) || 20));
+    if (chosen.department) destination.department = chosen.department;
+    if (chosen.state_province) destination.state_province = chosen.state_province;
+    if (v('f-website')) destination.website = v('f-website');
+    if (email) destination.email = email;
+    if (v('f-slug')) destination.slug = v('f-slug').toLowerCase();
+    if (v('f-tz')) destination.timezone = v('f-tz');
+
+    const btn = $<HTMLButtonElement>('submit');
+    btn.disabled = true;
+    setStatus(status, 'busy', 'Registering your destination…', 'This takes a few seconds: we also check the tourism data for your area.');
+    const r = await callOnboard({ action: 'create', invite, destination });
+    if (r.success && typeof r.connect_code === 'string' && /^[a-f0-9]{32}$/.test(r.connect_code)) {
+      location.href = `/onboard?c=${r.connect_code}`;
+      return;
+    }
+    btn.disabled = false;
+    const msg = r.message ?? 'Registration failed.';
+    setStatus(status, 'error', msg);
+    if (/timezone/i.test(msg)) { ($('advanced') as HTMLDetailsElement).open = true; $('f-tz').focus(); }
+    else if (/slug/i.test(msg)) { ($('advanced') as HTMLDetailsElement).open = true; $('f-slug').focus(); }
+  }
+
+  async function showRegistration(inv: string) {
+    lead.textContent = 'Checking your invitation…';
+    const r = await callOnboard({ action: 'invite', invite: inv });
+    if (!r.success) {
+      lead.textContent = '';
+      setStatus(status, 'error', r.message ?? 'This invitation link is invalid.', 'Questions? sales@dm2find.ai');
+      return;
+    }
+    const sel = $<HTMLSelectElement>('f-country');
+    const names = new Intl.DisplayNames(['en'], { type: 'region' });
+    const countries = (Array.isArray(r.countries) ? r.countries : []) as { iso: string }[];
+    countries
+      .map((c) => ({ iso: c.iso, name: names.of(c.iso) ?? c.iso }))
+      .sort((a, b) => a.name.localeCompare(b.name))
+      .forEach((c) => sel.append(new Option(c.name, c.iso)));
+    if (typeof r.iso === 'string' && r.iso) {
+      if (![...sel.options].some((o) => o.value === r.iso)) sel.append(new Option(r.iso, r.iso as string));
+      sel.value = r.iso as string;
+      sel.disabled = true;
+    }
+    lead.textContent = 'Tell us about your destination. You can change everything later with DM2find.';
+    $('create').hidden = false;
+    $('f-search').addEventListener('click', searchPlaces);
+    $<HTMLInputElement>('f-q').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); searchPlaces(); } });
+    $<HTMLSelectElement>('f-level').addEventListener('change', (e) => {
+      $('radius-row').hidden = (e.target as HTMLSelectElement).value !== 'city';
+    });
+    $('create').addEventListener('submit', submit);
+  }
+
+  if (code) showChecklist(code);
+  else if (invite) showRegistration(invite);
+  else {
+    lead.textContent = '';
+    setStatus(status, 'error', 'This page needs the link DM2find sent you.', 'Questions? sales@dm2find.ai');
+  }
+</script>
