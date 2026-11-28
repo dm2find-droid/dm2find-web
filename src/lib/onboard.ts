@@ -50,9 +50,21 @@ export interface Step {
   key: string;
   done: boolean;
   locked?: boolean;
+  /** false: a channel the destination did not choose (shown under "More channels") */
+  wanted?: boolean;
   link?: string;
   detail?: unknown;
 }
+
+/** Channels a destination can choose at registration (keys as in tenants.onboarding_channels). */
+export const CHANNEL_CHOICES: { group: string; items: [string, string][] }[] = [
+  { group: 'On your website', items: [['webchat', 'Chat on your website'], ['voice_web', 'Voice on your website']] },
+  { group: 'Messaging apps', items: [
+    ['whatsapp', 'WhatsApp'], ['whatsapp_voice', 'WhatsApp calls (voice)'], ['facebook', 'Facebook Messenger'],
+    ['instagram', 'Instagram Direct'], ['telegram', 'Telegram'], ['line', 'LINE'], ['kakao', 'KakaoTalk'],
+    ['naver', 'Naver TalkTalk'], ['viber', 'Viber'], ['wechat', 'WeChat'], ['zalo', 'Zalo']] },
+];
+export const CHANNEL_KEYS = CHANNEL_CHOICES.flatMap((g) => g.items.map(([k]) => k));
 
 export const LANGUAGES: [string, string][] = [
   ['fr', 'French'], ['en', 'English'], ['de', 'German'], ['es', 'Spanish'], ['pt', 'Portuguese'],

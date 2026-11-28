@@ -3,7 +3,7 @@
 //   ?invite=<code>  register a new destination (invitation from DM2find, used once)
 //   ?c=<code>       the onboarding checklist of a registered destination (same code as the /connect pages)
 import ConnectLayout from '../layouts/ConnectLayout.astro';
-import { LANGUAGES } from '../lib/onboard';
+import { LANGUAGES, CHANNEL_CHOICES } from '../lib/onboard';
 ---
 <ConnectLayout title="Set up your AI Travel Concierge" description="Register your destination with the DM2find AI Travel Concierge.">
   <h1 id="title">Set up your AI Travel Concierge</h1>
@@ -55,6 +55,19 @@ import { LANGUAGES } from '../lib/onboard';
       ))}
     </fieldset>
 
+    <fieldset class="langs channels-choice">
+      <legend>Where should the concierge answer your visitors?</legend>
+      {CHANNEL_CHOICES.map((g) => (
+        <>
+          <p class="choice-group">{g.group}</p>
+          {g.items.map(([key, label]) => (
+            <label class="check"><input type="checkbox" name="channel" value={key} /> {label}</label>
+          ))}
+        </>
+      ))}
+    </fieldset>
+    <p class="hint">Choose at least one. Already have a chatbot on your website? Then choose only the apps you want. You can add channels later.</p>
+
     <label for="f-website">Website</label>
     <input id="f-website" type="text" inputmode="url" maxlength="200" placeholder="https://www.example.org" />
 
@@ -80,9 +93,13 @@ import { LANGUAGES } from '../lib/onboard';
       <ol id="setup" class="steps"></ol>
     </div>
     <div class="card">
-      <h2>Channels</h2>
+      <h2>Your channels</h2>
       <p id="channels-note" class="hint"></p>
       <ul id="channels" class="steps"></ul>
+      <details id="more" hidden>
+        <summary>More channels</summary>
+        <ul id="more-channels" class="steps"></ul>
+      </details>
     </div>
     <p class="hint">Keep this page's link: it is your access to the onboarding and the channel connections.</p>
   </section>
@@ -104,6 +121,9 @@ import { LANGUAGES } from '../lib/onboard';
   #places input { margin-top: 4px; }
   #create .langs { border: 0; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 4px 12px; }
   #create .langs legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+  #create .choice-group { grid-column: 1 / -1; margin: 6px 0 0; color: var(--muted); font-size: .9rem; }
+  #checklist details { margin-top: 14px; }
+  #checklist summary { cursor: pointer; color: var(--muted); margin-bottom: 10px; }
   #create label.check { display: flex; gap: 6px; align-items: center; font-weight: 400; margin: 0; }
   #create details { margin-top: 16px; }
   #create summary { cursor: pointer; color: var(--muted); }
@@ -185,12 +205,16 @@ import { LANGUAGES } from '../lib/onboard';
       ? 'Your concierge is live. Connect the channels your visitors use.'
       : 'Your destination is registered. This is what happens next.';
     $('channels-note').textContent = live ? '' : 'You can connect channels once your concierge is live. We will let you know.';
-    const setup = $('setup'), channels = $('channels');
-    setup.replaceChildren(); channels.replaceChildren();
+    const setup = $('setup'), channels = $('channels'), more = $('more-channels');
+    setup.replaceChildren(); channels.replaceChildren(); more.replaceChildren();
     for (const s of steps) {
       const group = STEP_TEXT[s.key]?.group ?? 'setup';
-      (group === 'channel' ? channels : setup).append(stepItem(s, live));
+      const wanted = s.wanted !== false;
+      if (group === 'setup') { if (wanted) setup.append(stepItem(s, live)); }   // website chat/voice only when chosen
+      else (wanted ? channels : more).append(stepItem(s, live));
     }
+    $('more').hidden = more.children.length === 0;
+    if (!channels.children.length) $('channels-note').textContent = 'You have not chosen a channel yet: open "More channels".';
     $('checklist').hidden = false;
   }
 
@@ -250,6 +274,8 @@ import { LANGUAGES } from '../lib/onboard';
     const level = $<HTMLSelectElement>('f-level').value;
     const main = $<HTMLSelectElement>('f-main').value;
     const others = [...document.querySelectorAll<HTMLInputElement>('input[name=lang]:checked')].map((x) => x.value);
+    const channelsChosen = [...document.querySelectorAll<HTMLInputElement>('input[name=channel]:checked')].map((x) => x.value);
+    if (!channelsChosen.length) { setStatus(status, 'error', 'Choose at least one channel where the concierge should answer visitors.'); return; }
     const email = v('f-email');
     if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setStatus(status, 'error', 'The contact email does not look right.'); return; }
     const destination: Record<string, unknown> = {
@@ -261,6 +287,7 @@ import { LANGUAGES } from '../lib/onboard';
       longitude: chosen.longitude,
       tenant_level: level,
       languages: languageList(main, others),
+      channels: channelsChosen,
     };
     if (level === 'city') destination.radius_km = Math.min(300, Math.max(1, Number(v('f-radius')) || 20));
     if (chosen.department) destination.department = chosen.department;
