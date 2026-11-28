@@ -1,0 +1,140 @@
+---
+// dm2find.ai/onboard/website?c=<connect code>
+// "Chat on your website" and "Voice on your website": the DMO enters its website addresses,
+// switches voice on, and copies the code for its site.
+import ConnectLayout from '../../layouts/ConnectLayout.astro';
+---
+<ConnectLayout title="Your website" description="Add the DM2find AI Travel Concierge to your website.">
+  <p><a id="back" class="back" href="/onboard">← Back to your checklist</a></p>
+  <h1 id="title">Your website</h1>
+  <p class="lead" id="lead">Loading…</p>
+  <div id="status" class="status" hidden></div>
+
+  <form id="settings" hidden novalidate>
+    <section class="card">
+      <h2>Website addresses</h2>
+      <p class="hint">The addresses of the sites where you place the concierge, one per line. Only https.</p>
+      <textarea id="origins" rows="4" spellcheck="false" placeholder="https://www.example.org&#10;https://booking.example.org"></textarea>
+    </section>
+
+    <section class="card">
+      <h2>Voice on your website</h2>
+      <label class="check"><input id="voice" type="checkbox" /> Visitors can also talk to the concierge</label>
+      <p class="hint" id="voice-hint">A wave icon appears in the chat. The visitor's browser asks for the microphone first.</p>
+    </section>
+
+    <button id="save" type="submit">Save</button>
+  </form>
+
+  <section id="code" class="card" hidden>
+    <h2>Add the concierge to your website</h2>
+    <p class="hint" id="live-note" hidden>The chat answers as soon as your concierge is live. You can already place the code.</p>
+
+    <h3>A. Chat button (bottom right, on every page)</h3>
+    <p class="hint">Paste just before <code>&lt;/body&gt;</code>, or in your site's "custom code in the footer" setting.</p>
+    <textarea id="snippet-bubble" class="snippet" rows="8" readonly></textarea>
+    <button type="button" class="secondary copy" data-for="snippet-bubble">Copy</button>
+
+    <h3>B. Chat inside a page</h3>
+    <p class="hint">For example on a "Plan your visit" page.</p>
+    <textarea id="snippet-inline" class="snippet" rows="4" readonly></textarea>
+    <button type="button" class="secondary copy" data-for="snippet-inline">Copy</button>
+
+    <h3>C. A link</h3>
+    <p class="hint">For a menu item, a QR code or a newsletter: <a id="chat-link" href="#" target="_blank" rel="noopener"></a></p>
+  </section>
+</ConnectLayout>
+
+<style is:global>
+  #settings textarea, #code textarea { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--bg); color: var(--text); font: 14px/1.45 ui-monospace, monospace; resize: vertical; }
+  #code .snippet { font-size: 12px; white-space: pre; overflow: auto; }
+  #code { margin-top: 20px; }
+  #code h3 { font-size: 1rem; margin: 20px 0 4px; }
+  #settings .hint, #code .hint { color: var(--muted); font-size: .9rem; margin: 4px 0 8px; }
+  #settings label.check { display: flex; gap: 8px; align-items: center; font-weight: 400; margin: 6px 0 0; }
+  button.secondary { background: var(--card); color: var(--accent); border: 1px solid var(--accent); margin-top: 8px; }
+  a.back { color: var(--accent); text-decoration: none; font-size: .95rem; }
+  #code a { color: var(--accent); word-break: break-all; }
+</style>
+
+<script>
+  import { readCode, callOnboard, bubbleSnippet, inlineSnippet } from '../../lib/onboard';
+  import { setStatus } from '../../lib/connect';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const status = $('status');
+  const code = readCode('c');
+  let voiceAvailable = false;
+
+  interface Website {
+    success: boolean; message?: string; saved?: boolean; slug?: string; name?: string; live?: boolean;
+    origins?: string[]; brand_color?: string | null; chat_url?: string; embed_url?: string;
+    voice?: { enabled?: boolean; available?: boolean }; voice_pending?: boolean;
+  }
+
+  function render(r: Website) {
+    $('title').textContent = `${r.name ?? 'Your destination'}: website`;
+    $('lead').textContent = 'Place the concierge on your own website. Save your website addresses first.';
+    $<HTMLTextAreaElement>('origins').value = (r.origins ?? []).join('\n');
+    const voice = $<HTMLInputElement>('voice');
+    voice.checked = r.voice?.enabled === true;
+    voiceAvailable = r.voice?.available === true;
+    $('voice-hint').textContent = voiceAvailable || voice.checked
+      ? 'A wave icon appears in the chat. The visitor\'s browser asks for the microphone first.'
+      : 'DM2find still completes the voice set-up for your destination. Tick and save to ask for it.';
+    const embed = String(r.embed_url ?? '');
+    $<HTMLTextAreaElement>('snippet-bubble').value = bubbleSnippet(embed, r.brand_color);
+    $<HTMLTextAreaElement>('snippet-inline').value = inlineSnippet(embed);
+    const chat = String(r.chat_url ?? '');
+    const link = $<HTMLAnchorElement>('chat-link');
+    if (/^https:\/\/chat\.dm2find\.ai\/[a-z0-9-]+$/.test(chat)) { link.href = chat; link.textContent = chat; }
+    $('live-note').hidden = r.live === true;
+    $('settings').hidden = false;
+    $('code').hidden = !(r.origins && r.origins.length);
+  }
+
+  async function load() {
+    if (!code) {
+      $('lead').textContent = '';
+      setStatus(status, 'error', 'This page needs the link DM2find sent you.', 'Questions? sales@dm2find.ai');
+      return;
+    }
+    $<HTMLAnchorElement>('back').href = `/onboard?c=${code}`;
+    const r = (await callOnboard({ action: 'website', c: code })) as Website;
+    if (!r.success) {
+      $('lead').textContent = '';
+      setStatus(status, 'error', r.message ?? 'This link is invalid or has expired.', 'Ask DM2find for a new link: sales@dm2find.ai');
+      return;
+    }
+    render(r);
+  }
+
+  $('settings').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const origins = $<HTMLTextAreaElement>('origins').value.split(/[\s,]+/).map((x) => x.trim()).filter(Boolean);
+    const btn = $<HTMLButtonElement>('save');
+    btn.disabled = true;
+    setStatus(status, 'busy', 'Saving…');
+    const r = (await callOnboard({ action: 'website_save', c: code,
+      website: { origins, voice: $<HTMLInputElement>('voice').checked } })) as Website;
+    btn.disabled = false;
+    if (!r.success) { setStatus(status, 'error', r.message ?? 'Saving failed.'); return; }
+    render(r);
+    if (r.voice_pending) setStatus(status, 'busy', 'Saved. Voice comes later.', r.message ?? '');
+    else if (r.origins && r.origins.length) setStatus(status, 'ok', 'Saved.', 'Copy the code below and add it to your website.');
+    else setStatus(status, 'ok', 'Saved.', 'Add a website address to get the code for your site.');
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('button.copy').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const ta = document.getElementById(b.dataset.for ?? '') as HTMLTextAreaElement | null;
+      if (!ta) return;
+      try { await navigator.clipboard.writeText(ta.value); }
+      catch { ta.select(); document.execCommand('copy'); }
+      const old = b.textContent; b.textContent = 'Copied'; setTimeout(() => { b.textContent = old; }, 1500);
+    });
+  });
+
+  load();
+</script>

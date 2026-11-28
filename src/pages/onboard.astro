@@ -182,7 +182,7 @@ import { LANGUAGES, CHANNEL_CHOICES } from '../lib/onboard';
       else if (link) {
         const a = document.createElement('a');
         a.href = link;
-        a.textContent = `${t.todo} Connect →`;
+        a.textContent = `${t.todo} ${t.group === 'setup' ? 'Set up' : 'Connect'} →`;
         what.append(a);
       } else line(t.todo);
     }

@@ -80,8 +80,8 @@ export function languageList(main: string, others: string[]): string[] {
 export const STEP_TEXT: Record<string, { title: string; todo: string; group: 'setup' | 'channel' }> = {
   destination:    { title: 'Destination registered',      todo: '', group: 'setup' },
   data:           { title: 'Tourism data for your area',  todo: 'DM2find adds data sources for your area.', group: 'setup' },
-  webchat:        { title: 'Chat on your website',        todo: 'DM2find sets this up with you.', group: 'setup' },
-  voice_web:      { title: 'Voice on your website',       todo: 'Optional. DM2find sets this up with you.', group: 'setup' },
+  webchat:        { title: 'Chat on your website',        todo: 'Add your website and copy the code.', group: 'setup' },
+  voice_web:      { title: 'Voice on your website',       todo: 'Let visitors talk to the concierge.', group: 'setup' },
   go_live:        { title: 'Go live',                     todo: 'DM2find checks everything and switches your concierge live.', group: 'setup' },
   whatsapp:       { title: 'WhatsApp',                    todo: 'Connect your WhatsApp number.', group: 'channel' },
   whatsapp_voice: { title: 'WhatsApp calls',              todo: 'DM2find switches this on once WhatsApp is connected.', group: 'channel' },
@@ -96,10 +96,55 @@ export const STEP_TEXT: Record<string, { title: string; todo: string; group: 'se
   zalo:           { title: 'Zalo',                        todo: 'Connect a Zalo bot.', group: 'channel' },
 };
 
-/** Only links to our own connect pages are shown. */
+/** Only links to our own connect pages (and the website set-up page) are shown. */
 export function safeConnectLink(link: unknown): string | undefined {
   const s = String(link ?? '');
-  return /^https:\/\/(www\.)?dm2find\.ai\/connect\/[a-z-]+(\?c=[a-f0-9]{32})?$/i.test(s) ? s : undefined;
+  return /^https:\/\/(www\.)?dm2find\.ai\/(connect\/[a-z-]+|onboard\/website)(\?c=[a-f0-9]{32})?$/i.test(s) ? s : undefined;
+}
+
+// ── website snippets (dm2find.ai/onboard/website) ────────────────────────────
+const EMBED_RE = /^https:\/\/chat\.dm2find\.ai\/t\/[a-z0-9-]+\?embed=1$/;
+const DEFAULT_COLOR = '#1d4ed8';
+
+/** Floating chat button, bottom right. The chat (and its microphone) loads on the first click only. */
+export function bubbleSnippet(embedUrl: string, color?: string | null): string {
+  if (!EMBED_RE.test(embedUrl)) return '';
+  const c = /^#[0-9a-f]{6}$/i.test(String(color ?? '')) ? String(color) : DEFAULT_COLOR;
+  return `<!-- DM2find AI Travel Concierge: chat button (paste before </body>) -->
+<script>
+(function () {
+  var URL = '${embedUrl}';
+  function init() {
+    var b = document.createElement('button'), f = document.createElement('iframe'), open = false;
+    b.type = 'button'; b.textContent = '\\uD83D\\uDCAC'; b.setAttribute('aria-label', 'Open the travel concierge');
+    b.style.cssText = 'position:fixed;right:20px;bottom:20px;z-index:2147483647;width:60px;height:60px;border-radius:50%;border:0;background:${c};color:#fff;font-size:26px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)';
+    f.title = 'Travel concierge'; f.setAttribute('allow', 'microphone; autoplay; clipboard-write');
+    f.style.cssText = 'position:fixed;right:20px;bottom:92px;z-index:2147483646;width:380px;height:620px;max-width:calc(100vw - 40px);max-height:calc(100vh - 112px);border:0;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);background:#fff;display:none';
+    b.addEventListener('click', function () {
+      open = !open;
+      if (open && !f.src) f.src = URL;
+      var small = window.innerWidth < 480;
+      f.style.right = small ? '0' : '20px'; f.style.bottom = small ? '0' : '92px';
+      f.style.width = small ? '100vw' : '380px'; f.style.height = small ? '100%' : '620px';
+      f.style.maxWidth = small ? '100vw' : 'calc(100vw - 40px)'; f.style.maxHeight = small ? '100%' : 'calc(100vh - 112px)';
+      f.style.borderRadius = small ? '0' : '16px';
+      f.style.display = open ? 'block' : 'none';
+      b.textContent = open ? '\\u2715' : '\\uD83D\\uDCAC';
+      b.setAttribute('aria-label', open ? 'Close the travel concierge' : 'Open the travel concierge');
+    });
+    document.body.appendChild(f); document.body.appendChild(b);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>`;
+}
+
+/** The chat inside a page (for example a "Plan your visit" page). */
+export function inlineSnippet(embedUrl: string): string {
+  if (!EMBED_RE.test(embedUrl)) return '';
+  return `<!-- DM2find AI Travel Concierge: chat inside the page -->
+<iframe src="${embedUrl}" title="Travel concierge" allow="microphone; autoplay; clipboard-write" loading="lazy"
+        style="width:100%;max-width:480px;height:640px;border:0;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.12)"></iframe>`;
 }
 
 /** "715 places to visit · 2 upcoming events" from the data step. */
