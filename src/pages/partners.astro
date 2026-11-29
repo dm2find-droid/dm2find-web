@@ -1,0 +1,505 @@
+---
+// dm2find.ai/partners?k=<key>
+// A DMO gives its partners (hotels, restaurants, shops ...) their own concierge link: the search starts at the
+// partner's address and the chat shows the partner's name and colour. The key comes from DM2find and does not expire.
+import ConnectLayout from '../layouts/ConnectLayout.astro';
+import { PARTNER_TYPES } from '../lib/partners';
+---
+<ConnectLayout title="Your partners" description="Give your partners their own AI Travel Concierge link.">
+  <h1 id="title">Your partners</h1>
+  <p class="lead" id="lead">Loading…</p>
+  <div id="status" class="status" hidden></div>
+
+  <section id="intro" class="card" hidden>
+    <p class="hint">Give a hotel, a restaurant or any other partner its own link to your concierge. On that link the search
+      starts at the partner's address, and the chat shows the partner's name and colour. Everything else (your data,
+      languages, hosting) stays yours. Partners use the link as a QR code, on their website or in their emails.</p>
+    <p id="summary" class="summary"></p>
+    <button id="add" type="button">Add a partner</button>
+  </section>
+
+  <form id="form" class="card" hidden novalidate>
+    <h2 id="form-title">New partner</h2>
+
+    <label for="f-q">Find the partner</label>
+    <div class="row">
+      <input id="f-q" type="text" maxlength="150" placeholder="Name and town, or the address" autocomplete="off" />
+      <button id="f-search" type="button" class="secondary">Find</button>
+    </div>
+    <div id="places" class="places" role="radiogroup" aria-label="Choose the place" hidden></div>
+    <p id="chosen" class="hint" hidden></p>
+
+    <label for="f-name">Name visitors see</label>
+    <input id="f-name" type="text" maxlength="80" placeholder="Hôtel Démo Krutenau" />
+
+    <label for="f-type">Type</label>
+    <select id="f-type">
+      {PARTNER_TYPES.map(([v, label]) => <option value={v}>{label}</option>)}
+    </select>
+    <label class="check" id="hide-row"><input id="f-hide" type="checkbox" checked /> <span id="hide-text"></span></label>
+
+    <label for="f-city">Town shown in answers (optional)</label>
+    <input id="f-city" type="text" maxlength="80" placeholder="Only when it is not your city" />
+
+    <label for="f-radius">Search radius around the partner (km)</label>
+    <input id="f-radius" type="number" min="0.5" max="300" step="0.5" inputmode="decimal" />
+    <p class="hint" id="radius-hint"></p>
+
+    <details id="look">
+      <summary>Look of the chat (optional)</summary>
+      <label class="check"><input id="f-own-colour" type="checkbox" /> Use the partner's own colour</label>
+      <input id="f-colour" type="color" value="#1a3c5e" disabled />
+      <p class="hint">Buttons show white text on this colour: choose a darker colour.</p>
+      <label for="f-avatar">Logo (web address of an image, https)</label>
+      <input id="f-avatar" type="text" inputmode="url" maxlength="500" placeholder="https://www.example.org/logo.png" />
+    </details>
+
+    <details id="more">
+      <summary>Contact and limit (optional)</summary>
+      <label for="f-website">Website</label>
+      <input id="f-website" type="text" inputmode="url" maxlength="500" placeholder="https://www.example.org" />
+      <label for="f-email">Email</label>
+      <input id="f-email" type="text" inputmode="email" maxlength="200" placeholder="reception@example.org" />
+      <label for="f-cap">Monthly limit (conversations)</label>
+      <input id="f-cap" type="number" min="1" step="1" inputmode="numeric" placeholder="No limit" />
+      <p class="hint">When the limit is reached, new visitors of that month get a short message; visitors already in a
+        conversation can continue.</p>
+    </details>
+
+    <div class="actions">
+      <button id="save" type="submit">Save partner</button>
+      <button id="cancel" type="button" class="secondary">Cancel</button>
+    </div>
+  </form>
+
+  <section id="list" hidden>
+    <ul id="partners" class="partners"></ul>
+  </section>
+
+  <section id="months-card" class="card" hidden>
+    <h2>Use per month</h2>
+    <table id="months"><thead><tr><th>Month</th><th>Conversations</th><th>Questions</th></tr></thead><tbody></tbody></table>
+    <p class="hint">A conversation is one visitor who asked at least one question that month through a partner link.</p>
+  </section>
+
+  <p class="hint keep" id="keep" hidden>Keep this page's link private: anyone with it can manage your partners.
+    Lost it, or shared it by mistake? Ask DM2find for a new one; the partner links keep working.</p>
+</ConnectLayout>
+
+<style is:global>
+  #form select, #form input[type=number], #form input[type=text] { width: 100%; padding: 10px 12px; border: 1px solid var(--line);
+    border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 1rem; }
+  #form .row { display: flex; gap: 8px; }
+  #form .row input { flex: 1; min-width: 0; }
+  #form .row button { margin-top: 0; }
+  button.secondary { background: var(--card); color: var(--accent); border: 1px solid var(--accent); }
+  button.small { margin-top: 0; padding: 7px 12px; font-size: .9rem; }
+  button.danger { background: var(--card); color: var(--err); border: 1px solid var(--err); }
+  #form .hint, #intro .hint, .keep, #months-card .hint, .partners .hint { color: var(--muted); font-size: .9rem; margin: 6px 0 0; }
+  #form label.check { display: flex; gap: 8px; align-items: center; font-weight: 400; margin: 10px 0 0; }
+  #form details { margin-top: 16px; }
+  #form summary { cursor: pointer; color: var(--muted); }
+  #form input[type=color] { width: 64px; height: 38px; padding: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); margin-top: 8px; }
+  #form .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  #places { display: grid; gap: 6px; margin-top: 10px; }
+  #places label { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; margin: 0; padding: 8px 10px;
+    border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  #places input { margin-top: 4px; }
+  #places small { display: block; color: var(--muted); }
+  .summary { font-weight: 600; margin: 12px 0 0; }
+  .partners { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .partners > li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .partners .head { display: flex; gap: 12px; align-items: center; }
+  .partners .swatch { width: 36px; height: 36px; border-radius: 999px; flex: none; display: grid; place-items: center;
+    color: #fff; font-weight: 700; overflow: hidden; background: var(--accent); }
+  .partners .swatch img { width: 100%; height: 100%; object-fit: cover; }
+  .partners .who { flex: 1; min-width: 0; }
+  .partners .who strong { display: block; overflow-wrap: anywhere; }
+  .partners .who span { color: var(--muted); font-size: .9rem; }
+  .partners .chip { font-size: .8rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; white-space: nowrap; }
+  .partners .chip[data-s=active] { background: var(--okbg); color: var(--ok); }
+  .partners .chip[data-s=paused], .partners .chip[data-s=pending] { background: var(--errbg); color: var(--err); }
+  .partners .usage { margin: 10px 0 0; font-size: .95rem; }
+  .partners .usage.over { color: var(--err); font-weight: 600; }
+  .partners .buttons { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .partners .links { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .partners .links h3 { font-size: .95rem; margin: 14px 0 6px; }
+  .partners .links h3:first-child { margin-top: 0; }
+  .partners .links input, .partners .links textarea { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--bg); color: var(--text); font: 13px/1.45 ui-monospace, monospace; }
+  .partners .links textarea { resize: vertical; }
+  .partners .links canvas { display: block; width: 180px; height: 180px; image-rendering: pixelated; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+  .partners .links a { color: var(--accent); font-weight: 600; }
+  .partners .links .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+  #months { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  #months th, #months td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); }
+  #months td + td, #months th + th { text-align: right; }
+</style>
+
+<script>
+  import {
+    readKey, callPartners, PARTNER_TYPES, TYPE_SHORT, HIDES, safeChatUrl, safeEmbed, safeHttps, fmtNumber, fmtMonth,
+    fileSlug, drawQr, qrSvg, copyText, type Tenant, type Partner, type Place, type MonthRow,
+  } from '../lib/partners';
+  import { setStatus } from '../lib/connect';
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const status = $('status');
+  const lead = $('lead');
+  const key = readKey();
+
+  let tenant: Tenant | null = null;
+  let partners: Partner[] = [];
+  let editing: Partner | null = null;     // null = a new partner
+  let chosen: { latitude: number; longitude: number } | null = null;
+  let openLinks = '';                     // code of the partner whose links are open
+
+  // ── list ───────────────────────────────────────────────────────────────────
+  function el<K extends keyof HTMLElementTagNameMap>(tag: K, cls = '', text = ''): HTMLElementTagNameMap[K] {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+  function button(text: string, cls: string, onClick: () => void): HTMLButtonElement {
+    const b = el('button', cls, text);
+    b.type = 'button';
+    b.addEventListener('click', onClick);
+    return b;
+  }
+
+  function linksPanel(p: Partner): HTMLElement {
+    const box = el('div', 'links');
+    const url = safeChatUrl(p.url);
+    const embed = safeEmbed(p.embed);
+
+    box.append(el('h3', '', 'Link'));
+    const inp = el('input');
+    inp.type = 'text'; inp.readOnly = true; inp.value = url;
+    const r1 = el('div', 'row');
+    const open = el('a', '', 'Open the chat ↗');
+    open.href = url; open.target = '_blank'; open.rel = 'noopener';
+    r1.append(button('Copy link', 'secondary small', async () => flash(await copyText(url, inp), 'Link copied.')), open);
+    box.append(inp, r1);
+
+    box.append(el('h3', '', 'QR code'));
+    const canvas = el('canvas');
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', `QR code for ${p.name}`);
+    if (url) drawQr(canvas, url);
+    const r2 = el('div', 'row');
+    r2.append(
+      button('Download PNG', 'secondary small', () => {
+        const a = document.createElement('a');
+        a.href = canvas.toDataURL('image/png');
+        a.download = `qr-${fileSlug(p.name)}.png`;
+        a.click();
+      }),
+      button('Download SVG (print)', 'secondary small', () => {
+        const blob = new Blob([qrSvg(url)], { type: 'image/svg+xml' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `qr-${fileSlug(p.name)}.svg`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      }),
+    );
+    box.append(canvas, r2);
+
+    box.append(el('h3', '', 'On the partner\'s website'));
+    box.append(el('p', 'hint', 'Paste this where the chat should appear, for example on a "Your stay" page.'));
+    const ta = el('textarea');
+    ta.rows = 4; ta.readOnly = true; ta.value = embed; ta.spellcheck = false;
+    box.append(ta, button('Copy code', 'secondary small', async () => flash(await copyText(embed, ta), 'Code copied.')));
+    return box;
+  }
+
+  function partnerItem(p: Partner): HTMLLIElement {
+    const li = el('li');
+    li.dataset.code = p.code;
+    const head = el('div', 'head');
+    const sw = el('div', 'swatch');
+    sw.style.background = /^#[0-9a-f]{6}$/i.test(p.brand_primary ?? '') ? String(p.brand_primary) : (tenant?.brand_primary || '');
+    const logo = safeHttps(p.avatar_url);
+    if (logo) {
+      const img = el('img');
+      img.src = logo; img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer';
+      img.addEventListener('error', () => { img.remove(); sw.textContent = p.name.slice(0, 1).toUpperCase(); });
+      sw.append(img);
+    } else sw.textContent = p.name.slice(0, 1).toUpperCase();
+    const who = el('div', 'who');
+    who.append(el('strong', '', p.name));
+    const where = [TYPE_SHORT[p.partner_type] ?? p.partner_type];
+    if (p.city) where.push(p.city);
+    if (p.km_from_tenant !== null && tenant?.cityname) where.push(`${fmtNumber(p.km_from_tenant)} km from ${tenant.cityname}`);
+    where.push(`search ${fmtNumber(p.radius_km ?? tenant?.radius_km ?? 20)} km`);
+    who.append(el('span', '', where.join(' · ')));
+    const chip = el('span', 'chip', p.status === 'active' ? 'Active' : p.status === 'paused' ? 'Paused' : 'Pending');
+    chip.dataset.s = p.status;
+    head.append(sw, who, chip);
+    li.append(head);
+
+    const used = p.this_month.conversations;
+    const over = p.monthly_cap !== null && used >= p.monthly_cap;
+    const usage = el('p', over ? 'usage over' : 'usage',
+      `This month: ${fmtNumber(used)} conversation${used === 1 ? '' : 's'}`
+      + (p.monthly_cap !== null ? ` of ${fmtNumber(p.monthly_cap)}${over ? ' (limit reached)' : ''}` : '')
+      + ` · last month: ${fmtNumber(p.last_month.conversations)}`);
+    li.append(usage);
+    if (p.status === 'paused') li.append(el('p', 'hint', 'Paused: the link opens your normal concierge, with your name and your city.'));
+
+    const btns = el('div', 'buttons');
+    btns.append(
+      button(openLinks === p.code ? 'Hide link and QR' : 'Link and QR code', 'small', () => { openLinks = openLinks === p.code ? '' : p.code; render(); }),
+      button('Edit', 'secondary small', () => showForm(p)),
+      button(p.status === 'active' ? 'Pause' : 'Activate', 'secondary small', () => setPartnerStatus(p, p.status === 'active' ? 'paused' : 'active')),
+    );
+    if (!p.messages_total) btns.append(button('Delete', 'danger small', () => deletePartner(p)));
+    li.append(btns);
+    if (openLinks === p.code) li.append(linksPanel(p));
+    return li;
+  }
+
+  function render() {
+    const ul = $('partners');
+    ul.replaceChildren(...partners.map(partnerItem));
+    $('list').hidden = partners.length === 0;
+    const active = partners.filter((p) => p.status === 'active').length;
+    const conv = partners.reduce((s, p) => s + (p.this_month?.conversations || 0), 0);
+    $('summary').textContent = partners.length
+      ? `${fmtNumber(active)} active partner${active === 1 ? '' : 's'} · ${fmtNumber(conv)} conversation${conv === 1 ? '' : 's'} this month`
+      : 'No partners yet.';
+  }
+
+  function renderMonths(rows: MonthRow[]) {
+    const body = $('months').querySelector('tbody') as HTMLTableSectionElement;
+    body.replaceChildren(...rows.map((m) => {
+      const tr = el('tr');
+      tr.append(el('td', '', fmtMonth(m.month)), el('td', '', fmtNumber(m.conversations)), el('td', '', fmtNumber(m.messages)));
+      return tr;
+    }));
+    $('months-card').hidden = !rows.some((m) => m.messages > 0);
+  }
+
+  function flash(ok: boolean, text: string) {
+    if (ok) setStatus(status, 'ok', text);
+    else setStatus(status, 'error', 'Copying did not work: select the text and copy it yourself.');
+    setTimeout(() => { if (status.dataset.kind === 'ok') status.hidden = true; }, 2500);
+  }
+
+  async function load(): Promise<boolean> {
+    const r = await callPartners({ action: 'session', k: key });
+    if (!r.success) {
+      lead.textContent = '';
+      setStatus(status, 'error', r.message ?? 'This link is invalid.', 'Ask DM2find for your partner management link: sales@dm2find.ai');
+      return false;
+    }
+    tenant = r.tenant as Tenant;
+    partners = (Array.isArray(r.partners) ? r.partners : []) as Partner[];
+    $('title').textContent = `Partners of ${tenant.brand_name || tenant.name}`;
+    lead.textContent = 'Your partners\' concierge links, QR codes and use.';
+    render();
+    renderMonths((Array.isArray(r.months) ? r.months : []) as MonthRow[]);
+    $('intro').hidden = false;
+    $('keep').hidden = false;
+    return true;
+  }
+
+  // ── form ───────────────────────────────────────────────────────────────────
+  const field = <T extends HTMLInputElement | HTMLSelectElement>(id: string) => $<T>(id);
+
+  function updateHide() {
+    const t = field<HTMLSelectElement>('f-type').value;
+    $('hide-row').hidden = !HIDES[t];
+    $('hide-text').textContent = HIDES[t] ?? '';
+  }
+
+  function showChosen(text: string) {
+    const c = $('chosen');
+    c.textContent = text;
+    c.hidden = !text;
+  }
+
+  function showForm(p: Partner | null) {
+    editing = p;
+    chosen = p ? { latitude: p.latitude, longitude: p.longitude } : null;
+    status.hidden = true;
+    $('form-title').textContent = p ? `Edit ${p.name}` : 'New partner';
+    $('save').textContent = p ? 'Save changes' : 'Save partner';
+    field<HTMLInputElement>('f-q').value = '';
+    $('places').replaceChildren();
+    $('places').hidden = true;
+    field<HTMLInputElement>('f-name').value = p?.name ?? '';
+    field<HTMLSelectElement>('f-type').value = p?.partner_type ?? PARTNER_TYPES[0][0];
+    field<HTMLInputElement>('f-hide').checked = p ? p.hide_own_category : true;
+    field<HTMLInputElement>('f-city').value = p?.city ?? '';
+    field<HTMLInputElement>('f-radius').value = p?.radius_km != null ? String(p.radius_km) : '';
+    field<HTMLInputElement>('f-radius').placeholder = `${fmtNumber(tenant?.radius_km ?? 20)} (your default)`;
+    $('radius-hint').textContent = `Leave empty to use your own radius of ${fmtNumber(tenant?.radius_km ?? 20)} km. `
+      + 'A smaller radius keeps answers close to the partner, for example 2 to 5 km in a city.';
+    const own = !!(p?.brand_primary && /^#[0-9a-f]{6}$/i.test(p.brand_primary));
+    field<HTMLInputElement>('f-own-colour').checked = own;
+    field<HTMLInputElement>('f-colour').disabled = !own;
+    field<HTMLInputElement>('f-colour').value = own ? String(p!.brand_primary) : '#1a3c5e';
+    field<HTMLInputElement>('f-avatar').value = p?.avatar_url ?? '';
+    field<HTMLInputElement>('f-website').value = p?.website ?? '';
+    field<HTMLInputElement>('f-email').value = p?.email ?? '';
+    field<HTMLInputElement>('f-cap').value = p?.monthly_cap != null ? String(p.monthly_cap) : '';
+    ($('look') as HTMLDetailsElement).open = own || !!p?.avatar_url;
+    ($('more') as HTMLDetailsElement).open = !!(p?.website || p?.email || p?.monthly_cap);
+    showChosen(p ? `Location: ${p.latitude}, ${p.longitude}. Find another place above to move it.` : '');
+    updateHide();
+    $('form').hidden = false;
+    $('add').hidden = true;
+    $('form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    (p ? field<HTMLInputElement>('f-name') : field<HTMLInputElement>('f-q')).focus({ preventScroll: true });
+  }
+
+  function hideForm() {
+    $('form').hidden = true;
+    $('add').hidden = false;
+    editing = null;
+  }
+
+  function choosePlace(pl: Place) {
+    chosen = { latitude: pl.latitude, longitude: pl.longitude };
+    const name = field<HTMLInputElement>('f-name');
+    if (!name.value.trim() && pl.name) name.value = pl.name;
+    const city = field<HTMLInputElement>('f-city');
+    const tcity = (tenant?.cityname ?? '').trim().toLowerCase();
+    if (!editing && pl.city && pl.city.trim().toLowerCase() !== tcity) city.value = pl.city;
+    if (!editing && /hotel|guest_house|hostel|motel|camp|chalet|apartment|alpine_hut/.test(pl.kind)) field<HTMLSelectElement>('f-type').value = 'accommodation';
+    else if (!editing && /restaurant|cafe|bar|pub|fast_food|biergarten/.test(pl.kind)) field<HTMLSelectElement>('f-type').value = 'restaurant';
+    else if (!editing && /museum|gallery/.test(pl.kind)) field<HTMLSelectElement>('f-type').value = 'museum';
+    updateHide();
+    showChosen(`Chosen: ${pl.label}`);
+  }
+
+  async function searchPlaces() {
+    const q = field<HTMLInputElement>('f-q').value.trim();
+    const box = $('places');
+    if (q.length < 3) { setStatus(status, 'error', 'Type the name and town of the partner, or its address.'); return; }
+    status.hidden = true;
+    const btn = $<HTMLButtonElement>('f-search');
+    btn.disabled = true;
+    const lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    const r = await callPartners({ action: 'geocode', k: key, q, lang });
+    btn.disabled = false;
+    box.replaceChildren();
+    if (!r.success) { setStatus(status, 'error', r.message ?? 'The search failed. Try again.'); box.hidden = true; return; }
+    const places = (Array.isArray(r.places) ? r.places : []) as Place[];
+    if (!places.length) {
+      setStatus(status, 'error', 'Nothing found.', 'Try the street address with the town, or a nearby street.');
+      box.hidden = true;
+      return;
+    }
+    places.forEach((pl, i) => {
+      const label = el('label');
+      const radio = el('input');
+      radio.type = 'radio'; radio.name = 'place'; radio.value = String(i);
+      radio.addEventListener('change', () => choosePlace(pl));
+      const text = el('span');
+      text.append(document.createTextNode(pl.name || pl.label.split(',')[0]));
+      const sub = el('small', '', pl.label + (pl.km_from_destination !== null ? ` · ${fmtNumber(pl.km_from_destination)} km away` : ''));
+      text.append(sub);
+      label.append(radio, text);
+      box.append(label);
+    });
+    box.hidden = false;
+    if (places.length === 1) {
+      (box.querySelector('input') as HTMLInputElement).checked = true;
+      choosePlace(places[0]);
+    }
+  }
+
+  function readForm(): Record<string, unknown> | null {
+    const v = (id: string) => field<HTMLInputElement>(id).value.trim();
+    const name = v('f-name');
+    if (name.length < 2) { setStatus(status, 'error', 'Fill in the name visitors see.'); field<HTMLInputElement>('f-name').focus(); return null; }
+    if (/["\\<>]/.test(name)) { setStatus(status, 'error', 'The name may not contain " \\ < or >.'); return null; }
+    if (!chosen) { setStatus(status, 'error', 'Find the partner and choose it from the list.'); field<HTMLInputElement>('f-q').focus(); return null; }
+    const radius = v('f-radius');
+    if (radius && !(Number(radius) >= 0.5 && Number(radius) <= 300)) { setStatus(status, 'error', 'The search radius must be between 0.5 and 300 km.'); return null; }
+    const cap = v('f-cap');
+    if (cap && !(Number.isInteger(Number(cap)) && Number(cap) >= 1)) { setStatus(status, 'error', 'The monthly limit must be a whole number of 1 or more.'); return null; }
+    const avatar = v('f-avatar');
+    if (avatar && !safeHttps(avatar)) { setStatus(status, 'error', 'The logo must be a web address starting with https://.'); return null; }
+    const website = v('f-website');
+    if (website && !safeHttps(website)) { setStatus(status, 'error', 'The website must start with https://.'); return null; }
+    const email = v('f-email');
+    if (email && !/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(email)) { setStatus(status, 'error', 'The email address does not look right.'); return null; }
+    const type = field<HTMLSelectElement>('f-type').value;
+    return {
+      name, partner_type: type,
+      latitude: chosen.latitude, longitude: chosen.longitude,
+      city: v('f-city') || null,
+      radius_km: radius ? Number(radius) : null,
+      brand_primary: field<HTMLInputElement>('f-own-colour').checked ? field<HTMLInputElement>('f-colour').value.toLowerCase() : null,
+      avatar_url: avatar || null,
+      website: website || null,
+      email: email || null,
+      hide_own_category: HIDES[type] ? field<HTMLInputElement>('f-hide').checked : true,
+      monthly_cap: cap ? Number(cap) : null,
+    };
+  }
+
+  async function save(ev: Event) {
+    ev.preventDefault();
+    const partner = readForm();
+    if (!partner) return;
+    const btn = $<HTMLButtonElement>('save');
+    btn.disabled = true;
+    setStatus(status, 'busy', editing ? 'Saving…' : 'Adding the partner…');
+    const r = editing
+      ? await callPartners({ action: 'update', k: key, code: editing.code, partner })
+      : await callPartners({ action: 'create', k: key, partner });
+    btn.disabled = false;
+    if (!r.success) { setStatus(status, 'error', r.message ?? 'Saving failed.'); return; }
+    const code = String(r.code ?? editing?.code ?? '');
+    const wasNew = !editing;
+    hideForm();
+    await load();
+    openLinks = wasNew ? code : openLinks;
+    render();
+    const warnings = (Array.isArray(r.warnings) ? r.warnings : []).map(String);
+    setStatus(status, 'ok', wasNew ? 'Partner added. Its link and QR code are below.' : 'Saved.', warnings.join(' '));
+    document.querySelector(`li[data-code="${code}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  async function setPartnerStatus(p: Partner, s: 'active' | 'paused') {
+    setStatus(status, 'busy', s === 'paused' ? 'Pausing…' : 'Activating…');
+    const r = await callPartners({ action: 'status', k: key, code: p.code, status: s });
+    if (!r.success) { setStatus(status, 'error', r.message ?? 'That did not work.'); return; }
+    await load();
+    setStatus(status, 'ok', s === 'paused' ? `${p.name} is paused.` : `${p.name} is active.`);
+  }
+
+  async function deletePartner(p: Partner) {
+    if (!window.confirm(`Delete ${p.name}? Its link and QR code stop working.`)) return;
+    const r = await callPartners({ action: 'delete', k: key, code: p.code });
+    if (!r.success) { setStatus(status, 'error', r.message ?? 'Deleting failed.'); return; }
+    if (openLinks === p.code) openLinks = '';
+    await load();
+    setStatus(status, 'ok', `${p.name} is deleted.`);
+  }
+
+  // ── start ──────────────────────────────────────────────────────────────────
+  async function start() {
+    if (!key) {
+      lead.textContent = '';
+      setStatus(status, 'error', 'This page needs the link DM2find sent you.', 'Questions? sales@dm2find.ai');
+      return;
+    }
+    if (!(await load())) return;
+    $('add').addEventListener('click', () => showForm(null));
+    $('cancel').addEventListener('click', () => { hideForm(); status.hidden = true; });
+    $('form').addEventListener('submit', save);
+    $('f-search').addEventListener('click', searchPlaces);
+    field<HTMLInputElement>('f-q').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); searchPlaces(); } });
+    field<HTMLSelectElement>('f-type').addEventListener('change', updateHide);
+    field<HTMLInputElement>('f-own-colour').addEventListener('change', (e) => {
+      field<HTMLInputElement>('f-colour').disabled = !(e.target as HTMLInputElement).checked;
+    });
+  }
+  start();
+</script>
