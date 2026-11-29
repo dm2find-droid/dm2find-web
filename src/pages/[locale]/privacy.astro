@@ -1,0 +1,26 @@
+---
+/* Translations of the privacy policy: /nl/privacy/, /ja/privacy/, /zh-tw/privacy/ ...
+   One page per file in src/legal/privacy/<code>.md. The list of languages is
+   PRIVACY_LANGS (src/i18n/privacy.ts), not the site LOCALES: the policy is also
+   linked from the messaging channels, whose visitors speak more languages.
+   A translation without a file fails the build instead of shipping an empty page. */
+import type { MarkdownInstance } from 'astro';
+import LegalPage from '../../components/LegalPage.astro';
+import { PRIVACY_LANGS, privacyPageProps } from '../../i18n/privacy';
+
+export function getStaticPaths() {
+  const files = import.meta.glob<MarkdownInstance<Record<string, unknown>>>('../../legal/privacy/*.md', { eager: true });
+  return PRIVACY_LANGS.filter((l) => l.code !== 'en').map((l) => {
+    const md = files[`../../legal/privacy/${l.code}.md`];
+    if (!md) throw new Error(`privacy: src/legal/privacy/${l.code}.md is missing`);
+    return { params: { locale: l.code }, props: { md } };
+  });
+}
+
+const { md } = Astro.props as { md: MarkdownInstance<Record<string, unknown>> };
+const { locale } = Astro.params;
+const { Content } = md;
+---
+<LegalPage {...privacyPageProps(locale!, Astro.site)} headings={md.getHeadings()}>
+  <Content />
+</LegalPage>

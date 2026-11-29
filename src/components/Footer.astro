@@ -1,5 +1,6 @@
 ---
 import { t, localeHref, DEFAULT_LOCALE, type Locale } from '../i18n/ui';
+import { privacyHrefFor } from '../i18n/privacy';
 interface Props { locale?: Locale }
 const { locale = DEFAULT_LOCALE } = Astro.props;
 const _ = t(locale);
@@ -27,7 +28,7 @@ const _ = t(locale);
     <div class="flex flex-col gap-2 border-t border-[#33403A] pt-5 text-xs text-[#78837D] sm:col-span-2 lg:col-span-4 lg:flex-row lg:justify-between">
       <span>{_('footer.legal')}</span>
       <span class="flex shrink-0 gap-4">
-        <a class="hover:text-white" href="/privacy">{_('footer.privacy')}</a>
+        <a class="hover:text-white" href={privacyHrefFor(locale)}>{_('footer.privacy')}</a>
         <a class="hover:text-white" href="/terms">{_('footer.terms')}</a>
         <span>© DM2find BV</span>
       </span>

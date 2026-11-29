@@ -1,0 +1,230 @@
+## Biz kimiz ve bu politika neyi kapsar
+
+DM2find BV ("DM2find", "biz"), turizm kurumları ve destinasyon pazarlama
+kuruluşları ("destinasyonlar") ile onu kullanan ziyaretçiler için yapay
+zekâ destekli bir seyahat konsiyerji geliştirir. Merkezimiz Hollanda'nın
+Hilversum kentindedir (Ticaret Odası numarası 89552407). Bize
+sales@dm2find.ai adresinden ulaşabilirsiniz.
+
+Bu politika hangi kişisel verileri, neden işlediğimizi, bunları kimlerin
+aldığını ve haklarınızı açıklar. dm2find.ai web sitesini, destinasyon
+web sitelerindeki, chat.dm2find.ai adresindeki tam ekran sohbetteki ve
+gömülü widget'lardaki sohbet asistanını, sesli görüşmeleri, dikteyi ve
+bir destinasyonun etkinleştirdiği tüm mesajlaşma kanallarını kapsar.
+
+Rolümüz nerede olduğunuza bağlıdır. Bir destinasyonun asistanıyla
+konuştuğunuzda, sohbetinizin neden ve nasıl kullanılacağına destinasyon
+karar verir ve normalde veri sorumlusu odur. DM2find bu durumda verileri
+destinasyon adına, veri işleyen olarak işler. Kendi web sitemiz,
+demolarımız ve satış görüşmelerimiz için veri sorumlusu DM2find'dır. Bir
+demoda bir destinasyonun adı ve logosu, asistanın hangi yeri kapsadığını
+gösterir; destinasyonun müşterimiz olduğu anlamına gelmez.
+
+Bir yapay zekâ ile konuşuyorsunuz. Yanıtları eksik veya yanlış olabilir;
+bu nedenle açılış saatlerini, fiyatları ve rezervasyonları bunlara
+güvenmeden önce hizmet sağlayıcıyla kontrol edin.
+
+## Hangi verileri işliyoruz
+
+Asistanı kullanmak için bir hesaba ihtiyacınız yoktur. Nasıl
+kullandığınıza bağlı olarak aşağıdakileri işleriz.
+
+| Veri | Neleri kapsar |
+|---|---|
+| Sohbet | Yazdığınız veya dokunarak seçtiğiniz mesajlar, asistanın yanıtları, dil ve saat |
+| Sesli görüşme | Canlı bir sesli görüşme sırasındaki konuşmanız, bunun dökümü ve asistanın sesli yanıtı |
+| Dikte | Metin kutusundaki mikrofona dokunduğunuzda yapılan ve metne dönüştürülen kısa bir kayıt |
+| Konum ve tercihler | Seçtiğiniz destinasyon veya şehir ve asistana anlattığınız her şey; tarihler, yemek veya ilgi alanları gibi. Kesin konum yalnızca paylaşmayı seçerseniz |
+| Teknik veriler | IP adresi, tarayıcı ve cihaz türü, dil, geldiğiniz sayfa ve rastgele bir oturum kimliği |
+| İletişim bilgileri | Yalnızca bize e-posta göndermeyi veya bir tanıtım randevusu almayı seçerseniz: adınız, e-posta adresiniz ve mesajınız. Sohbette veya bu web sitesinde iletişim bilgisi istemeyiz |
+
+Lütfen sohbette sağlık bilgileri, şifreler veya ödeme kartı numaraları
+gibi hassas bilgiler paylaşmayın. Asistanın bunlara ihtiyacı yoktur.
+
+## Ses ve dikte nasıl çalışır
+
+Mikrofon yalnızca bir düğmeye dokunduktan sonra kullanılır ve
+tarayıcınız önce izin ister. İstediğiniz zaman durdurabilirsiniz. Canlı
+bir sesli görüşme beş dakika sonra otomatik olarak sona erer.
+
+**Tarayıcı diktesi.** Bazı destinasyonlarda metin kutusundaki mikrofon
+düğmesi, tarayıcınızın yerleşik konuşma tanıma özelliğini kullanır.
+Örneğin Chrome'da ses, Google'ın kendi gizlilik politikası kapsamında
+Google tarafından işlenir. DM2find bu sesi kontrol etmez ve almaz.
+
+**Sesli asistan (standart).** Canlı sesli asistanı olan destinasyonlarda
+sesiniz ElevenLabs'e aktarılır; ElevenLabs konuşmanızı metne
+dönüştürür ve sesli yanıtı oluşturur. ElevenLabs'te ses kaydı kapalıdır,
+yani sesin kendisi saklanmaz. Döküm, takip edebilmeniz için sohbette
+görünür. ElevenLabs bu verileri Amerika Birleşik Devletleri'nde işler.
+
+**Yalnızca AB seçeneği.** Destinasyonlar tamamen Avrupa'da çalışan bir
+yapı seçebilir. Bu durumda dikte sesi tarayıcınızda kaydedilir, kısa bir
+ses dosyasına dönüştürülür ve Almanya'daki kendi sunucularımız üzerinden,
+Scaleway tarafından AB'de barındırılan bir konuşmadan metne hizmetine
+gönderilir. Avrupa sesli asistanı ve Avrupa sohbeti, dinlemek ve
+konuşmak için açık modeller, yanıtlar için Mistral kullanır; tümü
+Scaleway tarafından Fransa ve Hollanda'da barındırılır, destinasyon
+verilerinde arama ise Almanya'daki kendi sunucularımızda yapılır. Hiçbir
+ABD'li sağlayıcı yer almaz.
+
+DM2find dikte sesini saklamaz. Bunu işleyen iş akışı, başarılı bir
+istekten sonra ne sesi ne de ortaya çıkan metni saklayacak şekilde
+ayarlanmıştır. Sesli görüşme dökümleri anonimdir ve yalnızca yanıt
+kalitesini iyileştirmeye yaradıkları sürece, en fazla 12 ay saklanır.
+WhatsApp üzerinden gönderilen sesli mesajların dökümleri bir istisnadır:
+en fazla 30 gün saklanırlar (bkz. "Mesajlaşma kanalları").
+
+## Mesajlaşma kanalları
+
+Bir destinasyon asistanı WhatsApp, Facebook Messenger, Instagram Direct,
+Telegram, WeChat veya LINE üzerinden sunabilir. Canlı kullanımda bu her
+zaman destinasyonun o platformdaki kendi hesabı üzerinden çalışır. Bu
+durumda veri sorumlusu destinasyondur ve DM2find mesajlarınızı onun
+adına işler.
+
+**Ne alıyoruz.** Gönderdiğiniz mesajlar, platformun sizin için
+kullandığı kimlik (WhatsApp'ta telefon numaranız), platform paylaşıyorsa
+profil adınız, diliniz ve saat.
+
+**Platform ne yapar.** Platform mesajlarınızı iletir ve kendi şartları
+ve gizlilik politikası kapsamında kendi işlemesinin ayrı veri
+sorumlusudur: WhatsApp, Facebook Messenger ve Instagram için Meta,
+Telegram için Telegram, WeChat için Tencent ve LINE için LY Corporation.
+Bu platformlar verileri AB dışında işleyebilir; bunu biz kontrol etmeyiz.
+
+**Nasıl kullanıyoruz.** Bu politikada açıklandığı şekilde size yanıt
+vermek için. Bir mesajlaşma kanalından gelen bilgilerinizi reklam için
+kullanmayız.
+
+**Seçenekleriniz.** İstediğiniz zaman mesaj göndermeyi bırakabilir,
+uygulamadaki sohbeti engelleyebilir veya silebilirsiniz. Uygulamada
+silmek, sohbeti sistemlerimizden silmez; sohbetinizin silinmesini
+istiyorsanız destinasyona veya bize başvurun.
+
+**WhatsApp'ta sesli mesajlar.** WhatsApp üzerinden sesli mesaj
+gönderirseniz, asistanın size yanıt verebilmesi için onu metne
+dönüştürürüz. DM2find, dökümü alındıktan sonra sesi saklamaz. Döküm en
+fazla 30 gün saklanır ve ardından silinir.
+
+## Verileri neden ve hangi hukuki dayanakla işliyoruz
+
+Kişisel verileri yalnızca aşağıdaki amaçlar için kullanırız. Veri
+sorumlusu bir destinasyon olduğunda hukuki dayanağı o belirler; listelenen
+dayanaklar normalde geçerli olanlardır.
+
+| Amaç | Hukuki dayanak (GDPR) |
+|---|---|
+| Sorularınızı yanıtlamak ve asistanı çalıştırmak | İstediğiniz hizmeti sunmaya yönelik meşru menfaat veya bir sözleşmenin ifası |
+| Ses ve dikte için mikrofonun kullanılması | Düğmeye dokunduğunuzda ve tarayıcınızda mikrofon erişimine izin verdiğinizde verdiğiniz açık rıza |
+| Güvenlik, kötüye kullanımın önlenmesi ve hataların giderilmesi | Hizmeti güvenli ve çalışır durumda tutmaya yönelik meşru menfaat |
+| Yanıt kalitesini ve hizmeti iyileştirmek | Mümkün olduğunca az kişisel veri kullanarak meşru menfaat |
+| Taleplere, demolara ve satış görüşmelerine yanıt vermek | Meşru menfaat veya talebiniz üzerine sözleşme öncesinde atılan adımlar |
+| Yasal ve muhasebe yükümlülüklerini yerine getirmek | Yasal yükümlülük |
+
+Rızanızı istediğiniz zaman, görüşmeyi sonlandırarak veya tarayıcınızda
+mikrofon erişimini engelleyerek geri çekebilirsiniz. Bu, daha önce
+yapılmış işlemeyi etkilemez. Sohbetlerinizi reklam için veya sizin
+hakkınızda hukuki ya da benzer şekilde önemli sonuçlar doğuran kararlar
+almak için kullanmayız.
+
+## Verilerinizi kimler alır
+
+Kişisel verileri yalnızca aşağıdaki taraflarla ve yalnızca hizmeti
+yürütmek için gerektiği ölçüde paylaşırız. Kişisel veri satmayız.
+
+| Alıcı | Ne yapar | Nerede |
+|---|---|---|
+| Hetzner | Sunucularımızı, veritabanımızı ve sohbet uygulamamızı barındırır | Almanya |
+| Scaleway | Yalnızca AB seçeneği için, sohbette ve seste konuşmadan metne dönüştürme, Mistral dil modeli ve metinden konuşmaya dönüştürme | Fransa ve Hollanda |
+| ElevenLabs | Standart sesli asistanı kullanan destinasyonlar için canlı sesli görüşmeler | Amerika Birleşik Devletleri |
+| OpenAI | Standart sohbet yapısında yanıtları yazan dil modelleri. Birkaç model kullanır ve işi yapabilecek en küçüğünü seçeriz | Amerika Birleşik Devletleri |
+| Tarayıcınızın üreticisi | Kullanırsanız yerleşik dikte (örneğin Chrome'da Google) | Üreticiye bağlı |
+| Destinasyon | Sohbeti veri sorumlusu olarak alır ve anonimleştirilmiş istatistikler alabilir | Destinasyon belirler |
+| Mesajlaşma platformları | Bir destinasyon asistanı orada sunuyorsa WhatsApp, Facebook Messenger, Instagram Direct, Telegram, WeChat ve LINE mesajlarınızı taşır | Platform belirler |
+
+Asistandaki turistik bilgiler kamuya açık ve açık veri kaynaklarından
+gelir. Bu kaynaklar verilerinizi almaz. Yasanın gerektirdiği durumlarda
+veya gizlilik yükümlülüğü olan profesyonel danışmanlara da veri
+açıklayabiliriz.
+
+**Tanıtım randevusu almak.** Bir tanıtım randevusu alırsanız, bunu
+randevuyu oluşturmak için Google Takvim'i kullanan Cal.com üzerinden
+yaparsınız. Adınızı, e-posta adresinizi ve seçtiğiniz saati alır ve
+kendi gizlilik politikaları kapsamında işlerler. Biz de ardından aynı
+bilgileri takvimimizde görürüz.
+
+## AB dışına aktarımlar
+
+Sunucularımız Almanya'dadır. Yalnızca AB seçeneğini seçen destinasyonlar
+ses, dikte ve sohbet işlemesini AB içinde tutar.
+
+Standart yapıda bazı sağlayıcılar verileri Amerika Birleşik
+Devletleri'nde işler: ses için ElevenLabs, sohbet yanıtları için OpenAI
+ve tarayıcı diktesini kullanırsanız tarayıcınızın üreticisi. Sağlayıcı
+sertifikalıysa AB-ABD Veri Gizliliği Çerçevesi'ne, aksi halde Avrupa
+Komisyonu'nun standart sözleşme maddelerine ve sağlayıcının şartlarında
+açıklanan güvencelere dayanırız. Geçerli güvencelerin bir kopyasını
+bizden isteyebilirsiniz. Mesajlaşma platformları, Cal.com ve Google
+verileri kendi şartları kapsamında işler ve bunu AB dışında yapabilir.
+
+## Verileri ne kadar süre saklıyoruz
+
+Kişisel verileri, toplandıkları amaç için gerekenden daha uzun süre
+saklamayız. Uyguladığımız süreler aşağıdadır.
+
+| Veri | Saklama süresi |
+|---|---|
+| Dikte sesi | DM2find tarafından saklanmaz |
+| Canlı sesli görüşme sesi | DM2find tarafından saklanmaz. ElevenLabs'te ses kaydı kapalıdır. |
+| WhatsApp sesli mesajları (ses) | Döküm alındıktan sonra DM2find tarafından saklanmaz |
+| WhatsApp sesli mesaj dökümleri | En fazla 30 gün, ardından silinir |
+| Sohbetler ve sesli görüşme dökümleri (WhatsApp sesli mesaj dökümleri hariç) | Yanıt kalitesini iyileştirmeye yaradıkları sürece, en fazla 12 ay; ardından silinir veya anonimleştirilir |
+| Teknik kayıtlar ve sunucu kayıtları | En fazla 7 gün |
+| Bize gönderdiğiniz e-postalar | Konu çözülene kadar |
+| Muhasebe kayıtları | Yasanın gerektirdiği süre boyunca |
+
+Veri sorumlusu bir destinasyon ise, kendi asistanı için daha kısa bir
+süre belirleyebilir.
+
+## Çerezler ve yerel depolama
+
+Asistan, yalnızca çalışabilmek için tarayıcınızda az miktarda veri
+saklar: sohbetinizi bir arada tutan rastgele bir kimlik ve sayfanın hızlı
+yüklenmesi için destinasyonun renk ve stilinin bir kopyası. Bu, hizmet
+için kesinlikle gereklidir ve izleme ya da reklam için kullanılmaz.
+
+dm2find.ai web sitesi şu anda analiz aracı kullanmamaktadır. Onayınızı
+gerektiren çerezler eklersek önce sizden izin isteriz. Saklanan verileri
+istediğiniz zaman tarayıcı ayarlarınızdan silebilirsiniz.
+
+## Haklarınız, güvenlik ve iletişim
+
+**Haklarınız.** GDPR kapsamında verilerinize erişim, düzeltme, silme,
+işlemenin kısıtlanması ve taşınabilir bir kopya talep edebilirsiniz.
+Meşru menfaate dayalı işlemeye itiraz edebilir ve rızanızı istediğiniz
+zaman geri çekebilirsiniz. Bir ay içinde yanıt veririz. Sohbetiniz bir
+destinasyonun asistanıyla gerçekleştiyse, talebinizi normalde veri
+sorumlusu olan o destinasyona iletebiliriz. Sohbetinizi bulmamıza
+yardımcı olmak için asistanı yaklaşık olarak ne zaman ve nerede
+kullandığınızı bize bildirin.
+
+**Güvenlik.** Şifreli bağlantılar, erişim kontrolleri, Avrupa'da
+barındırma ve destinasyonlar arasında mantıksal ayrım kullanırız. Kişisel
+verilere erişimi, buna ihtiyaç duyan kişiler ve sistemlerle sınırlarız.
+Hiçbir çevrimiçi hizmet tamamen güvenli değildir; bu nedenle lütfen
+sohbette hassas bilgiler paylaşmayın.
+
+**Çocuklar.** Asistan 16 yaşından küçük çocuklara yönelik değildir ve
+onların verilerini bilerek toplamayız.
+
+**Şikâyetler.** Hollanda Veri Koruma Kurumu'na (Autoriteit
+Persoonsgegevens) veya kendi ülkenizdeki yetkili kuruma şikâyette
+bulunabilirsiniz.
+
+**Değişiklikler.** Hizmetimiz veya mevzuat değiştiğinde bu politikayı
+güncelleyecek ve aşağıdaki tarihi değiştireceğiz. Son güncelleme: 30 Ekim
+2026.
+
+**İletişim.** DM2find BV, Hilversum, Hollanda. Ticaret Odası 89552407.
+E-posta: sales@dm2find.ai.

@@ -8,26 +8,53 @@
    kolomnamen komen dan uit data-label (gezet door het script onderaan). */
 import Base from '../layouts/Base.astro';
 
+/* Optional, for pages in several languages (privacy):
+   labels     the fixed words in the page language (default English)
+   notice     translation notice shown above the text
+   languages  the list of versions; the current one is marked
+   lang/og/alternates go to Base (html lang, og:locale, hreflang). */
 interface Props {
   title: string;
   description: string;
   updated: string;
   headings: { depth: number; slug: string; text: string }[];
   other: { href: string; label: string };
+  labels?: { legal: string; updated: string; contents: string };
+  notice?: string;
+  languages?: { label: string; items: { href: string; name: string; tag: string; current: boolean }[] };
+  lang?: string;
+  og?: string;
+  alternates?: { hreflang: string; href: string }[];
 }
-const { title, description, updated, headings, other } = Astro.props;
+const { title, description, updated, headings, other, notice, languages, lang, og, alternates,
+        labels = { legal: 'Legal', updated: 'Last updated', contents: 'Contents' } } = Astro.props;
 const toc = headings.filter(h => h.depth === 2);
 ---
-<Base title={title} description={description}>
+<Base title={title} description={description} lang={lang} og={og} alternates={alternates}>
   <section class="mx-auto max-w-6xl px-5 pt-14 pb-6 lg:pb-10">
-    <p class="mb-3 text-xs font-bold tracking-widest text-(--color-ink-3) uppercase">Legal</p>
+    <p class="mb-3 text-xs font-bold tracking-widest text-(--color-ink-3) uppercase">{labels.legal}</p>
     <h1 class="h-display">{title}</h1>
     <p class="mt-4 text-sm text-(--color-ink-3)">
-      Last updated {updated} · <a href={other.href} class="underline underline-offset-2 hover:text-(--color-ink)">{other.label}</a>
+      {labels.updated} {updated} · <a href={other.href} class="underline underline-offset-2 hover:text-(--color-ink)">{other.label}</a>
     </p>
 
+    {languages && (
+      <nav aria-label={languages.label} class="legal-langs mt-5">
+        <span class="mr-1 text-xs font-semibold text-(--color-ink-3)">{languages.label}:</span>
+        {languages.items.map(l => (
+          l.current
+            ? <span aria-current="page" lang={l.tag}>{l.name}</span>
+            : <a href={l.href} hreflang={l.tag} lang={l.tag}>{l.name}</a>
+        ))}
+      </nav>
+    )}
+
+    {notice && (
+      <p class="mt-5 max-w-[70ch] rounded-xl border border-(--color-line) bg-(--color-paper-2) px-4 py-3 text-sm text-(--color-ink-2)" role="note">{notice}</p>
+    )}
+
     <details class="legal-toc-mobile mt-6 rounded-xl border border-(--color-line) bg-(--color-paper-2) lg:hidden">
-      <summary class="cursor-pointer px-4 py-3 text-sm font-semibold text-(--color-ink)">Contents</summary>
+      <summary class="cursor-pointer px-4 py-3 text-sm font-semibold text-(--color-ink)">{labels.contents}</summary>
       <ol class="space-y-2 px-4 pb-4 text-sm">
         {toc.map(h => (
           <li><a href={`#${h.slug}`} class="text-(--color-ink-2) hover:text-(--color-ink)">{h.text}</a></li>
@@ -37,9 +64,9 @@ const toc = headings.filter(h => h.depth === 2);
   </section>
 
   <section class="mx-auto grid max-w-6xl gap-12 px-5 pb-20 lg:grid-cols-[14rem_minmax(0,1fr)]">
-    <nav aria-label="Contents" class="hidden lg:block">
+    <nav aria-label={labels.contents} class="hidden lg:block">
       <div class="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto">
-        <p class="mb-3 text-xs font-bold tracking-widest text-(--color-ink-3) uppercase">Contents</p>
+        <p class="mb-3 text-xs font-bold tracking-widest text-(--color-ink-3) uppercase">{labels.contents}</p>
         <ol class="legal-toc border-l border-(--color-line) text-sm">
           {toc.map(h => (
             <li><a href={`#${h.slug}`} data-toc={h.slug}>{h.text}</a></li>
@@ -64,6 +91,15 @@ const toc = headings.filter(h => h.depth === 2);
   .legal-toc a[aria-current="true"] { color: var(--color-pine); border-left-color: var(--color-pine); }
 
   .legal-toc-mobile summary::marker { color: var(--color-ink-3); }
+
+  /* Language list: wraps on phones, never scrolls sideways */
+  .legal-langs { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; font-size: .85rem; }
+  .legal-langs a, .legal-langs span[aria-current] {
+    padding: .15rem .6rem; border: 1px solid var(--color-line); border-radius: 999px; white-space: nowrap;
+  }
+  .legal-langs a { color: var(--color-ink-2); }
+  .legal-langs a:hover { color: var(--color-ink); border-color: var(--color-ink-3); }
+  .legal-langs span[aria-current] { color: #fff; background: var(--color-pine); border-color: var(--color-pine); }
 
   /* Lopende tekst op leesbreedte */
   .legal :global(:is(h2, h3, p, ul, ol)) { max-width: 70ch; }

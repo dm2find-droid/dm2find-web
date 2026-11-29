@@ -1,9 +1,11 @@
 ---
+/* The English original. It stays at /privacy: that URL is in the Meta, TikTok
+   and other app settings. The translations are at /<code>/privacy/
+   (src/pages/[locale]/privacy.astro); the English text prevails. */
 import LegalPage from '../components/LegalPage.astro';
 import { Content, getHeadings } from '../legal/privacy.md';
+import { privacyPageProps } from '../i18n/privacy';
 ---
-<LegalPage title="Privacy policy" updated="30 October 2026"
-           description="What personal data DM2find processes when you use our website, chat and voice assistants, who receives it, and your rights."
-           headings={getHeadings()} other={{ href: '/terms', label: 'Terms and conditions' }}>
+<LegalPage {...privacyPageProps('en', Astro.site)} headings={getHeadings()}>
   <Content />
 </LegalPage>

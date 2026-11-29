@@ -1,0 +1,239 @@
+## Wie we zijn en waar deze verklaring over gaat
+
+DM2find BV ("DM2find", "wij") bouwt een AI-reisconciërge voor
+toeristische organisaties en destinatiemarketingorganisaties
+("bestemmingen") en voor de bezoekers die hem gebruiken. We zijn
+gevestigd in Hilversum (KvK-nummer 89552407). Je bereikt ons via
+sales@dm2find.ai.
+
+Deze verklaring legt uit welke persoonsgegevens we verwerken, waarom,
+wie ze ontvangt en welke rechten je hebt. Ze geldt voor de website
+dm2find.ai, de chatassistent op websites van bestemmingen, in de
+schermvullende chat op chat.dm2find.ai en in ingebouwde widgets,
+spraakgesprekken, dicteren en elk berichtenkanaal dat een bestemming
+aanzet.
+
+Onze rol hangt af van waar je bent. Praat je met de assistent van een
+bestemming, dan bepaalt die bestemming waarom en hoe je gesprek wordt
+gebruikt en is zij normaal gesproken de verwerkingsverantwoordelijke.
+DM2find verwerkt de gegevens dan namens haar als verwerker. Voor onze
+eigen website, demo's en verkoopgesprekken is DM2find de
+verwerkingsverantwoordelijke. De naam en het logo van een bestemming in
+een demo laten zien over welke plaats de assistent gaat; ze betekenen
+niet dat de bestemming klant bij ons is.
+
+Je praat met een AI. De antwoorden kunnen onvolledig of fout zijn.
+Controleer openingstijden, prijzen en boekingen daarom bij de aanbieder
+voordat je erop vertrouwt.
+
+## Welke gegevens we verwerken
+
+Je hebt geen account nodig om de assistent te gebruiken. Afhankelijk van
+hoe je hem gebruikt, verwerken we het volgende.
+
+| Gegevens | Wat het omvat |
+|---|---|
+| Chat | De berichten die je typt of aantikt, de antwoorden van de assistent, de taal en het tijdstip |
+| Spraakgesprek | Je spraak tijdens een live spraakgesprek, de uitgeschreven tekst daarvan en het gesproken antwoord van de assistent |
+| Dicteren | Een korte opname als je op de microfoon in het tekstvak tikt, omgezet naar tekst |
+| Locatie en voorkeuren | De bestemming of stad die je kiest, en alles wat je de assistent vertelt, zoals data, eten of interesses. Een precieze locatie alleen als je die zelf deelt |
+| Technische gegevens | IP-adres, browser- en apparaattype, taal, de pagina waar je vandaan kwam en een willekeurige sessie-ID |
+| Contactgegevens | Alleen als je ons zelf mailt of een rondleiding boekt: je naam, e-mailadres en bericht. We vragen in de chat en op deze website niet om contactgegevens |
+
+Deel geen gevoelige informatie in de chat, zoals gezondheidsgegevens,
+wachtwoorden of creditcardnummers. De assistent heeft die niet nodig.
+
+## Hoe spraak en dicteren werken
+
+De microfoon wordt pas gebruikt nadat je op een knop tikt, en je browser
+vraagt eerst toestemming. Je kunt op elk moment stoppen. Een live
+spraakgesprek stopt automatisch na vijf minuten.
+
+**Dicteren in de browser.** Bij sommige bestemmingen gebruikt de
+microfoonknop in het tekstvak de ingebouwde spraakherkenning van je
+browser. In Chrome bijvoorbeeld verwerkt Google het geluid, onder het
+eigen privacybeleid van Google. DM2find heeft geen zeggenschap over dat
+geluid en ontvangt het niet.
+
+**Spraakassistent (standaard).** Bij bestemmingen met een live
+spraakassistent wordt je geluid gestreamd naar ElevenLabs, dat je spraak
+omzet in tekst en het gesproken antwoord maakt. Geluidsopname staat bij
+ElevenLabs uit, dus het geluid zelf wordt niet bewaard. De uitgeschreven
+tekst verschijnt in de chat, zodat je kunt meelezen. ElevenLabs verwerkt
+deze gegevens in de Verenigde Staten.
+
+**Alleen-EU-optie.** Bestemmingen kunnen kiezen voor een volledig
+Europese opzet. Het geluid van dicteren wordt dan in je browser
+opgenomen, omgezet in een kort geluidsbestand en via onze eigen servers
+in Duitsland naar een spraak-naar-tekstdienst van Scaleway in de EU
+gestuurd. De Europese spraakassistent en de Europese chat gebruiken open
+modellen voor luisteren en spreken en Mistral voor de antwoorden, allemaal
+gehost door Scaleway in Frankrijk en Nederland, met het zoeken in de
+gegevens van de bestemming op onze eigen servers in Duitsland. Er is
+geen Amerikaanse aanbieder bij betrokken.
+
+DM2find bewaart geen geluid van dicteren. De workflow die het verwerkt,
+is zo ingesteld dat hij het geluid en de tekst na een geslaagd verzoek
+niet bewaart. Uitgeschreven spraakgesprekken zijn anoniem en worden
+alleen bewaard zolang ze helpen de kwaliteit van de antwoorden te
+verbeteren, en nooit langer dan 12 maanden. Uitgeschreven spraakberichten
+die via WhatsApp zijn gestuurd, zijn een uitzondering: die bewaren we
+maximaal 30 dagen (zie "Berichtenkanalen").
+
+## Berichtenkanalen
+
+Een bestemming kan de assistent aanbieden via WhatsApp, Facebook
+Messenger, Instagram Direct, Telegram, WeChat of LINE. In productie
+draait dat altijd op het eigen account van de bestemming op dat
+platform. De bestemming is dan de verwerkingsverantwoordelijke, en
+DM2find verwerkt je berichten namens haar.
+
+**Wat we ontvangen.** De berichten die je stuurt, de ID die het platform
+voor jou gebruikt (bij WhatsApp is dat je telefoonnummer), je profielnaam
+als het platform die doorgeeft, je taal en het tijdstip.
+
+**Wat het platform doet.** Het platform bezorgt je berichten en is zelf
+verwerkingsverantwoordelijke voor zijn eigen verwerking, onder zijn eigen
+voorwaarden en privacybeleid: Meta voor WhatsApp, Facebook Messenger en
+Instagram, Telegram voor Telegram, Tencent voor WeChat en LY Corporation
+voor LINE. Deze platforms kunnen gegevens buiten de EU verwerken; daar
+hebben wij geen invloed op.
+
+**Hoe we ze gebruiken.** Om je te antwoorden, zoals in deze verklaring
+beschreven. We gebruiken je gegevens uit een berichtenkanaal niet voor
+reclame.
+
+**Je keuzes.** Je kunt altijd stoppen met berichten sturen, en de chat in
+de app blokkeren of verwijderen. Verwijderen in de app verwijdert het
+gesprek niet uit onze systemen. Vraag het de bestemming of ons als je wilt
+dat je gesprek wordt verwijderd.
+
+**Spraakberichten via WhatsApp.** Stuur je via WhatsApp een spraakbericht,
+dan zetten we het om in tekst zodat de assistent je kan antwoorden.
+DM2find bewaart het geluid niet meer zodra het is uitgeschreven. De tekst
+wordt maximaal 30 dagen bewaard en daarna verwijderd.
+
+## Waarom we gegevens verwerken en op welke grondslag
+
+We gebruiken persoonsgegevens alleen voor de doelen hieronder. Als een
+bestemming de verwerkingsverantwoordelijke is, bepaalt zij de grondslag;
+de genoemde grondslagen zijn die normaal van toepassing zijn.
+
+| Doel | Grondslag (AVG) |
+|---|---|
+| Je vragen beantwoorden en de assistent laten werken | Gerechtvaardigd belang bij het leveren van de dienst waar je om vroeg, of uitvoering van een overeenkomst |
+| Gebruik van de microfoon voor spraak en dicteren | Je toestemming, gegeven als je op de knop tikt en in je browser toegang tot de microfoon toestaat |
+| Beveiliging, misbruik voorkomen en fouten herstellen | Gerechtvaardigd belang bij een veilige en werkende dienst |
+| De kwaliteit van de antwoorden en de dienst verbeteren | Gerechtvaardigd belang, met zo weinig mogelijk persoonsgegevens |
+| Vragen, demo's en verkoopgesprekken beantwoorden | Gerechtvaardigd belang, of maatregelen op jouw verzoek voordat een overeenkomst wordt gesloten |
+| Wettelijke en boekhoudkundige verplichtingen | Wettelijke verplichting |
+
+Je kunt je toestemming altijd intrekken door het gesprek te beëindigen of
+de toegang tot de microfoon in je browser te blokkeren. Dat heeft geen
+gevolgen voor verwerking die al heeft plaatsgevonden. We gebruiken je
+gesprekken niet voor reclame en niet voor besluiten die rechtsgevolgen of
+vergelijkbaar ingrijpende gevolgen voor je hebben.
+
+## Wie je gegevens ontvangt
+
+We delen persoonsgegevens alleen met de partijen hieronder, en alleen voor
+zover nodig om de dienst te leveren. We verkopen geen persoonsgegevens.
+
+| Ontvanger | Wat ze doen | Waar |
+|---|---|---|
+| Hetzner | Host onze servers, database en chatapplicatie | Duitsland |
+| Scaleway | Spraak-naar-tekst, het taalmodel van Mistral en tekst-naar-spraak voor de alleen-EU-optie, in chat en spraak | Frankrijk en Nederland |
+| ElevenLabs | Live spraakgesprekken voor bestemmingen die de standaard spraakassistent gebruiken | Verenigde Staten |
+| OpenAI | Taalmodellen die de antwoorden schrijven in de standaard chatopzet. We gebruiken meerdere modellen en kiezen het kleinste dat de taak aankan | Verenigde Staten |
+| De maker van je browser | Ingebouwd dicteren, als je dat gebruikt (bijvoorbeeld Google in Chrome) | Hangt af van de maker |
+| De bestemming | Ontvangt het gesprek als verwerkingsverantwoordelijke en kan geanonimiseerde statistieken ontvangen | Bepaald door de bestemming |
+| Berichtenplatforms | WhatsApp, Facebook Messenger, Instagram Direct, Telegram, WeChat en LINE vervoeren je berichten als een bestemming de assistent daar aanbiedt | Bepaald door het platform |
+
+Toeristische informatie in de assistent komt uit openbare en open
+gegevensbronnen. Die bronnen ontvangen je gegevens niet. We kunnen
+gegevens ook verstrekken als de wet dat vereist, of aan professionele
+adviseurs met een geheimhoudingsplicht.
+
+**Een rondleiding boeken.** Boek je een rondleiding, dan doe je dat via
+Cal.com, dat Google Agenda gebruikt om de afspraak te maken. Zij
+ontvangen je naam, e-mailadres en gekozen tijdstip en verwerken die onder
+hun eigen privacybeleid. Wij zien dezelfde gegevens daarna in onze
+agenda.
+
+## Doorgifte buiten de EU
+
+Onze servers staan in Duitsland. Bestemmingen die kiezen voor de
+alleen-EU-optie houden de verwerking van spraak, dicteren en chat binnen
+de EU.
+
+In de standaardopzet verwerken sommige aanbieders gegevens in de
+Verenigde Staten: ElevenLabs voor spraak, OpenAI voor de antwoorden in de
+chat, en de maker van je browser als je dicteren in de browser gebruikt.
+We baseren ons op het EU-VS Data Privacy Framework als de aanbieder
+daarvoor gecertificeerd is, en anders op de standaardcontractbepalingen
+van de Europese Commissie, samen met de waarborgen in de voorwaarden van
+de aanbieder. Je kunt ons om een kopie van de geldende waarborgen vragen.
+Berichtenplatforms, Cal.com en Google verwerken gegevens onder hun eigen
+voorwaarden en kunnen dat buiten de EU doen.
+
+## Hoe lang we gegevens bewaren
+
+We bewaren persoonsgegevens niet langer dan nodig voor het doel waarvoor
+ze zijn verzameld. Dit zijn de termijnen die we hanteren.
+
+| Gegevens | Bewaartermijn |
+|---|---|
+| Geluid van dicteren | Niet bewaard door DM2find |
+| Geluid van live spraakgesprekken | Niet bewaard door DM2find. Geluidsopname staat bij ElevenLabs uit. |
+| Spraakberichten via WhatsApp (geluid) | Niet bewaard door DM2find na het uitschrijven |
+| Uitgeschreven spraakberichten via WhatsApp | Maximaal 30 dagen, daarna verwijderd |
+| Chatgesprekken en uitgeschreven spraakgesprekken, behalve uitgeschreven WhatsApp-spraakberichten | Zolang ze helpen de kwaliteit van de antwoorden te verbeteren, en maximaal 12 maanden; daarna verwijderd of geanonimiseerd |
+| Technische en serverlogs | Tot 7 dagen |
+| E-mails die je ons stuurt | Tot de zaak is afgehandeld |
+| Boekhouding | Zo lang als de wet voorschrijft |
+
+Als een bestemming de verwerkingsverantwoordelijke is, kan zij voor haar
+eigen assistent een kortere termijn instellen.
+
+## Cookies en lokale opslag
+
+De assistent slaat een kleine hoeveelheid gegevens op in je browser,
+alleen om te kunnen werken: een willekeurige ID die je gesprek bij elkaar
+houdt, en een kopie van de kleuren en de stijl van de bestemming zodat de
+pagina snel laadt. Dit is strikt noodzakelijk voor de dienst en wordt niet
+gebruikt voor tracking of reclame.
+
+De website dm2find.ai gebruikt op dit moment geen analytics. Als we
+cookies toevoegen waarvoor je toestemming nodig is, vragen we die eerst.
+Je kunt opgeslagen gegevens altijd wissen in de instellingen van je
+browser.
+
+## Je rechten, beveiliging en contact
+
+**Je rechten.** Onder de AVG kun je ons vragen om inzage in je gegevens,
+correctie, verwijdering, beperking van de verwerking en een overdraagbare
+kopie. Je kunt bezwaar maken tegen verwerking op basis van gerechtvaardigd
+belang en je toestemming altijd intrekken. We antwoorden binnen een maand.
+Vond je gesprek plaats met de assistent van een bestemming, dan kunnen we
+je verzoek doorsturen naar die bestemming, die normaal gesproken de
+verwerkingsverantwoordelijke is. Vertel ons ongeveer wanneer en waar je de
+assistent gebruikte, zodat we je gesprek kunnen vinden.
+
+**Beveiliging.** We gebruiken versleutelde verbindingen,
+toegangscontrole, Europese hosting en logische scheiding tussen
+bestemmingen. Toegang tot persoonsgegevens beperken we tot de mensen en
+systemen die die nodig hebben. Geen enkele online dienst is volledig
+veilig, dus deel geen gevoelige gegevens in de chat.
+
+**Kinderen.** De assistent is niet bedoeld voor kinderen onder de 16, en
+we verzamelen niet bewust hun gegevens.
+
+**Klachten.** Je kunt een klacht indienen bij de Autoriteit
+Persoonsgegevens of bij de toezichthouder in je eigen land.
+
+**Wijzigingen.** We passen deze verklaring aan als onze dienst of de wet
+verandert, en wijzigen dan de datum hieronder. Laatst bijgewerkt:
+30 oktober 2026.
+
+**Contact.** DM2find BV, Hilversum, Nederland. KvK 89552407. E-mail:
+sales@dm2find.ai.

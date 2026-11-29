@@ -1,0 +1,248 @@
+## Wer wir sind und wofür diese Erklärung gilt
+
+DM2find BV („DM2find“, „wir“) entwickelt einen KI-Reiseconcierge für
+Tourismusorganisationen und Destinationsmarketing-Organisationen
+(„Destinationen“) und für die Besucherinnen und Besucher, die ihn nutzen.
+Wir haben unseren Sitz in Hilversum, Niederlande (Handelskammernummer
+89552407). Sie erreichen uns unter sales@dm2find.ai.
+
+Diese Erklärung beschreibt, welche personenbezogenen Daten wir
+verarbeiten, warum, wer sie erhält und welche Rechte Sie haben. Sie gilt
+für die Website dm2find.ai, den Chat-Assistenten auf Websites von
+Destinationen, im Vollbild-Chat auf chat.dm2find.ai und in eingebetteten
+Widgets, für Sprachgespräche, Diktieren und jeden Messaging-Kanal, den
+eine Destination aktiviert.
+
+Unsere Rolle hängt davon ab, wo Sie sich befinden. Wenn Sie mit dem
+Assistenten einer Destination sprechen, entscheidet die Destination,
+warum und wie Ihr Gespräch genutzt wird, und ist in der Regel die
+Verantwortliche. DM2find verarbeitet die Daten dann in ihrem Auftrag als
+Auftragsverarbeiter. Für unsere eigene Website, Demos und
+Vertriebsgespräche ist DM2find der Verantwortliche. Name und Logo einer
+Destination in einer Demo zeigen, welchen Ort der Assistent abdeckt; sie
+bedeuten nicht, dass die Destination unsere Kundin ist.
+
+Sie sprechen mit einer KI. Ihre Antworten können unvollständig oder
+falsch sein. Prüfen Sie Öffnungszeiten, Preise und Buchungen daher beim
+Anbieter, bevor Sie sich darauf verlassen.
+
+## Welche Daten wir verarbeiten
+
+Sie brauchen kein Konto, um den Assistenten zu nutzen. Je nach Nutzung
+verarbeiten wir Folgendes.
+
+| Daten | Was dazugehört |
+|---|---|
+| Chat | Die Nachrichten, die Sie eingeben oder antippen, die Antworten des Assistenten, die Sprache und die Uhrzeit |
+| Sprachgespräch | Ihre Sprache während eines Live-Sprachgesprächs, deren Transkript und die gesprochene Antwort des Assistenten |
+| Diktieren | Eine kurze Aufnahme, wenn Sie im Textfeld auf das Mikrofon tippen, in Text umgewandelt |
+| Ort und Vorlieben | Die Destination oder Stadt, die Sie wählen, und alles, was Sie dem Assistenten erzählen, etwa Daten, Essen oder Interessen. Ein genauer Standort nur, wenn Sie ihn selbst teilen |
+| Technische Daten | IP-Adresse, Browser- und Gerätetyp, Sprache, die Seite, von der Sie kamen, und eine zufällige Sitzungskennung |
+| Kontaktdaten | Nur wenn Sie uns von sich aus schreiben oder eine Vorführung buchen: Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht. Im Chat und auf dieser Website fragen wir nicht nach Kontaktdaten |
+
+Bitte geben Sie im Chat keine sensiblen Informationen weiter, etwa
+Gesundheitsdaten, Passwörter oder Kreditkartennummern. Der Assistent
+braucht sie nicht.
+
+## Wie Sprache und Diktieren funktionieren
+
+Das Mikrofon wird erst genutzt, nachdem Sie auf eine Schaltfläche
+getippt haben, und Ihr Browser fragt zuerst um Erlaubnis. Sie können
+jederzeit aufhören. Ein Live-Sprachgespräch endet automatisch nach fünf
+Minuten.
+
+**Diktieren im Browser.** Bei manchen Destinationen nutzt die
+Mikrofon-Schaltfläche im Textfeld die eingebaute Spracherkennung Ihres
+Browsers. In Chrome zum Beispiel verarbeitet Google den Ton nach seiner
+eigenen Datenschutzerklärung. DM2find hat darauf keinen Einfluss und
+erhält diesen Ton nicht.
+
+**Sprachassistent (Standard).** Bei Destinationen mit einem
+Live-Sprachassistenten wird Ihr Ton an ElevenLabs gestreamt, das Ihre
+Sprache in Text umwandelt und die gesprochene Antwort erzeugt. Die
+Tonaufnahme ist bei ElevenLabs abgeschaltet, der Ton selbst wird also
+nicht gespeichert. Das Transkript erscheint im Chat, damit Sie
+mitlesen können. ElevenLabs verarbeitet diese Daten in den Vereinigten
+Staaten.
+
+**Nur-EU-Option.** Destinationen können eine vollständig europäische
+Lösung wählen. Der Ton beim Diktieren wird dann in Ihrem Browser
+aufgenommen, in eine kurze Audiodatei umgewandelt und über unsere eigenen
+Server in Deutschland an einen Spracherkennungsdienst von Scaleway in der
+EU gesendet. Der europäische Sprachassistent und der europäische Chat
+nutzen offene Modelle zum Zuhören und Sprechen und Mistral für die
+Antworten, alles gehostet von Scaleway in Frankreich und den
+Niederlanden; die Suche in den Daten der Destination läuft auf unseren
+eigenen Servern in Deutschland. Kein US-Anbieter ist beteiligt.
+
+DM2find speichert keinen Diktier-Ton. Der Ablauf, der ihn verarbeitet,
+ist so eingestellt, dass er den Ton und den daraus erzeugten Text nach
+einer erfolgreichen Anfrage nicht aufbewahrt. Transkripte von
+Sprachgesprächen sind anonym und werden nur so lange aufbewahrt, wie sie
+helfen, die Qualität der Antworten zu verbessern, höchstens 12 Monate.
+Eine Ausnahme sind Transkripte von Sprachnachrichten über WhatsApp: Sie
+werden höchstens 30 Tage aufbewahrt (siehe „Messaging-Kanäle“).
+
+## Messaging-Kanäle
+
+Eine Destination kann den Assistenten über WhatsApp, Facebook Messenger,
+Instagram Direct, Telegram, WeChat oder LINE anbieten. Im Echtbetrieb
+läuft das immer über das eigene Konto der Destination auf dieser
+Plattform. Die Destination ist dann die Verantwortliche, und DM2find
+verarbeitet Ihre Nachrichten in ihrem Auftrag.
+
+**Was wir erhalten.** Die Nachrichten, die Sie senden, die Kennung, die
+die Plattform für Sie verwendet (bei WhatsApp Ihre Telefonnummer), Ihren
+Profilnamen, falls die Plattform ihn weitergibt, Ihre Sprache und die
+Uhrzeit.
+
+**Was die Plattform tut.** Die Plattform stellt Ihre Nachrichten zu und
+ist für ihre eigene Verarbeitung selbst verantwortlich, nach ihren
+eigenen Bedingungen und Datenschutzerklärungen: Meta für WhatsApp,
+Facebook Messenger und Instagram, Telegram für Telegram, Tencent für
+WeChat und LY Corporation für LINE. Diese Plattformen können Daten
+außerhalb der EU verarbeiten; darauf haben wir keinen Einfluss.
+
+**Wie wir sie nutzen.** Um Ihnen zu antworten, wie in dieser Erklärung
+beschrieben. Wir nutzen Ihre Daten aus einem Messaging-Kanal nicht für
+Werbung.
+
+**Ihre Möglichkeiten.** Sie können jederzeit aufhören zu schreiben und
+den Chat in der App blockieren oder löschen. Das Löschen in der App
+löscht das Gespräch nicht aus unseren Systemen. Wenden Sie sich an die
+Destination oder an uns, wenn Ihr Gespräch gelöscht werden soll.
+
+**Sprachnachrichten über WhatsApp.** Wenn Sie über WhatsApp eine
+Sprachnachricht senden, wandeln wir sie in Text um, damit der Assistent
+antworten kann. DM2find speichert den Ton nach der Transkription nicht.
+Das Transkript wird höchstens 30 Tage aufbewahrt und dann gelöscht.
+
+## Warum wir Daten verarbeiten und auf welcher Grundlage
+
+Wir nutzen personenbezogene Daten nur für die unten genannten Zwecke. Ist
+eine Destination die Verantwortliche, bestimmt sie die Rechtsgrundlage;
+die genannten Grundlagen sind die, die üblicherweise gelten.
+
+| Zweck | Rechtsgrundlage (DSGVO) |
+|---|---|
+| Ihre Fragen beantworten und den Assistenten betreiben | Berechtigtes Interesse an der Erbringung des von Ihnen gewünschten Dienstes oder Erfüllung eines Vertrags |
+| Nutzung des Mikrofons für Sprache und Diktieren | Ihre Einwilligung, die Sie geben, wenn Sie auf die Schaltfläche tippen und den Mikrofonzugriff im Browser erlauben |
+| Sicherheit, Missbrauchsvermeidung und Fehlerbehebung | Berechtigtes Interesse an einem sicheren und funktionierenden Dienst |
+| Verbesserung der Antwortqualität und des Dienstes | Berechtigtes Interesse, mit möglichst wenigen personenbezogenen Daten |
+| Beantwortung von Anfragen, Demos und Vertriebsgesprächen | Berechtigtes Interesse oder vorvertragliche Maßnahmen auf Ihre Anfrage |
+| Erfüllung gesetzlicher und buchhalterischer Pflichten | Rechtliche Verpflichtung |
+
+Sie können Ihre Einwilligung jederzeit widerrufen, indem Sie das Gespräch
+beenden oder den Mikrofonzugriff in Ihrem Browser sperren. Das berührt
+die bereits erfolgte Verarbeitung nicht. Wir nutzen Ihre Gespräche nicht
+für Werbung und nicht für Entscheidungen, die Ihnen gegenüber rechtliche
+Wirkung entfalten oder Sie in ähnlicher Weise erheblich beeinträchtigen.
+
+## Wer Ihre Daten erhält
+
+Wir geben personenbezogene Daten nur an die unten genannten Empfänger
+weiter, und nur soweit für den Betrieb des Dienstes nötig. Wir verkaufen
+keine personenbezogenen Daten.
+
+| Empfänger | Was sie tun | Wo |
+|---|---|---|
+| Hetzner | Hostet unsere Server, unsere Datenbank und die Chat-Anwendung | Deutschland |
+| Scaleway | Spracherkennung, das Sprachmodell von Mistral und Sprachausgabe für die Nur-EU-Option, im Chat und bei Sprache | Frankreich und Niederlande |
+| ElevenLabs | Live-Sprachgespräche für Destinationen, die den Standard-Sprachassistenten nutzen | Vereinigte Staaten |
+| OpenAI | Sprachmodelle, die in der Standard-Chatlösung die Antworten schreiben. Wir nutzen mehrere Modelle und wählen das kleinste, das die Aufgabe erfüllt | Vereinigte Staaten |
+| Der Hersteller Ihres Browsers | Eingebautes Diktieren, falls Sie es nutzen (zum Beispiel Google in Chrome) | Je nach Hersteller |
+| Die Destination | Erhält das Gespräch als Verantwortliche und kann anonymisierte Statistiken erhalten | Von der Destination festgelegt |
+| Messaging-Plattformen | WhatsApp, Facebook Messenger, Instagram Direct, Telegram, WeChat und LINE übermitteln Ihre Nachrichten, wenn eine Destination den Assistenten dort anbietet | Von der Plattform festgelegt |
+
+Touristische Informationen im Assistenten stammen aus öffentlichen und
+offenen Datenquellen. Diese Quellen erhalten Ihre Daten nicht. Wir können
+Daten auch offenlegen, wenn das Gesetz es verlangt, oder gegenüber
+beruflichen Beratern, die zur Verschwiegenheit verpflichtet sind.
+
+**Eine Vorführung buchen.** Wenn Sie eine Vorführung buchen, tun Sie das
+über Cal.com, das den Termin mit Google Kalender anlegt. Diese erhalten
+Ihren Namen, Ihre E-Mail-Adresse und den gewählten Zeitpunkt und
+verarbeiten sie nach ihren eigenen Datenschutzerklärungen. Wir sehen
+dieselben Angaben dann in unserem Kalender.
+
+## Übermittlungen außerhalb der EU
+
+Unsere Server stehen in Deutschland. Destinationen, die die Nur-EU-Option
+wählen, halten die Verarbeitung von Sprache, Diktieren und Chat innerhalb
+der EU.
+
+In der Standardlösung verarbeiten einige Anbieter Daten in den
+Vereinigten Staaten: ElevenLabs für Sprache, OpenAI für die Antworten im
+Chat und der Hersteller Ihres Browsers, wenn Sie das Diktieren im Browser
+nutzen. Wir stützen uns auf das EU-US Data Privacy Framework, wenn der
+Anbieter zertifiziert ist, und andernfalls auf die
+Standardvertragsklauseln der Europäischen Kommission, zusammen mit den in
+den Bedingungen des Anbieters beschriebenen Garantien. Sie können bei uns
+eine Kopie der geltenden Garantien anfordern. Messaging-Plattformen,
+Cal.com und Google verarbeiten Daten nach ihren eigenen Bedingungen und
+können dies außerhalb der EU tun.
+
+## Wie lange wir Daten aufbewahren
+
+Wir bewahren personenbezogene Daten nicht länger auf, als es für den
+Zweck nötig ist, zu dem sie erhoben wurden. Diese Fristen wenden wir an.
+
+| Daten | Aufbewahrung |
+|---|---|
+| Diktier-Ton | Wird von DM2find nicht gespeichert |
+| Ton von Live-Sprachgesprächen | Wird von DM2find nicht gespeichert. Die Tonaufnahme ist bei ElevenLabs abgeschaltet. |
+| Sprachnachrichten über WhatsApp (Ton) | Wird von DM2find nach der Transkription nicht gespeichert |
+| Transkripte von WhatsApp-Sprachnachrichten | Höchstens 30 Tage, dann gelöscht |
+| Chatgespräche und Transkripte von Sprachgesprächen, außer Transkripte von WhatsApp-Sprachnachrichten | So lange sie helfen, die Antwortqualität zu verbessern, höchstens 12 Monate, dann gelöscht oder anonymisiert |
+| Technische und Server-Protokolle | Bis zu 7 Tage |
+| E-Mails, die Sie uns senden | Bis die Angelegenheit erledigt ist |
+| Buchhaltungsunterlagen | So lange, wie das Gesetz es verlangt |
+
+Ist eine Destination die Verantwortliche, kann sie für ihren eigenen
+Assistenten eine kürzere Frist festlegen.
+
+## Cookies und lokaler Speicher
+
+Der Assistent speichert eine kleine Datenmenge in Ihrem Browser, nur damit
+er funktioniert: eine zufällige Kennung, die Ihr Gespräch zusammenhält,
+und eine Kopie der Farben und des Stils der Destination, damit die Seite
+schnell lädt. Das ist für den Dienst unbedingt erforderlich und wird
+nicht für Tracking oder Werbung genutzt.
+
+Die Website dm2find.ai verwendet derzeit keine Analysedienste. Fügen wir
+Cookies hinzu, die Ihre Einwilligung brauchen, fragen wir zuerst danach.
+Sie können gespeicherte Daten jederzeit in den Einstellungen Ihres
+Browsers löschen.
+
+## Ihre Rechte, Sicherheit und Kontakt
+
+**Ihre Rechte.** Nach der DSGVO können Sie Auskunft über Ihre Daten,
+Berichtigung, Löschung, Einschränkung der Verarbeitung und eine
+übertragbare Kopie verlangen. Sie können der Verarbeitung auf Grundlage
+berechtigter Interessen widersprechen und Ihre Einwilligung jederzeit
+widerrufen. Wir antworten innerhalb eines Monats. Fand Ihr Gespräch mit
+dem Assistenten einer Destination statt, können wir Ihre Anfrage an diese
+Destination weiterleiten, die in der Regel die Verantwortliche ist.
+Damit wir Ihr Gespräch finden, nennen Sie uns ungefähr, wann und wo Sie
+den Assistenten genutzt haben.
+
+**Sicherheit.** Wir nutzen verschlüsselte Verbindungen,
+Zugriffskontrollen, europäisches Hosting und eine logische Trennung
+zwischen Destinationen. Den Zugriff auf personenbezogene Daten
+beschränken wir auf die Personen und Systeme, die ihn brauchen. Kein
+Onlinedienst ist vollkommen sicher; geben Sie daher im Chat keine
+sensiblen Angaben weiter.
+
+**Kinder.** Der Assistent richtet sich nicht an Kinder unter 16 Jahren,
+und wir erheben ihre Daten nicht wissentlich.
+
+**Beschwerden.** Sie können sich bei der niederländischen
+Datenschutzbehörde (Autoriteit Persoonsgegevens) oder bei der Behörde in
+Ihrem eigenen Land beschweren.
+
+**Änderungen.** Wir aktualisieren diese Erklärung, wenn sich unser Dienst
+oder das Recht ändert, und passen das Datum unten an. Zuletzt
+aktualisiert: 30. Oktober 2026.
+
+**Kontakt.** DM2find BV, Hilversum, Niederlande. Handelskammer 89552407.
+E-Mail: sales@dm2find.ai.

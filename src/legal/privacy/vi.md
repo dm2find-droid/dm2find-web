@@ -1,0 +1,126 @@
+## Chúng tôi là ai và chính sách này áp dụng cho những gì
+
+DM2find BV ("DM2find" hoặc "chúng tôi") xây dựng trợ lý du lịch AI cho các cơ quan du lịch và tổ chức tiếp thị điểm đến ("điểm đến") và cho du khách sử dụng trợ lý. Chúng tôi có trụ sở tại Hilversum, Hà Lan (số đăng ký Phòng Thương mại 89552407). Bạn có thể liên hệ với chúng tôi qua sales@dm2find.ai.
+
+Chính sách này giải thích chúng tôi xử lý những dữ liệu cá nhân nào, vì sao, ai nhận được dữ liệu đó và bạn có những quyền gì. Chính sách áp dụng cho trang web dm2find.ai, trợ lý trò chuyện trên trang web của các điểm đến, trong giao diện trò chuyện toàn màn hình tại chat.dm2find.ai và trong tiện ích nhúng, các cuộc trò chuyện bằng giọng nói, tính năng đọc chính tả và mọi kênh nhắn tin mà một điểm đến bật.
+
+Vai trò của chúng tôi phụ thuộc vào nơi bạn sử dụng. Khi bạn trò chuyện với trợ lý của một điểm đến, điểm đến đó quyết định vì sao và bằng cách nào cuộc trò chuyện của bạn được sử dụng, và thường là bên kiểm soát dữ liệu. Khi đó DM2find xử lý dữ liệu thay mặt điểm đến với tư cách là bên xử lý dữ liệu. Đối với trang web, các buổi trình diễn và trao đổi bán hàng của chính chúng tôi, DM2find là bên kiểm soát dữ liệu. Tên và logo của một điểm đến trong bản trình diễn chỉ cho biết những địa điểm mà trợ lý bao quát, không có nghĩa điểm đến đó là khách hàng của chúng tôi.
+
+Bạn đang trò chuyện với AI. Câu trả lời có thể chưa đầy đủ hoặc sai, vì vậy hãy kiểm tra giờ mở cửa, giá cả và thông tin đặt chỗ với nhà cung cấp trước khi dựa vào đó.
+
+## Chúng tôi xử lý những dữ liệu nào
+
+Bạn không cần tài khoản để sử dụng trợ lý. Tùy theo cách bạn sử dụng, chúng tôi xử lý các dữ liệu sau.
+
+| Dữ liệu | Bao gồm |
+|---|---|
+| Trò chuyện | Tin nhắn bạn gõ hoặc chạm chọn, câu trả lời của trợ lý, ngôn ngữ và thời gian |
+| Trò chuyện bằng giọng nói | Giọng nói của bạn trong cuộc trò chuyện trực tiếp bằng giọng nói, bản ghi văn bản của nó và câu trả lời bằng giọng nói của trợ lý |
+| Đọc chính tả | Một đoạn ghi âm ngắn khi bạn chạm vào micrô trong ô văn bản, được chuyển thành văn bản |
+| Địa điểm và sở thích | Điểm đến hoặc thành phố bạn chọn và bất cứ điều gì bạn cho trợ lý biết, chẳng hạn ngày, món ăn hoặc sở thích. Vị trí chính xác chỉ khi bạn tự chọn chia sẻ |
+| Dữ liệu kỹ thuật | Địa chỉ IP, loại trình duyệt và thiết bị, ngôn ngữ, trang giới thiệu và một mã định danh phiên ngẫu nhiên |
+| Thông tin liên hệ | Chỉ khi bạn tự gửi email cho chúng tôi hoặc đặt lịch trình diễn: tên, địa chỉ email và tin nhắn của bạn. Chúng tôi không yêu cầu thông tin liên hệ trong trò chuyện hoặc trên trang web này |
+
+Vui lòng không chia sẻ thông tin nhạy cảm trong trò chuyện, chẳng hạn thông tin sức khỏe, mật khẩu hoặc số thẻ thanh toán. Trợ lý không cần những thông tin đó.
+
+## Giọng nói và đọc chính tả hoạt động như thế nào
+
+Micrô chỉ được sử dụng sau khi bạn chạm vào nút, và trình duyệt của bạn sẽ hỏi quyền trước. Bạn có thể dừng bất cứ lúc nào. Cuộc trò chuyện trực tiếp bằng giọng nói tự động kết thúc sau năm phút.
+
+**Đọc chính tả của trình duyệt.** Tại một số điểm đến, nút micrô trong ô văn bản sử dụng tính năng nhận dạng giọng nói tích hợp sẵn trong trình duyệt của bạn. Ví dụ, trong Chrome, âm thanh được Google xử lý theo chính sách quyền riêng tư của Google. DM2find không kiểm soát và không nhận âm thanh đó.
+
+**Trợ lý giọng nói (tiêu chuẩn).** Đối với các điểm đến có trợ lý giọng nói trực tiếp, âm thanh của bạn được truyền trực tiếp đến ElevenLabs, nơi chuyển giọng nói thành văn bản và tạo câu trả lời bằng giọng nói. Tính năng ghi âm tại ElevenLabs đã được tắt, vì vậy bản thân âm thanh không được lưu giữ. Bản ghi văn bản hiển thị trong cuộc trò chuyện để bạn có thể đọc theo. ElevenLabs xử lý dữ liệu này tại Hoa Kỳ.
+
+**Tùy chọn chỉ trong EU.** Một điểm đến có thể chọn cấu hình hoàn toàn đặt tại châu Âu. Khi đó, âm thanh đọc chính tả được ghi trong trình duyệt của bạn, chuyển thành một tệp âm thanh ngắn và gửi qua máy chủ của chính chúng tôi tại Đức đến dịch vụ chuyển giọng nói thành văn bản do Scaleway lưu trữ trong EU. Trợ lý giọng nói châu Âu và trò chuyện châu Âu sử dụng các mô hình mở để nghe và nói, và Mistral cho câu trả lời, tất cả do Scaleway lưu trữ tại Pháp và Hà Lan. Việc tìm kiếm dữ liệu của điểm đến diễn ra trên máy chủ của chính chúng tôi tại Đức. Không có nhà cung cấp Hoa Kỳ nào tham gia.
+
+DM2find không lưu trữ âm thanh đọc chính tả. Quy trình xử lý được thiết lập để không giữ lại cả âm thanh lẫn văn bản thu được sau khi yêu cầu thành công. Bản ghi văn bản của các cuộc trò chuyện bằng giọng nói là ẩn danh và chỉ được lưu giữ trong thời gian chúng còn giúp cải thiện chất lượng câu trả lời, tối đa 12 tháng. Ngoại lệ là bản ghi văn bản của tin nhắn thoại gửi qua WhatsApp: được lưu giữ tối đa 30 ngày (xem "Kênh nhắn tin").
+
+## Kênh nhắn tin
+
+Một điểm đến có thể cung cấp trợ lý trên WhatsApp, Facebook Messenger, Instagram Direct, Telegram, WeChat hoặc LINE. Khi hoạt động chính thức, trợ lý luôn chạy trên tài khoản riêng của điểm đến trên nền tảng đó. Điểm đến khi đó là bên kiểm soát dữ liệu, và DM2find xử lý tin nhắn của bạn thay mặt điểm đến.
+
+**Những gì chúng tôi nhận được.** Tin nhắn bạn gửi, mã định danh mà nền tảng dùng cho bạn (trên WhatsApp là số điện thoại của bạn), tên hồ sơ nếu nền tảng chia sẻ, ngôn ngữ của bạn và thời gian.
+
+**Vai trò của nền tảng.** Nền tảng chuyển tin nhắn của bạn và là bên kiểm soát dữ liệu riêng biệt cho hoạt động xử lý của chính nó, theo điều khoản và chính sách quyền riêng tư của nó: Meta cho WhatsApp, Facebook Messenger và Instagram, Telegram cho Telegram, Tencent cho WeChat và LY Corporation cho LINE. Các nền tảng này có thể xử lý dữ liệu bên ngoài EU; chúng tôi không kiểm soát điều đó.
+
+**Chúng tôi sử dụng như thế nào.** Để trả lời bạn, như được mô tả trong chính sách này. Chúng tôi không sử dụng dữ liệu của bạn từ các kênh nhắn tin cho mục đích quảng cáo.
+
+**Lựa chọn của bạn.** Bạn có thể ngừng nhắn tin bất cứ lúc nào và chặn hoặc xóa cuộc trò chuyện trong ứng dụng. Xóa trong ứng dụng không xóa cuộc trò chuyện khỏi hệ thống của chúng tôi; nếu bạn muốn xóa cuộc trò chuyện, hãy yêu cầu điểm đến hoặc chúng tôi.
+
+**Tin nhắn thoại WhatsApp.** Nếu bạn gửi tin nhắn thoại qua WhatsApp, chúng tôi chuyển nó thành văn bản để trợ lý có thể trả lời bạn. DM2find không lưu giữ âm thanh sau khi đã chuyển thành văn bản. Bản ghi văn bản được lưu giữ tối đa 30 ngày, sau đó bị xóa.
+
+## Vì sao chúng tôi xử lý dữ liệu và trên cơ sở pháp lý nào
+
+Chúng tôi chỉ sử dụng dữ liệu cá nhân cho các mục đích dưới đây. Nếu điểm đến là bên kiểm soát dữ liệu, điểm đến sẽ xác định cơ sở pháp lý; các cơ sở được nêu là những cơ sở thường áp dụng.
+
+| Mục đích | Cơ sở pháp lý (GDPR) |
+|---|---|
+| Trả lời câu hỏi của bạn và vận hành trợ lý | Lợi ích hợp pháp trong việc cung cấp dịch vụ bạn yêu cầu, hoặc thực hiện hợp đồng |
+| Sử dụng micrô cho giọng nói và đọc chính tả | Sự đồng ý của bạn, được đưa ra khi bạn chạm vào nút và cho phép truy cập micrô trong trình duyệt |
+| Bảo mật, ngăn chặn lạm dụng và sửa lỗi | Lợi ích hợp pháp trong việc giữ cho dịch vụ an toàn và hoạt động |
+| Cải thiện chất lượng câu trả lời và dịch vụ | Lợi ích hợp pháp, với việc sử dụng dữ liệu cá nhân ở mức tối thiểu |
+| Phản hồi yêu cầu, buổi trình diễn và trao đổi bán hàng | Lợi ích hợp pháp, hoặc các bước theo yêu cầu của bạn trước khi ký hợp đồng |
+| Tuân thủ nghĩa vụ pháp lý và kế toán | Nghĩa vụ pháp lý |
+
+Bạn có thể rút lại sự đồng ý bất cứ lúc nào bằng cách kết thúc cuộc trò chuyện hoặc chặn quyền truy cập micrô trong trình duyệt. Điều này không ảnh hưởng đến việc xử lý đã diễn ra. Chúng tôi không sử dụng cuộc trò chuyện của bạn cho quảng cáo, cũng không dùng để đưa ra các quyết định có hệ quả pháp lý hoặc ảnh hưởng đáng kể tương tự đối với bạn.
+
+## Ai nhận được dữ liệu của bạn
+
+Chúng tôi chỉ chia sẻ dữ liệu cá nhân với các bên dưới đây, và chỉ trong phạm vi cần thiết để vận hành dịch vụ. Chúng tôi không bán dữ liệu cá nhân.
+
+| Bên nhận | Chức năng | Vị trí |
+|---|---|---|
+| Hetzner | Lưu trữ máy chủ, cơ sở dữ liệu và ứng dụng trò chuyện của chúng tôi | Đức |
+| Scaleway | Chuyển giọng nói thành văn bản, mô hình ngôn ngữ Mistral và chuyển văn bản thành giọng nói cho tùy chọn chỉ trong EU, trong trò chuyện và giọng nói | Pháp và Hà Lan |
+| ElevenLabs | Trò chuyện trực tiếp bằng giọng nói cho các điểm đến sử dụng trợ lý giọng nói tiêu chuẩn | Hoa Kỳ |
+| OpenAI | Mô hình ngôn ngữ soạn câu trả lời trong cấu hình trò chuyện tiêu chuẩn. Chúng tôi sử dụng nhiều mô hình và chọn mô hình nhỏ nhất có thể xử lý tác vụ | Hoa Kỳ |
+| Nhà cung cấp trình duyệt của bạn | Đọc chính tả tích hợp, nếu bạn sử dụng (ví dụ Google trong Chrome) | Tùy theo nhà cung cấp |
+| Điểm đến | Nhận cuộc trò chuyện với tư cách bên kiểm soát dữ liệu và có thể nhận số liệu thống kê ẩn danh | Do điểm đến quyết định |
+| Nền tảng nhắn tin | WhatsApp, Facebook Messenger, Instagram Direct, Telegram, WeChat và LINE chuyển tin nhắn của bạn, nếu điểm đến cung cấp trợ lý trên đó | Do nền tảng quyết định |
+
+Thông tin du lịch trong trợ lý đến từ các nguồn dữ liệu công khai và dữ liệu mở. Các nguồn đó không nhận dữ liệu của bạn. Chúng tôi cũng có thể cung cấp thông tin khi pháp luật yêu cầu, hoặc cho các cố vấn chuyên môn có nghĩa vụ bảo mật.
+
+**Đặt lịch trình diễn.** Nếu bạn đặt lịch trình diễn, bạn đặt qua Cal.com, nơi sử dụng Google Calendar để tạo cuộc hẹn. Họ nhận tên, địa chỉ email và thời gian bạn chọn, và xử lý theo chính sách quyền riêng tư của riêng họ. Sau đó chúng tôi thấy cùng thông tin đó trong lịch của mình.
+
+## Chuyển dữ liệu ra ngoài EU
+
+Máy chủ của chúng tôi đặt tại Đức. Các điểm đến chọn tùy chọn chỉ trong EU sẽ xử lý giọng nói, đọc chính tả và trò chuyện trong EU.
+
+Trong cấu hình tiêu chuẩn, một số nhà cung cấp xử lý dữ liệu tại Hoa Kỳ: ElevenLabs cho giọng nói, OpenAI cho câu trả lời trò chuyện và nhà cung cấp trình duyệt của bạn nếu bạn sử dụng tính năng đọc chính tả của trình duyệt. Chúng tôi dựa vào Khung Quyền riêng tư Dữ liệu EU-Hoa Kỳ (EU-US Data Privacy Framework) khi nhà cung cấp đã được chứng nhận, và nếu không, dựa vào các điều khoản hợp đồng tiêu chuẩn của Ủy ban châu Âu cùng các biện pháp bảo vệ được mô tả trong điều khoản của nhà cung cấp. Bạn có thể yêu cầu chúng tôi cung cấp bản sao các biện pháp bảo vệ áp dụng. Các nền tảng nhắn tin, Cal.com và Google xử lý dữ liệu theo điều khoản của riêng họ và có thể thực hiện việc đó bên ngoài EU.
+
+## Chúng tôi lưu giữ dữ liệu trong bao lâu
+
+Chúng tôi không lưu giữ dữ liệu cá nhân lâu hơn mức cần thiết cho mục đích thu thập. Đây là các thời hạn chúng tôi áp dụng.
+
+| Dữ liệu | Thời hạn lưu giữ |
+|---|---|
+| Âm thanh đọc chính tả | DM2find không lưu trữ |
+| Âm thanh trò chuyện trực tiếp bằng giọng nói | DM2find không lưu trữ. Tính năng ghi âm tại ElevenLabs đã được tắt. |
+| Tin nhắn thoại WhatsApp (âm thanh) | DM2find không lưu trữ sau khi chuyển thành văn bản |
+| Bản ghi văn bản tin nhắn thoại WhatsApp | Tối đa 30 ngày, sau đó xóa |
+| Cuộc trò chuyện và bản ghi văn bản giọng nói, trừ bản ghi văn bản tin nhắn thoại WhatsApp | Trong thời gian còn giúp cải thiện chất lượng câu trả lời, tối đa 12 tháng, sau đó xóa hoặc ẩn danh hóa |
+| Nhật ký kỹ thuật và nhật ký máy chủ | Tối đa 7 ngày |
+| Email bạn gửi cho chúng tôi | Cho đến khi vấn đề được giải quyết |
+| Hồ sơ kế toán | Theo thời hạn pháp luật yêu cầu |
+
+Nếu điểm đến là bên kiểm soát dữ liệu, điểm đến có thể đặt thời hạn ngắn hơn cho trợ lý của mình.
+
+## Cookie và bộ nhớ cục bộ
+
+Trợ lý chỉ lưu một lượng nhỏ dữ liệu trong trình duyệt của bạn để hoạt động: một mã định danh ngẫu nhiên giúp gắn kết cuộc trò chuyện của bạn, và một bản sao màu sắc và kiểu dáng của điểm đến để trang tải nhanh. Điều này là thực sự cần thiết cho dịch vụ và không được dùng để theo dõi hay quảng cáo.
+
+Trang web dm2find.ai hiện không sử dụng công cụ phân tích. Nếu chúng tôi bổ sung cookie cần sự đồng ý của bạn, chúng tôi sẽ hỏi trước. Bạn có thể xóa dữ liệu đã lưu bất cứ lúc nào trong cài đặt trình duyệt.
+
+## Quyền của bạn, bảo mật và liên hệ
+
+**Quyền của bạn.** Theo GDPR, bạn có thể yêu cầu chúng tôi cho truy cập, chỉnh sửa, xóa, hạn chế xử lý và cung cấp bản sao có thể di chuyển dữ liệu của bạn. Bạn có thể phản đối việc xử lý dựa trên lợi ích hợp pháp và rút lại sự đồng ý bất cứ lúc nào. Chúng tôi trả lời trong vòng một tháng. Nếu cuộc trò chuyện của bạn diễn ra với trợ lý của một điểm đến, chúng tôi có thể chuyển yêu cầu của bạn đến điểm đến đó, vì điểm đến thường là bên kiểm soát dữ liệu. Để giúp chúng tôi tìm cuộc trò chuyện của bạn, hãy cho biết khoảng thời gian và nơi bạn đã sử dụng trợ lý.
+
+**Bảo mật.** Chúng tôi sử dụng kết nối được mã hóa, kiểm soát truy cập, lưu trữ tại châu Âu và tách biệt logic giữa các điểm đến. Chúng tôi giới hạn quyền truy cập dữ liệu cá nhân cho những người và hệ thống cần đến. Không có dịch vụ trực tuyến nào an toàn tuyệt đối, vì vậy vui lòng không chia sẻ thông tin nhạy cảm trong trò chuyện.
+
+**Trẻ em.** Trợ lý không dành cho trẻ em dưới 16 tuổi, và chúng tôi không cố ý thu thập dữ liệu của trẻ em.
+
+**Khiếu nại.** Bạn có thể khiếu nại với Cơ quan Bảo vệ Dữ liệu Hà Lan (Autoriteit Persoonsgegevens) hoặc cơ quan giám sát tại quốc gia của bạn.
+
+**Thay đổi.** Chúng tôi cập nhật chính sách này khi dịch vụ của chúng tôi hoặc pháp luật thay đổi, và điều chỉnh ngày bên dưới. Cập nhật lần cuối: 30 tháng 10 năm 2026.
+
+**Liên hệ.** DM2find BV, Hilversum, Hà Lan. Phòng Thương mại 89552407. Email: sales@dm2find.ai.
