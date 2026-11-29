@@ -105,6 +105,15 @@
   "attribution": "KTO Tourism from data.go.kr"
  },
  {
+  "id": "taiwan",
+  "name": "Taiwan Tourism Administration",
+  "geo": "Taiwan",
+  "country": "TW",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Taiwan Tourism Administration open data (Open Government Data License v1.0)"
+ },
+ {
   "id": "japan-od",
   "name": "Japanese local-government open data",
   "geo": "Japan",

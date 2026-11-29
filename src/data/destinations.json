@@ -16467,8 +16467,8 @@
     "tenantId": "aitaipei",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/aitaipei",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "taiwan",
     "status": "live",
     "channels": [
       "webchat",

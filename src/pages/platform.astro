@@ -5,6 +5,11 @@ import EuBadges from '../components/EuBadges.astro';
 import SourceMatrix from '../components/SourceMatrix.astro';
 
 const sources = (await getCollection('sources')).map(e => e.data);
+/* De collectie komt alfabetisch op id terug; de tabel volgt de volgorde van
+   sources.json, zodat je de volgorde bepaalt door een regel te verplaatsen. */
+import sourcesFile from '../data/sources.json';
+const fileOrder = new Map((sourcesFile as { id: string }[]).map((s, i) => [s.id, i]));
+const tableRows = [...sources].sort((x, y) => (fileOrder.get(x.id) ?? 999) - (fileOrder.get(y.id) ?? 999));
 const dests   = (await getCollection('destinations')).map(e => e.data);
 const countBy = (id: string) => dests.filter(d => d.dataSource === id).length;
 const connected = sources.filter(s => s.status === 'connected').length;
@@ -73,7 +78,7 @@ const chain = [
             </tr>
           </thead>
           <tbody>
-            {sources.map(s => (
+            {tableRows.map(s => (
               <tr class="border-b border-(--color-line-2)">
                 <td class="p-3 font-semibold">{s.geo}
                   {s.coverage && <span class="mt-0.5 block text-xs font-normal text-(--color-ink-3)">{s.coverage}</span>}
