@@ -1,0 +1,320 @@
+---
+// /me — the traveller profile page. A visitor arrives from a chat with a
+// personal link (#t=<session token>&l=<language>); the token never leaves the
+// address fragment, is kept for this tab only and is removed from the address
+// bar at once. All texts are set by the script, in the visitor's language.
+import ConnectLayout from '../layouts/ConnectLayout.astro';
+---
+<ConnectLayout title="Your travel profile" description="Your DM2find travel profile: preferences every DM2find concierge can take into account.">
+  <h1 id="title">Your travel profile</h1>
+  <p class="lead" id="lead"></p>
+  <div id="status" class="status" hidden></div>
+
+  <section class="card" id="card-prefs" hidden>
+    <h2 id="prefs-title"></h2>
+    <p class="tp-note" id="scope-note" hidden></p>
+    <form id="prefs-form" autocomplete="off">
+      <div id="groups"></div>
+      <label class="tp-check tp-consent" id="consent-row" hidden>
+        <input type="checkbox" id="consent" />
+        <span id="consent-text"></span>
+      </label>
+      <p class="tp-small"><a href="/privacy" id="privacy-link" target="_blank" rel="noopener"></a></p>
+      <button type="submit" id="save"></button>
+      <span class="tp-msg" id="save-msg" role="status"></span>
+    </form>
+  </section>
+
+  <section class="card" id="card-other" hidden>
+    <h2 id="other-title"></h2>
+    <p id="other-text"></p>
+    <div id="code-get" hidden>
+      <button type="button" id="get-code"></button>
+      <div id="code-box" hidden>
+        <p id="code-send"></p>
+        <p class="tp-code"><code id="code-value"></code> <button type="button" id="copy" class="tp-ghost"></button></p>
+      </div>
+    </div>
+    <form id="redeem-form" autocomplete="off">
+      <label for="redeem-code" id="have-code"></label>
+      <input id="redeem-code" type="text" spellcheck="false" autocapitalize="characters" maxlength="24" placeholder="XXXX-XXXX" />
+      <button type="submit" id="redeem"></button>
+      <span class="tp-msg" id="redeem-msg" role="status"></span>
+    </form>
+  </section>
+
+  <section class="card" id="card-signin" hidden>
+    <h2 id="signin-title"></h2>
+    <p id="signin-text"></p>
+    <div id="providers" class="tp-providers"></div>
+  </section>
+
+  <section class="card" id="card-linked" hidden>
+    <h2 id="linked-title"></h2>
+    <ul id="linked"></ul>
+  </section>
+
+  <section class="card" id="card-delete" hidden>
+    <h2 id="delete-title"></h2>
+    <p id="delete-text"></p>
+    <button type="button" id="delete" class="tp-danger"></button>
+  </section>
+</ConnectLayout>
+
+<style is:global>
+  /* The groups are built by the script, so these rules must be global (scoped styles would not reach them). */
+  /* A class that sets display (flex) would otherwise win from the hidden attribute. */
+  .connect [hidden] { display: none !important; }
+  .tp-group { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
+  .tp-group legend { font-weight: 600; padding: 0; margin: 0 0 8px; }
+  .tp-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tp-chips label { display: inline-flex; align-items: center; gap: 6px; margin: 0; padding: 7px 12px; font-weight: 400;
+                    border: 1px solid var(--line); border-radius: 999px; background: var(--bg); cursor: pointer; }
+  .tp-chips label:has(input:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+  .tp-chips label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tp-chips input { margin: 0; accent-color: var(--accent); }
+  .tp-check { display: flex; align-items: flex-start; gap: 10px; font-weight: 400; }
+  .tp-check input { margin-top: 5px; flex: 0 0 auto; accent-color: var(--accent); }
+  .tp-consent { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .tp-note { margin: 0 0 16px; padding: 10px 12px; border-radius: 8px; background: var(--busybg); font-size: .92rem; }
+  .tp-small { font-size: .88rem; margin: 10px 0 0; }
+  .tp-small a, .tp-ghost { color: var(--accent); }
+  .tp-msg { display: inline-block; margin-left: 12px; font-size: .92rem; color: var(--muted); }
+  .tp-msg[data-kind=ok] { color: var(--ok); }
+  .tp-msg[data-kind=error] { color: var(--err); }
+  .tp-code { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
+  .tp-code code { font-size: 1.35rem; letter-spacing: .06em; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 8px; background: var(--bg); }
+  .tp-ghost { margin: 0; padding: 8px 12px; background: transparent; border: 1px solid var(--line); }
+  .tp-danger { background: transparent; color: var(--err); border: 1px solid var(--err); }
+  .tp-providers { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tp-providers button { margin: 0; background: var(--card); color: var(--text); border: 1px solid var(--line); }
+  #redeem-form { margin-top: 20px; padding-top: 4px; border-top: 1px solid var(--line); }
+  #code-box { margin-top: 14px; }
+  #linked { padding-left: 20px; margin: 0; }
+</style>
+
+<script>
+  import {
+    AUTH, api, authorizeUrl, cleanAddressBar, collectPrefs, consentRemembered, forgetSession, groupLabel,
+    normaliseCode, pageLang, providerLabel, readArrival, rememberConsent, t, valueLabel,
+    type PageLang, type ProfileState, type VocabKey,
+  } from '../lib/traveller';
+  import { setStatus } from '../lib/connect';
+
+  const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+
+  // The link's token and language live in the fragment; take them and wipe the address bar.
+  const arrival = readArrival(location.href);
+  cleanAddressBar();
+  const token = arrival.token;
+  let lang: PageLang = pageLang(arrival.lang || (navigator.language || 'en').slice(0, 2).toLowerCase());
+  let state: ProfileState | null = null;
+
+  const status = el('status');
+  const consent = el<HTMLInputElement>('consent');
+  const saveBtn = el<HTMLButtonElement>('save');
+  const deleteBtn = el<HTMLButtonElement>('delete');
+  const cards = ['card-prefs', 'card-other', 'card-signin', 'card-linked', 'card-delete'];
+
+  function msg(id: string, kind: 'ok' | 'error' | '', text: string): void {
+    const m = el(id);
+    m.dataset.kind = kind;
+    m.textContent = text;
+  }
+
+  function applyTexts(): void {
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : lang;
+    document.title = `${t(lang, 'title')} · DM2find`;
+    const set = (id: string, key: string) => { el(id).textContent = t(lang, key); };
+    set('title', 'title'); set('lead', 'lead'); set('prefs-title', 'prefs_title'); set('consent-text', 'consent');
+    set('privacy-link', 'privacy'); set('save', 'save'); set('other-title', 'other_title'); set('other-text', 'other_text');
+    set('get-code', 'get_code'); set('copy', 'copy'); set('have-code', 'have_code'); set('redeem', 'add_chat');
+    set('signin-title', 'signin_title'); set('signin-text', 'signin_text'); set('linked-title', 'linked_title');
+    set('delete-title', 'delete_title'); set('delete-text', 'delete_text');
+    deleteBtn.textContent = t(lang, deleteBtn.dataset.armed === '1' ? 'delete_confirm' : 'delete_btn');
+  }
+
+  function hideCards(): void { for (const c of cards) el(c).hidden = true; }
+
+  function chip(type: 'radio' | 'checkbox', key: string, value: string, label: string, checked: boolean): HTMLLabelElement {
+    const l = document.createElement('label');
+    const i = document.createElement('input');
+    i.type = type; i.name = `p-${key}`; i.value = value; i.checked = checked; i.dataset.key = key;
+    const s = document.createElement('span');
+    s.textContent = label;
+    l.append(i, s);
+    return l;
+  }
+
+  function renderGroups(vocab: VocabKey[], prefs: NonNullable<ProfileState['prefs']>): void {
+    const groups = el('groups');
+    groups.replaceChildren();
+    for (const v of vocab) {
+      const fs = document.createElement('fieldset');
+      fs.className = 'tp-group';
+      const lg = document.createElement('legend');
+      lg.textContent = groupLabel(lang, v.key);
+      const box = document.createElement('div');
+      box.className = 'tp-chips';
+      const cur = prefs[v.key];
+      if (v.kind === 'bool') {
+        box.append(chip('checkbox', v.key, '1', v.key === 'dog' ? t(lang, 'dog_yes') : groupLabel(lang, v.key), cur === true));
+      } else if (v.kind === 'list') {
+        const have = Array.isArray(cur) ? cur : [];
+        for (const a of v.allowed) box.append(chip('checkbox', v.key, a, valueLabel(lang, v.key, a), have.includes(a)));
+      } else {
+        const have = typeof cur === 'string' ? cur : '';
+        for (const a of v.allowed) box.append(chip('radio', v.key, a, valueLabel(lang, v.key, a), have === a));
+        box.append(chip('radio', v.key, '', t(lang, 'none'), have === ''));
+      }
+      fs.append(lg, box);
+      groups.append(fs);
+    }
+  }
+
+  function render(s: ProfileState): void {
+    state = s;
+    if (!arrival.lang && s.lang) lang = pageLang(s.lang);
+    applyTexts();
+    const exists = s.exists === true;
+    renderGroups(s.vocab ?? [], s.prefs ?? {});
+
+    el('card-prefs').hidden = false;
+    el('consent-row').hidden = exists;
+    const note = el('scope-note');
+    if (s.tenant?.scope === 'eu') { note.textContent = t(lang, 'eu_note'); note.hidden = false; }
+    else if ((s.eu_only ?? 0) > 0) { note.textContent = t(lang, 'eu_only_note', { n: s.eu_only ?? 0 }); note.hidden = false; }
+    else note.hidden = true;
+
+    el('card-other').hidden = false;
+    el('code-get').hidden = !exists;
+    if (!exists) el('code-box').hidden = true;
+
+    const prov = el('providers');
+    prov.replaceChildren();
+    for (const p of AUTH.providers) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = t(lang, 'signin_with', { p: p.label });
+      b.addEventListener('click', () => {
+        if (!exists && !consent.checked) { msg('save-msg', 'error', t(lang, 'need_consent')); consent.focus(); return; }
+        rememberConsent(consent.checked);
+        location.href = authorizeUrl(p.id);
+      });
+      prov.append(b);
+    }
+    el('card-signin').hidden = AUTH.providers.length === 0;
+
+    const linked = el('linked');
+    linked.replaceChildren();
+    for (const x of s.linked ?? []) {
+      const li = document.createElement('li');
+      li.textContent = providerLabel(x.provider) + (x.tenant ? ` · ${x.tenant}` : '');
+      linked.append(li);
+    }
+    el('card-linked').hidden = (s.linked ?? []).length === 0;
+
+    deleteBtn.dataset.armed = '';
+    deleteBtn.textContent = t(lang, 'delete_btn');
+    el('card-delete').hidden = !exists;
+  }
+
+  /** Shows the page for a reply; returns false when the reply ended the session or failed outright. */
+  function handle(s: ProfileState): boolean {
+    if (s.error === 'token') {
+      forgetSession();
+      hideCards();
+      setStatus(status, 'error', t(lang, 'expired_title'), t(lang, 'expired_text'));
+      return false;
+    }
+    if (s.error === 'network' || s.error === 'server' || !Array.isArray(s.vocab)) {
+      if (!state) hideCards();
+      setStatus(status, 'error', t(lang, s.error === 'network' ? 'error_network' : 'error_server'));
+      return false;
+    }
+    status.hidden = true;
+    render(s);
+    return true;
+  }
+
+  el<HTMLFormElement>('prefs-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!state?.vocab) return;
+    if (!state.exists && !consent.checked) { msg('save-msg', 'error', t(lang, 'need_consent')); consent.focus(); return; }
+    const prefs = collectPrefs(state.vocab, el('groups'));
+    saveBtn.disabled = true;
+    msg('save-msg', '', t(lang, 'saving'));
+    const s = await api('save', token, { prefs, consent: consent.checked });
+    saveBtn.disabled = false;
+    if (!handle(s)) { msg('save-msg', '', ''); return; }
+    if (s.ok) msg('save-msg', 'ok', t(lang, 'saved'));
+    else msg('save-msg', 'error', t(lang, s.error === 'consent' ? 'need_consent' : 'error_server'));
+  });
+
+  el('get-code').addEventListener('click', async () => {
+    const b = el<HTMLButtonElement>('get-code');
+    b.disabled = true;
+    const s = await api('code', token);
+    b.disabled = false;
+    if (!handle(s) || !s.ok || !s.code) return;
+    el('code-send').textContent = t(lang, 'code_send', { m: s.code_minutes ?? 10 });
+    el('code-value').textContent = `LINK ${s.code}`;
+    el('copy').textContent = t(lang, 'copy');
+    el('code-box').hidden = false;
+  });
+
+  el('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(el('code-value').textContent ?? '');
+      el('copy').textContent = t(lang, 'copied');
+    } catch { /* clipboard blocked: the code is on screen to type over */ }
+  });
+
+  el<HTMLFormElement>('redeem-form').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = el<HTMLInputElement>('redeem-code');
+    const code = normaliseCode(input.value);
+    if (!code) { msg('redeem-msg', 'error', t(lang, 'code_bad')); return; }
+    const b = el<HTMLButtonElement>('redeem');
+    b.disabled = true;
+    msg('redeem-msg', '', '');
+    const s = await api('redeem', token, { code });
+    b.disabled = false;
+    if (!handle(s)) return;
+    if (s.ok) { input.value = ''; msg('redeem-msg', 'ok', t(lang, 'code_ok')); }
+    else msg('redeem-msg', 'error', t(lang, s.error === 'code_wait' ? 'code_wait' : 'code_bad'));
+  });
+
+  deleteBtn.addEventListener('click', async () => {
+    if (deleteBtn.dataset.armed !== '1') {
+      deleteBtn.dataset.armed = '1';
+      deleteBtn.textContent = t(lang, 'delete_confirm');
+      return;
+    }
+    deleteBtn.disabled = true;
+    const s = await api('forget', token);
+    deleteBtn.disabled = false;
+    if (!handle(s)) return;
+    if (s.ok) { msg('save-msg', '', ''); setStatus(status, 'ok', t(lang, 'deleted')); }
+  });
+
+  (async () => {
+    applyTexts();
+    if (!token) {
+      setStatus(status, 'error', t(lang, 'need_link_title'), t(lang, 'need_link_text'));
+      return;
+    }
+    setStatus(status, 'busy', t(lang, 'loading'));
+    if (arrival.accessToken) {
+      const s = await api('login', token, { access_token: arrival.accessToken, consent: consentRemembered() });
+      rememberConsent(false);
+      if (!handle(s)) return;
+      if (s.ok) setStatus(status, 'ok', t(lang, 'signin_ok'));
+      else setStatus(status, 'error', t(lang, s.error === 'consent' ? 'need_consent' : 'signin_failed'));
+      return;
+    }
+    const s = await api('get', token);
+    if (!handle(s)) return;
+    if (arrival.authError) setStatus(status, 'error', t(lang, 'signin_failed'));
+  })();
+</script>
