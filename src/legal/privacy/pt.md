@@ -6,20 +6,9 @@ para entidades de turismo e organizações de marketing de destinos
 Hilversum, nos Países Baixos (número na Câmara de Comércio 89552407).
 Pode contactar-nos através de sales@dm2find.ai.
 
-Esta política explica que dados pessoais tratamos, porquê, quem os recebe
-e que direitos tem. Abrange o site dm2find.ai, o assistente de chat nos
-sites dos destinos, no chat em ecrã inteiro em chat.dm2find.ai e em
-widgets incorporados, as conversas por voz, o ditado e qualquer canal de
-mensagens que um destino ative.
+Esta política explica que dados pessoais tratamos, porquê, quem os recebe e que direitos tem. Abrange o site dm2find.ai, o assistente de chat nos sites dos destinos, no chat em ecrã inteiro em chat.dm2find.ai e em widgets incorporados, as conversas por voz, o ditado, qualquer canal de mensagens que um destino ative e o perfil de viagem opcional.
 
-O nosso papel depende de onde está. Quando fala com o assistente de um
-destino, é o destino que decide porquê e como a sua conversa é usada, e
-normalmente é o responsável pelo tratamento. A DM2find trata então os
-dados em seu nome, como subcontratante. No nosso próprio site,
-demonstrações e conversas comerciais, a DM2find é a responsável pelo
-tratamento. O nome e o logótipo de um destino numa demonstração mostram
-que local o assistente abrange; não significam que o destino é nosso
-cliente.
+O nosso papel depende de onde está. Quando fala com o assistente de um destino, é o destino que decide porquê e como a sua conversa é usada, e normalmente é o responsável pelo tratamento. A DM2find trata então os dados em seu nome, como subcontratante. No nosso próprio site, demonstrações e conversas comerciais, e no perfil de viagem opcional (ver «Perfil de viagem»), a DM2find é a responsável pelo tratamento. O nome e o logótipo de um destino numa demonstração mostram que local o assistente abrange; não significam que o destino é nosso cliente.
 
 Está a falar com uma IA. As respostas podem estar incompletas ou erradas,
 por isso confirme horários, preços e reservas junto do prestador antes de
@@ -36,6 +25,7 @@ usa, tratamos o seguinte.
 | Conversa por voz | A sua voz durante uma conversa por voz em direto, a respetiva transcrição e a resposta falada do assistente |
 | Ditado | Uma gravação curta feita quando toca no microfone da caixa de texto, convertida em texto |
 | Local e preferências | O destino ou a cidade que escolhe e tudo o que diz ao assistente, como datas, comida ou interesses. Uma localização precisa apenas se decidir partilhá-la |
+| Perfil de viagem | Apenas se criar um: as preferências que seleciona em listas fixas, guardadas sob um identificador aleatório, e um hash com chave da sua conta de chat para que a possamos reconhecer |
 | Dados técnicos | Endereço IP, tipo de navegador e de dispositivo, idioma, a página de onde veio e um identificador de sessão aleatório |
 | Dados de contacto | Apenas se decidir escrever-nos ou marcar uma apresentação: o seu nome, endereço de e-mail e mensagem. Não pedimos dados de contacto no chat nem neste site |
 
@@ -112,6 +102,24 @@ WhatsApp, convertemo-la em texto para que o assistente lhe possa
 responder. A DM2find não guarda o áudio depois de transcrito. A
 transcrição é guardada no máximo 30 dias e depois eliminada.
 
+## Perfil de viagem
+
+O perfil de viagem é opcional. Permite que o assistente tenha em conta as suas preferências em cada destino da DM2find, para que não tenha de as repetir. Pode usar o assistente sem ter um perfil.
+
+**Como funciona.** No chat web, escolhe «O meu perfil» no menu. Num canal de mensagens onde o perfil esteja disponível, envia PROFILE ao assistente. Em ambos os casos recebe uma ligação pessoal para uma página em dm2find.ai. A ligação é válida durante 30 minutos. Nessa página escolhe as suas preferências e concorda com o seu armazenamento. Só criamos um perfil depois de ter concordado.
+
+**O que guardamos.** Apenas escolhas de listas fixas: com quem viaja, se viaja com cão, os seus interesses, nível de orçamento, ritmo e como se desloca. Não existe campo de texto livre e não perguntamos sobre saúde, alimentação, religião ou acessibilidade. O perfil é guardado sob um identificador aleatório. Não guardamos nele o seu nome, endereço de email nem número de telefone.
+
+**Como o reconhecemos.** Para encontrar o seu perfil quando voltar a escrever, guardamos um hash com chave do identificador que já recebemos sobre si: num canal de mensagens, o identificador da plataforma (no WhatsApp é derivado do seu número de telefone); no chat web, o identificador aleatório guardado no seu navegador. Um hash não pode ser convertido de volta no original, mas continua a dizer respeito a si, por isso tratamo-lo como dado pessoal. No WhatsApp e no Telegram, o assistente reconhece-o automaticamente em todos os destinos assim que tiver um perfil. O chat web reconhece-o no mesmo navegador. Noutro navegador, ou num canal em que o seu identificador difere por destino, associa você próprio uma conversa com um código de utilização única da página do perfil.
+
+**Quem é responsável.** Um perfil funciona em todos os destinos, pelo que não pertence a nenhum em particular. A DM2find é a responsável pelo tratamento do perfil de viagem. Está guardado nos nossos servidores na Alemanha.
+
+**Como é utilizado.** Quando faz uma pergunta, as preferências seguem com ela para que a resposta se adapte melhor a si, por exemplo tendo em conta que viaja com crianças. Se tiver um perfil e escolher com quem viaja na barra de viagem do chat web, o perfil memoriza essa escolha. Não usamos o perfil para publicidade e não o partilhamos com os destinos, exceto como estatísticas anonimizadas.
+
+**Destinos alojados na UE.** As preferências que guarda num destino que usa a opção só UE são usadas apenas em destinos com essa opção. Nunca são enviadas a um fornecedor fora da UE. As preferências que guarda num destino com a configuração padrão podem ser usadas em todos os destinos e, na configuração padrão, são enviadas ao modelo de linguagem com a sua pergunta (ver «Quem recebe os seus dados»).
+
+**Eliminar.** Envie FORGET numa conversa associada e confirme, ou use o botão de eliminar na página do perfil. Isto remove o perfil e todas as suas associações, para todos os destinos e conversas. Eliminamos automaticamente um perfil que não tenha sido utilizado durante 24 meses.
+
 ## Porque tratamos os dados e com que fundamento
 
 Usamos os dados pessoais apenas para as finalidades abaixo. Quando um
@@ -123,16 +131,13 @@ aplicam.
 |---|---|
 | Responder às suas perguntas e fazer funcionar o assistente | Interesse legítimo em prestar o serviço que pediu, ou execução de um contrato |
 | Uso do microfone para voz e ditado | O seu consentimento, dado quando toca no botão e permite o acesso ao microfone no navegador |
+| Manter um perfil de viagem e usá-lo para adaptar as respostas | O seu consentimento, dado na página do perfil |
 | Segurança, prevenção de abusos e correção de erros | Interesse legítimo em manter o serviço seguro e a funcionar |
 | Melhorar a qualidade das respostas e do serviço | Interesse legítimo, usando o mínimo possível de dados pessoais |
 | Responder a pedidos, demonstrações e conversas comerciais | Interesse legítimo, ou diligências pré-contratuais a seu pedido |
 | Cumprir obrigações legais e contabilísticas | Obrigação legal |
 
-Pode retirar o seu consentimento a qualquer momento terminando a conversa
-ou bloqueando o acesso ao microfone no navegador. Isso não afeta o
-tratamento já efetuado. Não usamos as suas conversas para publicidade nem
-para tomar decisões que produzam efeitos jurídicos ou efeitos igualmente
-significativos para si.
+Pode retirar o seu consentimento a qualquer momento terminando a conversa ou bloqueando o acesso ao microfone no navegador e, no caso do perfil de viagem, eliminando-o. Isso não afeta o tratamento já efetuado. Não usamos as suas conversas para publicidade nem para tomar decisões que produzam efeitos jurídicos ou efeitos igualmente significativos para si.
 
 ## Quem recebe os seus dados
 
@@ -187,6 +192,8 @@ finalidade para que foram recolhidos. Estes são os prazos que aplicamos.
 | Mensagens de voz do WhatsApp (áudio) | Não guardadas pela DM2find depois da transcrição |
 | Transcrições de mensagens de voz do WhatsApp | No máximo 30 dias; depois são eliminadas |
 | Conversas de chat e transcrições de voz, exceto transcrições de mensagens de voz do WhatsApp | Enquanto forem úteis para melhorar a qualidade das respostas, e no máximo 12 meses; depois são eliminadas ou anonimizadas |
+| Perfil de viagem | Até o eliminar e, no máximo, 24 meses após a última utilização |
+| Ligações para a página do perfil e códigos de associação de utilização única | 30 minutos e 10 minutos |
 | Registos técnicos e do servidor | Até 7 dias |
 | E-mails que nos envia | Até o assunto estar resolvido |
 | Registos contabilísticos | Pelo tempo exigido por lei |
@@ -202,6 +209,8 @@ conversa junta e uma cópia das cores e do estilo do destino para que a
 página carregue depressa. Isto é estritamente necessário para o serviço e
 não é usado para rastreio nem publicidade.
 
+A página do perfil de viagem guarda a chave da sua ligação pessoal no armazenamento de sessão do navegador, para que a página continue a funcionar se a recarregar. É removida quando fecha o separador.
+
 O site dm2find.ai não usa atualmente ferramentas de análise. Se
 adicionarmos cookies que precisem do seu consentimento, pedi-lo-emos
 primeiro. Pode apagar os dados guardados a qualquer momento nas
@@ -216,7 +225,7 @@ retirar o seu consentimento a qualquer momento. Respondemos no prazo de
 um mês. Se a sua conversa teve lugar com o assistente de um destino,
 podemos encaminhar o seu pedido para esse destino, que normalmente é o
 responsável pelo tratamento. Para nos ajudar a encontrar a sua conversa,
-indique-nos aproximadamente quando e onde usou o assistente.
+indique-nos aproximadamente quando e onde usou o assistente. Pode consultar, alterar e eliminar você próprio um perfil de viagem na página do perfil.
 
 **Segurança.** Usamos ligações encriptadas, controlos de acesso,
 alojamento europeu e separação lógica entre destinos. Limitamos o acesso
@@ -232,8 +241,7 @@ de proteção de dados (Autoriteit Persoonsgegevens) ou à autoridade do seu
 próprio país.
 
 **Alterações.** Atualizaremos esta política quando o nosso serviço ou a
-lei mudarem, e alteraremos a data abaixo. Última atualização: 30 de
-outubro de 2026.
+lei mudarem, e alteraremos a data abaixo. Última atualização: 30 de novembro de 2026.
 
 **Contacto.** DM2find BV, Hilversum, Países Baixos. Câmara de Comércio
 89552407. E-mail: sales@dm2find.ai.

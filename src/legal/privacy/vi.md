@@ -2,9 +2,9 @@
 
 DM2find BV ("DM2find" hoặc "chúng tôi") xây dựng trợ lý du lịch AI cho các cơ quan du lịch và tổ chức tiếp thị điểm đến ("điểm đến") và cho du khách sử dụng trợ lý. Chúng tôi có trụ sở tại Hilversum, Hà Lan (số đăng ký Phòng Thương mại 89552407). Bạn có thể liên hệ với chúng tôi qua sales@dm2find.ai.
 
-Chính sách này giải thích chúng tôi xử lý những dữ liệu cá nhân nào, vì sao, ai nhận được dữ liệu đó và bạn có những quyền gì. Chính sách áp dụng cho trang web dm2find.ai, trợ lý trò chuyện trên trang web của các điểm đến, trong giao diện trò chuyện toàn màn hình tại chat.dm2find.ai và trong tiện ích nhúng, các cuộc trò chuyện bằng giọng nói, tính năng đọc chính tả và mọi kênh nhắn tin mà một điểm đến bật.
+Chính sách này giải thích chúng tôi xử lý những dữ liệu cá nhân nào, vì sao, ai nhận được dữ liệu đó và bạn có những quyền gì. Chính sách áp dụng cho trang web dm2find.ai, trợ lý trò chuyện trên trang web của các điểm đến, trong giao diện trò chuyện toàn màn hình tại chat.dm2find.ai và trong tiện ích nhúng, các cuộc trò chuyện bằng giọng nói, tính năng đọc chính tả, mọi kênh nhắn tin mà một điểm đến bật và hồ sơ du lịch tùy chọn.
 
-Vai trò của chúng tôi phụ thuộc vào nơi bạn sử dụng. Khi bạn trò chuyện với trợ lý của một điểm đến, điểm đến đó quyết định vì sao và bằng cách nào cuộc trò chuyện của bạn được sử dụng, và thường là bên kiểm soát dữ liệu. Khi đó DM2find xử lý dữ liệu thay mặt điểm đến với tư cách là bên xử lý dữ liệu. Đối với trang web, các buổi trình diễn và trao đổi bán hàng của chính chúng tôi, DM2find là bên kiểm soát dữ liệu. Tên và logo của một điểm đến trong bản trình diễn chỉ cho biết những địa điểm mà trợ lý bao quát, không có nghĩa điểm đến đó là khách hàng của chúng tôi.
+Vai trò của chúng tôi phụ thuộc vào nơi bạn sử dụng. Khi bạn trò chuyện với trợ lý của một điểm đến, điểm đến đó quyết định vì sao và bằng cách nào cuộc trò chuyện của bạn được sử dụng, và thường là bên kiểm soát dữ liệu. Khi đó DM2find xử lý dữ liệu thay mặt điểm đến với tư cách là bên xử lý dữ liệu. Đối với trang web, các buổi trình diễn và trao đổi bán hàng của chính chúng tôi, cũng như hồ sơ du lịch tùy chọn (xem "Hồ sơ du lịch"), DM2find là bên kiểm soát dữ liệu. Tên và logo của một điểm đến trong bản trình diễn chỉ cho biết những địa điểm mà trợ lý bao quát, không có nghĩa điểm đến đó là khách hàng của chúng tôi.
 
 Bạn đang trò chuyện với AI. Câu trả lời có thể chưa đầy đủ hoặc sai, vì vậy hãy kiểm tra giờ mở cửa, giá cả và thông tin đặt chỗ với nhà cung cấp trước khi dựa vào đó.
 
@@ -18,6 +18,7 @@ Bạn không cần tài khoản để sử dụng trợ lý. Tùy theo cách b�
 | Trò chuyện bằng giọng nói | Giọng nói của bạn trong cuộc trò chuyện trực tiếp bằng giọng nói, bản ghi văn bản của nó và câu trả lời bằng giọng nói của trợ lý |
 | Đọc chính tả | Một đoạn ghi âm ngắn khi bạn chạm vào micrô trong ô văn bản, được chuyển thành văn bản |
 | Địa điểm và sở thích | Điểm đến hoặc thành phố bạn chọn và bất cứ điều gì bạn cho trợ lý biết, chẳng hạn ngày, món ăn hoặc sở thích. Vị trí chính xác chỉ khi bạn tự chọn chia sẻ |
+| Hồ sơ du lịch | Chỉ khi bạn tạo: các sở thích bạn chọn từ danh sách cố định, được lưu dưới một mã định danh ngẫu nhiên, và mã băm có khóa của tài khoản trò chuyện của bạn để chúng tôi nhận ra tài khoản đó |
 | Dữ liệu kỹ thuật | Địa chỉ IP, loại trình duyệt và thiết bị, ngôn ngữ, trang giới thiệu và một mã định danh phiên ngẫu nhiên |
 | Thông tin liên hệ | Chỉ khi bạn tự gửi email cho chúng tôi hoặc đặt lịch trình diễn: tên, địa chỉ email và tin nhắn của bạn. Chúng tôi không yêu cầu thông tin liên hệ trong trò chuyện hoặc trên trang web này |
 
@@ -49,6 +50,24 @@ Một điểm đến có thể cung cấp trợ lý trên WhatsApp, Facebook Mes
 
 **Tin nhắn thoại WhatsApp.** Nếu bạn gửi tin nhắn thoại qua WhatsApp, chúng tôi chuyển nó thành văn bản để trợ lý có thể trả lời bạn. DM2find không lưu giữ âm thanh sau khi đã chuyển thành văn bản. Bản ghi văn bản được lưu giữ tối đa 30 ngày, sau đó bị xóa.
 
+## Hồ sơ du lịch
+
+Hồ sơ du lịch là tùy chọn. Hồ sơ giúp trợ lý tính đến sở thích của bạn tại mọi điểm đến của DM2find, để bạn không phải nhắc lại. Bạn có thể dùng trợ lý mà không cần hồ sơ.
+
+**Cách hoạt động.** Trong trò chuyện trên web, bạn chọn "Hồ sơ của tôi" trong menu. Trên kênh nhắn tin có hỗ trợ hồ sơ, bạn gửi PROFILE cho trợ lý. Dù theo cách nào, bạn cũng nhận được một liên kết cá nhân đến một trang trên dm2find.ai. Liên kết có hiệu lực trong 30 phút. Trên trang đó, bạn chọn sở thích và đồng ý cho lưu chúng. Chúng tôi chỉ tạo hồ sơ sau khi bạn đồng ý.
+
+**Chúng tôi lưu những gì.** Chỉ các lựa chọn từ danh sách cố định: bạn đi cùng ai, có đi cùng chó không, sở thích, mức ngân sách, nhịp độ và cách di chuyển. Không có ô nhập văn bản tự do, và chúng tôi không hỏi về sức khỏe, chế độ ăn, tôn giáo hay khả năng tiếp cận. Hồ sơ được lưu dưới một mã định danh ngẫu nhiên. Chúng tôi không lưu tên, địa chỉ email hay số điện thoại của bạn trong đó.
+
+**Cách chúng tôi nhận ra bạn.** Để tìm hồ sơ của bạn khi bạn nhắn lại, chúng tôi lưu mã băm có khóa của mã định danh mà chúng tôi vốn đã nhận được về bạn: trên kênh nhắn tin là mã định danh của nền tảng (trên WhatsApp, mã này được tạo từ số điện thoại của bạn), trong trò chuyện trên web là mã định danh ngẫu nhiên lưu trong trình duyệt của bạn. Mã băm không thể chuyển ngược lại thành giá trị gốc, nhưng vẫn liên quan đến bạn, vì vậy chúng tôi coi đó là dữ liệu cá nhân. Trên WhatsApp và Telegram, khi bạn có hồ sơ, trợ lý tự động nhận ra bạn tại mọi điểm đến. Trò chuyện trên web nhận ra bạn trong cùng một trình duyệt. Trong trình duyệt khác, hoặc trên kênh mà mã định danh của bạn khác nhau theo từng điểm đến, bạn tự liên kết cuộc trò chuyện bằng mã dùng một lần trên trang hồ sơ.
+
+**Ai chịu trách nhiệm.** Hồ sơ hoạt động trên nhiều điểm đến nên không thuộc về riêng điểm đến nào. DM2find là bên kiểm soát dữ liệu đối với hồ sơ du lịch. Hồ sơ được lưu trên máy chủ của chúng tôi tại Đức.
+
+**Cách sử dụng.** Khi bạn đặt câu hỏi, các sở thích được gửi kèm để câu trả lời phù hợp với bạn hơn, chẳng hạn tính đến việc bạn đi cùng trẻ em. Nếu bạn có hồ sơ và chọn người đi cùng trong thanh chuyến đi của trò chuyện trên web, hồ sơ sẽ ghi nhớ lựa chọn đó. Chúng tôi không dùng hồ sơ cho quảng cáo và không chia sẻ với các điểm đến, trừ dưới dạng thống kê đã ẩn danh.
+
+**Các điểm đến lưu trữ tại EU.** Sở thích bạn lưu tại một điểm đến dùng tùy chọn chỉ-EU chỉ được dùng tại các điểm đến có tùy chọn đó. Chúng không bao giờ được gửi cho nhà cung cấp ngoài EU. Sở thích bạn lưu tại một điểm đến theo cấu hình tiêu chuẩn có thể được dùng tại mọi điểm đến, và với cấu hình tiêu chuẩn, chúng được gửi đến mô hình ngôn ngữ cùng với câu hỏi của bạn (xem "Ai nhận được dữ liệu của bạn").
+
+**Xóa hồ sơ.** Gửi FORGET trong một cuộc trò chuyện đã liên kết và xác nhận, hoặc dùng nút xóa trên trang hồ sơ. Thao tác này xóa hồ sơ và mọi liên kết của nó, cho mọi điểm đến và cuộc trò chuyện. Chúng tôi tự động xóa hồ sơ không được sử dụng trong 24 tháng.
+
 ## Vì sao chúng tôi xử lý dữ liệu và trên cơ sở pháp lý nào
 
 Chúng tôi chỉ sử dụng dữ liệu cá nhân cho các mục đích dưới đây. Nếu điểm đến là bên kiểm soát dữ liệu, điểm đến sẽ xác định cơ sở pháp lý; các cơ sở được nêu là những cơ sở thường áp dụng.
@@ -57,12 +76,13 @@ Chúng tôi chỉ sử dụng dữ liệu cá nhân cho các mục đích dướ
 |---|---|
 | Trả lời câu hỏi của bạn và vận hành trợ lý | Lợi ích hợp pháp trong việc cung cấp dịch vụ bạn yêu cầu, hoặc thực hiện hợp đồng |
 | Sử dụng micrô cho giọng nói và đọc chính tả | Sự đồng ý của bạn, được đưa ra khi bạn chạm vào nút và cho phép truy cập micrô trong trình duyệt |
+| Lưu giữ hồ sơ du lịch và dùng nó để điều chỉnh câu trả lời | Sự đồng ý của bạn, được đưa ra trên trang hồ sơ |
 | Bảo mật, ngăn chặn lạm dụng và sửa lỗi | Lợi ích hợp pháp trong việc giữ cho dịch vụ an toàn và hoạt động |
 | Cải thiện chất lượng câu trả lời và dịch vụ | Lợi ích hợp pháp, với việc sử dụng dữ liệu cá nhân ở mức tối thiểu |
 | Phản hồi yêu cầu, buổi trình diễn và trao đổi bán hàng | Lợi ích hợp pháp, hoặc các bước theo yêu cầu của bạn trước khi ký hợp đồng |
 | Tuân thủ nghĩa vụ pháp lý và kế toán | Nghĩa vụ pháp lý |
 
-Bạn có thể rút lại sự đồng ý bất cứ lúc nào bằng cách kết thúc cuộc trò chuyện hoặc chặn quyền truy cập micrô trong trình duyệt. Điều này không ảnh hưởng đến việc xử lý đã diễn ra. Chúng tôi không sử dụng cuộc trò chuyện của bạn cho quảng cáo, cũng không dùng để đưa ra các quyết định có hệ quả pháp lý hoặc ảnh hưởng đáng kể tương tự đối với bạn.
+Bạn có thể rút lại sự đồng ý bất cứ lúc nào bằng cách kết thúc cuộc trò chuyện hoặc chặn quyền truy cập micrô trong trình duyệt, và đối với hồ sơ du lịch thì bằng cách xóa hồ sơ. Điều này không ảnh hưởng đến việc xử lý đã diễn ra. Chúng tôi không sử dụng cuộc trò chuyện của bạn cho quảng cáo, cũng không dùng để đưa ra các quyết định có hệ quả pháp lý hoặc ảnh hưởng đáng kể tương tự đối với bạn.
 
 ## Ai nhận được dữ liệu của bạn
 
@@ -99,6 +119,8 @@ Chúng tôi không lưu giữ dữ liệu cá nhân lâu hơn mức cần thiế
 | Tin nhắn thoại WhatsApp (âm thanh) | DM2find không lưu trữ sau khi chuyển thành văn bản |
 | Bản ghi văn bản tin nhắn thoại WhatsApp | Tối đa 30 ngày, sau đó xóa |
 | Cuộc trò chuyện và bản ghi văn bản giọng nói, trừ bản ghi văn bản tin nhắn thoại WhatsApp | Trong thời gian còn giúp cải thiện chất lượng câu trả lời, tối đa 12 tháng, sau đó xóa hoặc ẩn danh hóa |
+| Hồ sơ du lịch | Cho đến khi bạn xóa, và không quá 24 tháng sau lần sử dụng gần nhất |
+| Liên kết đến trang hồ sơ và mã liên kết dùng một lần | 30 phút và 10 phút |
 | Nhật ký kỹ thuật và nhật ký máy chủ | Tối đa 7 ngày |
 | Email bạn gửi cho chúng tôi | Cho đến khi vấn đề được giải quyết |
 | Hồ sơ kế toán | Theo thời hạn pháp luật yêu cầu |
@@ -109,11 +131,13 @@ Nếu điểm đến là bên kiểm soát dữ liệu, điểm đến có thể
 
 Trợ lý chỉ lưu một lượng nhỏ dữ liệu trong trình duyệt của bạn để hoạt động: một mã định danh ngẫu nhiên giúp gắn kết cuộc trò chuyện của bạn, và một bản sao màu sắc và kiểu dáng của điểm đến để trang tải nhanh. Điều này là thực sự cần thiết cho dịch vụ và không được dùng để theo dõi hay quảng cáo.
 
+Trang hồ sơ du lịch giữ khóa từ liên kết cá nhân của bạn trong bộ nhớ phiên của trình duyệt, để trang vẫn hoạt động nếu bạn tải lại. Khóa bị xóa khi bạn đóng thẻ.
+
 Trang web dm2find.ai hiện không sử dụng công cụ phân tích. Nếu chúng tôi bổ sung cookie cần sự đồng ý của bạn, chúng tôi sẽ hỏi trước. Bạn có thể xóa dữ liệu đã lưu bất cứ lúc nào trong cài đặt trình duyệt.
 
 ## Quyền của bạn, bảo mật và liên hệ
 
-**Quyền của bạn.** Theo GDPR, bạn có thể yêu cầu chúng tôi cho truy cập, chỉnh sửa, xóa, hạn chế xử lý và cung cấp bản sao có thể di chuyển dữ liệu của bạn. Bạn có thể phản đối việc xử lý dựa trên lợi ích hợp pháp và rút lại sự đồng ý bất cứ lúc nào. Chúng tôi trả lời trong vòng một tháng. Nếu cuộc trò chuyện của bạn diễn ra với trợ lý của một điểm đến, chúng tôi có thể chuyển yêu cầu của bạn đến điểm đến đó, vì điểm đến thường là bên kiểm soát dữ liệu. Để giúp chúng tôi tìm cuộc trò chuyện của bạn, hãy cho biết khoảng thời gian và nơi bạn đã sử dụng trợ lý.
+**Quyền của bạn.** Theo GDPR, bạn có thể yêu cầu chúng tôi cho truy cập, chỉnh sửa, xóa, hạn chế xử lý và cung cấp bản sao có thể di chuyển dữ liệu của bạn. Bạn có thể phản đối việc xử lý dựa trên lợi ích hợp pháp và rút lại sự đồng ý bất cứ lúc nào. Chúng tôi trả lời trong vòng một tháng. Nếu cuộc trò chuyện của bạn diễn ra với trợ lý của một điểm đến, chúng tôi có thể chuyển yêu cầu của bạn đến điểm đến đó, vì điểm đến thường là bên kiểm soát dữ liệu. Để giúp chúng tôi tìm cuộc trò chuyện của bạn, hãy cho biết khoảng thời gian và nơi bạn đã sử dụng trợ lý. Bạn có thể tự xem, thay đổi và xóa hồ sơ du lịch trên trang hồ sơ.
 
 **Bảo mật.** Chúng tôi sử dụng kết nối được mã hóa, kiểm soát truy cập, lưu trữ tại châu Âu và tách biệt logic giữa các điểm đến. Chúng tôi giới hạn quyền truy cập dữ liệu cá nhân cho những người và hệ thống cần đến. Không có dịch vụ trực tuyến nào an toàn tuyệt đối, vì vậy vui lòng không chia sẻ thông tin nhạy cảm trong trò chuyện.
 
@@ -121,6 +145,6 @@ Trang web dm2find.ai hiện không sử dụng công cụ phân tích. Nếu ch�
 
 **Khiếu nại.** Bạn có thể khiếu nại với Cơ quan Bảo vệ Dữ liệu Hà Lan (Autoriteit Persoonsgegevens) hoặc cơ quan giám sát tại quốc gia của bạn.
 
-**Thay đổi.** Chúng tôi cập nhật chính sách này khi dịch vụ của chúng tôi hoặc pháp luật thay đổi, và điều chỉnh ngày bên dưới. Cập nhật lần cuối: 30 tháng 10 năm 2026.
+**Thay đổi.** Chúng tôi cập nhật chính sách này khi dịch vụ của chúng tôi hoặc pháp luật thay đổi, và điều chỉnh ngày bên dưới. Cập nhật lần cuối: 30 tháng 11 năm 2026.
 
 **Liên hệ.** DM2find BV, Hilversum, Hà Lan. Phòng Thương mại 89552407. Email: sales@dm2find.ai.

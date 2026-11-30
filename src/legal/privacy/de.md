@@ -6,21 +6,9 @@ Tourismusorganisationen und Destinationsmarketing-Organisationen
 Wir haben unseren Sitz in Hilversum, Niederlande (Handelskammernummer
 89552407). Sie erreichen uns unter sales@dm2find.ai.
 
-Diese Erklärung beschreibt, welche personenbezogenen Daten wir
-verarbeiten, warum, wer sie erhält und welche Rechte Sie haben. Sie gilt
-für die Website dm2find.ai, den Chat-Assistenten auf Websites von
-Destinationen, im Vollbild-Chat auf chat.dm2find.ai und in eingebetteten
-Widgets, für Sprachgespräche, Diktieren und jeden Messaging-Kanal, den
-eine Destination aktiviert.
+Diese Erklärung beschreibt, welche personenbezogenen Daten wir verarbeiten, warum, wer sie erhält und welche Rechte Sie haben. Sie gilt für die Website dm2find.ai, den Chat-Assistenten auf Websites von Destinationen, im Vollbild-Chat auf chat.dm2find.ai und in eingebetteten Widgets, für Sprachgespräche, Diktieren, jeden Messaging-Kanal, den eine Destination aktiviert, und das optionale Reiseprofil.
 
-Unsere Rolle hängt davon ab, wo Sie sich befinden. Wenn Sie mit dem
-Assistenten einer Destination sprechen, entscheidet die Destination,
-warum und wie Ihr Gespräch genutzt wird, und ist in der Regel die
-Verantwortliche. DM2find verarbeitet die Daten dann in ihrem Auftrag als
-Auftragsverarbeiter. Für unsere eigene Website, Demos und
-Vertriebsgespräche ist DM2find der Verantwortliche. Name und Logo einer
-Destination in einer Demo zeigen, welchen Ort der Assistent abdeckt; sie
-bedeuten nicht, dass die Destination unsere Kundin ist.
+Unsere Rolle hängt davon ab, wo Sie sich befinden. Wenn Sie mit dem Assistenten einer Destination sprechen, entscheidet die Destination, warum und wie Ihr Gespräch genutzt wird, und ist in der Regel die Verantwortliche. DM2find verarbeitet die Daten dann in ihrem Auftrag als Auftragsverarbeiter. Für unsere eigene Website, Demos und Vertriebsgespräche sowie für das optionale Reiseprofil (siehe „Reiseprofil“) ist DM2find der Verantwortliche. Name und Logo einer Destination in einer Demo zeigen, welchen Ort der Assistent abdeckt; sie bedeuten nicht, dass die Destination unsere Kundin ist.
 
 Sie sprechen mit einer KI. Ihre Antworten können unvollständig oder
 falsch sein. Prüfen Sie Öffnungszeiten, Preise und Buchungen daher beim
@@ -37,6 +25,7 @@ verarbeiten wir Folgendes.
 | Sprachgespräch | Ihre Sprache während eines Live-Sprachgesprächs, deren Transkript und die gesprochene Antwort des Assistenten |
 | Diktieren | Eine kurze Aufnahme, wenn Sie im Textfeld auf das Mikrofon tippen, in Text umgewandelt |
 | Ort und Vorlieben | Die Destination oder Stadt, die Sie wählen, und alles, was Sie dem Assistenten erzählen, etwa Daten, Essen oder Interessen. Ein genauer Standort nur, wenn Sie ihn selbst teilen |
+| Reiseprofil | Nur wenn Sie eines anlegen: die Vorlieben, die Sie aus festen Listen auswählen, gespeichert unter einer zufälligen Kennung, und ein mit einem Schlüssel erzeugter Hash Ihres Chat-Kontos, damit wir es wiedererkennen können |
 | Technische Daten | IP-Adresse, Browser- und Gerätetyp, Sprache, die Seite, von der Sie kamen, und eine zufällige Sitzungskennung |
 | Kontaktdaten | Nur wenn Sie uns von sich aus schreiben oder eine Vorführung buchen: Ihr Name, Ihre E-Mail-Adresse und Ihre Nachricht. Im Chat und auf dieser Website fragen wir nicht nach Kontaktdaten |
 
@@ -117,6 +106,24 @@ Sprachnachricht senden, wandeln wir sie in Text um, damit der Assistent
 antworten kann. DM2find speichert den Ton nach der Transkription nicht.
 Das Transkript wird höchstens 30 Tage aufbewahrt und dann gelöscht.
 
+## Reiseprofil
+
+Das Reiseprofil ist optional. Es sorgt dafür, dass der Assistent bei jeder DM2find-Destination Ihre Vorlieben berücksichtigt, sodass Sie sie nicht wiederholen müssen. Sie können den Assistenten auch ohne Profil nutzen.
+
+**So funktioniert es.** Im Web-Chat wählen Sie im Menü „Mein Profil“. In einem Messaging-Kanal, in dem das Profil verfügbar ist, senden Sie PROFILE an den Assistenten. In beiden Fällen erhalten Sie einen persönlichen Link zu einer Seite auf dm2find.ai. Der Link ist 30 Minuten gültig. Auf dieser Seite wählen Sie Ihre Vorlieben und stimmen zu, dass sie gespeichert werden. Wir legen ein Profil erst an, nachdem Sie zugestimmt haben.
+
+**Was wir speichern.** Nur Auswahlen aus festen Listen: mit wem Sie reisen, ob Sie mit Hund reisen, Ihre Interessen, Budgetstufe, Tempo und wie Sie sich fortbewegen. Es gibt kein Freitextfeld, und wir fragen nicht nach Gesundheit, Ernährung, Religion oder Barrierefreiheit. Das Profil wird unter einer zufälligen Kennung gespeichert. Ihren Namen, Ihre E-Mail-Adresse oder Telefonnummer speichern wir darin nicht.
+
+**Wie wir Sie wiedererkennen.** Um Ihr Profil zu finden, wenn Sie uns erneut schreiben, speichern wir einen mit einem Schlüssel erzeugten Hash der Kennung, die wir ohnehin für Sie erhalten: in einem Messaging-Kanal die Kennung der Plattform (bei WhatsApp ist sie aus Ihrer Telefonnummer abgeleitet), im Web-Chat die zufällige Kennung, die in Ihrem Browser gespeichert ist. Ein Hash lässt sich nicht in das Original zurückrechnen, bezieht sich aber weiterhin auf Sie; deshalb behandeln wir ihn als personenbezogenes Datum. Auf WhatsApp und Telegram erkennt der Assistent Sie bei jeder Destination automatisch, sobald Sie ein Profil haben. Der Web-Chat erkennt Sie im selben Browser. In einem anderen Browser oder in einem Kanal, in dem Ihre Kennung je Destination unterschiedlich ist, verknüpfen Sie einen Chat selbst mit einem Einmalcode von der Profilseite.
+
+**Wer verantwortlich ist.** Ein Profil gilt für alle Destinationen und gehört deshalb zu keiner einzelnen. DM2find ist der Verantwortliche für das Reiseprofil. Es wird auf unseren Servern in Deutschland gespeichert.
+
+**Wie es verwendet wird.** Wenn Sie eine Frage stellen, werden die Vorlieben mitgeschickt, damit die Antwort besser zu Ihnen passt, etwa indem berücksichtigt wird, dass Sie mit Kindern reisen. Wenn Sie ein Profil haben und in der Reiseleiste des Web-Chats wählen, mit wem Sie reisen, merkt sich das Profil diese Auswahl. Wir nutzen das Profil nicht für Werbung und geben es nicht an Destinationen weiter, außer als anonymisierte Statistik.
+
+**Destinationen mit EU-Hosting.** Vorlieben, die Sie bei einer Destination mit der EU-only-Option speichern, werden nur bei Destinationen mit dieser Option verwendet. Sie werden nie an einen Anbieter außerhalb der EU gesendet. Vorlieben, die Sie bei einer Destination mit Standardaufbau speichern, können bei jeder Destination verwendet werden, und beim Standardaufbau werden sie zusammen mit Ihrer Frage an das Sprachmodell gesendet (siehe „Wer Ihre Daten erhält“).
+
+**Löschen.** Senden Sie FORGET in einem verknüpften Chat und bestätigen Sie, oder nutzen Sie die Löschen-Schaltfläche auf der Profilseite. Dadurch werden das Profil und alle Verknüpfungen entfernt, für jede Destination und jeden Chat. Ein Profil, das 24 Monate nicht genutzt wurde, löschen wir automatisch.
+
 ## Warum wir Daten verarbeiten und auf welcher Grundlage
 
 Wir nutzen personenbezogene Daten nur für die unten genannten Zwecke. Ist
@@ -127,16 +134,13 @@ die genannten Grundlagen sind die, die üblicherweise gelten.
 |---|---|
 | Ihre Fragen beantworten und den Assistenten betreiben | Berechtigtes Interesse an der Erbringung des von Ihnen gewünschten Dienstes oder Erfüllung eines Vertrags |
 | Nutzung des Mikrofons für Sprache und Diktieren | Ihre Einwilligung, die Sie geben, wenn Sie auf die Schaltfläche tippen und den Mikrofonzugriff im Browser erlauben |
+| Ein Reiseprofil führen und damit Antworten anpassen | Ihre Einwilligung, erteilt auf der Profilseite |
 | Sicherheit, Missbrauchsvermeidung und Fehlerbehebung | Berechtigtes Interesse an einem sicheren und funktionierenden Dienst |
 | Verbesserung der Antwortqualität und des Dienstes | Berechtigtes Interesse, mit möglichst wenigen personenbezogenen Daten |
 | Beantwortung von Anfragen, Demos und Vertriebsgesprächen | Berechtigtes Interesse oder vorvertragliche Maßnahmen auf Ihre Anfrage |
 | Erfüllung gesetzlicher und buchhalterischer Pflichten | Rechtliche Verpflichtung |
 
-Sie können Ihre Einwilligung jederzeit widerrufen, indem Sie das Gespräch
-beenden oder den Mikrofonzugriff in Ihrem Browser sperren. Das berührt
-die bereits erfolgte Verarbeitung nicht. Wir nutzen Ihre Gespräche nicht
-für Werbung und nicht für Entscheidungen, die Ihnen gegenüber rechtliche
-Wirkung entfalten oder Sie in ähnlicher Weise erheblich beeinträchtigen.
+Sie können Ihre Einwilligung jederzeit widerrufen, indem Sie das Gespräch beenden oder den Mikrofonzugriff in Ihrem Browser sperren, und beim Reiseprofil, indem Sie es löschen. Das berührt die bereits erfolgte Verarbeitung nicht. Wir nutzen Ihre Gespräche nicht für Werbung und nicht für Entscheidungen, die Ihnen gegenüber rechtliche Wirkung entfalten oder Sie in ähnlicher Weise erheblich beeinträchtigen.
 
 ## Wer Ihre Daten erhält
 
@@ -194,6 +198,8 @@ Zweck nötig ist, zu dem sie erhoben wurden. Diese Fristen wenden wir an.
 | Sprachnachrichten über WhatsApp (Ton) | Wird von DM2find nach der Transkription nicht gespeichert |
 | Transkripte von WhatsApp-Sprachnachrichten | Höchstens 30 Tage, dann gelöscht |
 | Chatgespräche und Transkripte von Sprachgesprächen, außer Transkripte von WhatsApp-Sprachnachrichten | So lange sie helfen, die Antwortqualität zu verbessern, höchstens 12 Monate, dann gelöscht oder anonymisiert |
+| Reiseprofil | Bis Sie es löschen, höchstens 24 Monate nach der letzten Nutzung |
+| Links zur Profilseite und Einmalcodes zum Verknüpfen | 30 Minuten und 10 Minuten |
 | Technische und Server-Protokolle | Bis zu 7 Tage |
 | E-Mails, die Sie uns senden | Bis die Angelegenheit erledigt ist |
 | Buchhaltungsunterlagen | So lange, wie das Gesetz es verlangt |
@@ -208,6 +214,8 @@ er funktioniert: eine zufällige Kennung, die Ihr Gespräch zusammenhält,
 und eine Kopie der Farben und des Stils der Destination, damit die Seite
 schnell lädt. Das ist für den Dienst unbedingt erforderlich und wird
 nicht für Tracking oder Werbung genutzt.
+
+Die Profilseite speichert den Schlüssel aus Ihrem persönlichen Link im Sitzungsspeicher Ihres Browsers, damit die Seite auch nach dem Neuladen funktioniert. Er wird entfernt, wenn Sie den Tab schließen.
 
 Die Website dm2find.ai verwendet derzeit keine Analysedienste. Fügen wir
 Cookies hinzu, die Ihre Einwilligung brauchen, fragen wir zuerst danach.
@@ -224,7 +232,7 @@ widerrufen. Wir antworten innerhalb eines Monats. Fand Ihr Gespräch mit
 dem Assistenten einer Destination statt, können wir Ihre Anfrage an diese
 Destination weiterleiten, die in der Regel die Verantwortliche ist.
 Damit wir Ihr Gespräch finden, nennen Sie uns ungefähr, wann und wo Sie
-den Assistenten genutzt haben.
+den Assistenten genutzt haben. Ein Reiseprofil können Sie auf der Profilseite selbst einsehen, ändern und löschen.
 
 **Sicherheit.** Wir nutzen verschlüsselte Verbindungen,
 Zugriffskontrollen, europäisches Hosting und eine logische Trennung
@@ -242,7 +250,7 @@ Ihrem eigenen Land beschweren.
 
 **Änderungen.** Wir aktualisieren diese Erklärung, wenn sich unser Dienst
 oder das Recht ändert, und passen das Datum unten an. Zuletzt
-aktualisiert: 30. Oktober 2026.
+aktualisiert: 30. November 2026.
 
 **Kontakt.** DM2find BV, Hilversum, Niederlande. Handelskammer 89552407.
 E-Mail: sales@dm2find.ai.

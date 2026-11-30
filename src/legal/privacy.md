@@ -10,13 +10,15 @@ This policy explains what personal data we process, why, who receives
 it, and what rights you have. It covers the dm2find.ai website, the chat
 assistant on destination websites, in the full-screen chat at
 chat.dm2find.ai and in embedded widgets, voice conversations, dictation,
-and any messaging channel a destination switches on.
+any messaging channel a destination switches on, and the optional travel
+profile.
 
 Our role depends on where you are. When you talk to a destination's
 assistant, the destination decides why and how your conversation is used
 and is normally the data controller. DM2find processes the data on its
 behalf as a processor. For our own website, demos and sales
-conversations, DM2find is the controller. A destination's name and logo
+conversations, and for the optional travel profile (see "Travel
+profile"), DM2find is the controller. A destination's name and logo
 in a demo show which place the assistant covers; they do not mean the
 destination is our customer.
 
@@ -35,6 +37,7 @@ following, depending on how you use it.
 | Voice conversation       | Your speech during a live voice conversation, its transcript and the assistant's spoken reply                                                                |
 | Dictation                | A short recording made when you tap the microphone in the text box, converted to text                                                                        |
 | Location and preferences | The destination or city you pick, and anything you tell the assistant, such as dates, food or interests. A precise location only if you choose to share it   |
+| Travel profile           | Only if you create one: the preferences you select from fixed lists, kept under a random identifier, and a keyed hash of your chat account so we can recognise it |
 | Technical data           | IP address, browser and device type, language, the page you came from and a random session identifier                                                        |
 | Contact data             | Only if you choose to email us or book a walkthrough: your name, email address and message. We do not ask for contact details in the chat or on this website |
 
@@ -109,6 +112,62 @@ we convert it to text so the assistant can answer you. DM2find does not
 store the audio once it has been transcribed. The transcript is kept for
 no longer than 30 days and is then deleted.
 
+## Travel profile
+
+The travel profile is optional. It lets the assistant take your
+preferences into account at every DM2find destination, so you do not
+have to repeat them. You can use the assistant without one.
+
+**How it works.** In the web chat you choose "My profile" in the menu.
+On a messaging channel where the profile is available, you send PROFILE
+to the assistant. Either way you get a personal link to a page on
+dm2find.ai. The link is valid for 30 minutes. On that page you choose
+your preferences and agree to them being stored. We only create a
+profile after you have agreed.
+
+**What we store.** Only choices from fixed lists: who you travel with,
+whether you travel with a dog, your interests, budget level, pace and
+how you get around. There is no free-text field, and we do not ask
+about health, diet, religion or accessibility. The profile is kept
+under a random identifier. We do not store your name, email address or
+phone number in it.
+
+**How we recognise you.** To find your profile when you write again, we
+keep a keyed hash of the identifier we already receive for you: on a
+messaging channel the platform's identifier (on WhatsApp this is
+derived from your phone number), in the web chat the random identifier
+stored in your browser. A hash cannot be read back as the original, but
+it still relates to you, so we treat it as personal data. On WhatsApp
+and Telegram the assistant recognises you at every destination
+automatically once you have a profile. The web chat recognises you in
+the same browser. In another browser, or on a channel where your
+identifier differs per destination, you link a chat yourself with a
+one-time code from the profile page.
+
+**Who is responsible.** A profile works across destinations, so it does
+not belong to one destination. DM2find is the data controller for the
+travel profile. It is stored on our servers in Germany.
+
+**How it is used.** When you ask a question, the preferences are sent
+along with it so the answer can fit you better, for example by taking
+into account that you travel with children. If you have a profile and
+choose who you travel with in the web chat's trip bar, the profile
+remembers that choice. We do not use the profile
+for advertising and we do not share it with destinations, except as
+anonymised statistics.
+
+**EU-hosted destinations.** Preferences you save at a destination that
+uses the EU-only option are used only at destinations with that option.
+They are never sent to a provider outside the EU. Preferences you save
+at a destination on the standard setup can be used at every
+destination, and on the standard setup they are sent to the language
+model with your question (see "Who receives your data").
+
+**Deleting it.** Send FORGET in a linked chat and confirm, or use the
+delete button on the profile page. This removes the profile and all its
+links, for every destination and chat. We delete a profile
+automatically when it has not been used for 24 months.
+
 ## Why we process data and on what basis
 
 We use personal data only for the purposes below. Where a destination is
@@ -119,13 +178,15 @@ ones that normally apply.
 |--------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | Answer your questions and run the assistant            | Legitimate interests in providing the service you asked for, or performance of a contract |
 | Use of the microphone for voice and dictation          | Your consent, given when you tap the button and allow microphone access in your browser   |
+| Keeping a travel profile and using it to tailor answers | Your consent, given on the profile page                                                   |
 | Security, abuse prevention and fixing errors           | Legitimate interests in keeping the service safe and working                              |
 | Improving answer quality and the service               | Legitimate interests, using as little personal data as possible                           |
 | Responding to enquiries, demos and sales conversations | Legitimate interests, or steps taken at your request before a contract                    |
 | Meeting legal and accounting duties                    | Legal obligation                                                                          |
 
 You can withdraw consent at any time by ending the conversation or
-blocking microphone access in your browser. That does not affect
+blocking microphone access in your browser, and for the travel profile
+by deleting it. That does not affect
 processing that already took place. We do not use your conversations for
 advertising, and we do not use them to make decisions that have legal or
 similarly significant effects on you.
@@ -182,6 +243,8 @@ collected for. The periods below are the ones we apply.
 | WhatsApp voice messages (audio)                                                     | Not stored by DM2find after transcription                                                                      |
 | WhatsApp voice message transcripts                                                  | No longer than 30 days, then deleted                                                                           |
 | Chat conversations and voice transcripts, except WhatsApp voice message transcripts | As long as they are useful to improve answer quality, and no longer than 12 months, then deleted or anonymised |
+| Travel profile                                                                      | Until you delete it, and no longer than 24 months after you last used it                                       |
+| Links to the profile page and one-time link codes                                   | 30 minutes and 10 minutes                                                                                      |
 | Technical and server logs                                                           | Up to 7 days                                                                                                   |
 | Emails you send us                                                                  | Until the matter is resolved                                                                                   |
 | Accounting records                                                                  | As long as the law requires                                                                                    |
@@ -197,6 +260,10 @@ and a saved copy of the destination's colours and styling so the page
 loads quickly. This is strictly necessary for the service and is not
 used for tracking or advertising.
 
+The travel profile page keeps the key from your personal link in your
+browser's session storage, so the page still works if you reload it. It
+is removed when you close the tab.
+
 The dm2find.ai website does not currently use analytics. If we add
 cookies that need your consent, we will ask for it first. You can clear
 stored data at any time in your browser settings.
@@ -210,6 +277,8 @@ consent at any time. We answer within one month. If your conversation
 took place on a destination's assistant, we may pass your request to
 that destination, which is normally the controller. To help us find your
 conversation, tell us roughly when and where you used the assistant.
+You can view, change and delete a travel profile yourself on the profile
+page.
 
 **Security.** We use encrypted connections, access controls, European
 hosting and logical separation between destinations. We keep access to
@@ -224,7 +293,7 @@ not knowingly collect their data.
 (Autoriteit Persoonsgegevens) or to the authority in your own country.
 
 **Changes.** We will update this policy when our service or the law
-changes, and change the date below. Last updated: 30 October 2026.
+changes, and change the date below. Last updated: 30 November 2026.
 
 **Contact.** DM2find BV, Hilversum, the Netherlands. Chamber of Commerce
 89552407. Email: sales@dm2find.ai.

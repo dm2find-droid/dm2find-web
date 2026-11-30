@@ -6,21 +6,9 @@ toeristische organisaties en destinatiemarketingorganisaties
 gevestigd in Hilversum (KvK-nummer 89552407). Je bereikt ons via
 sales@dm2find.ai.
 
-Deze verklaring legt uit welke persoonsgegevens we verwerken, waarom,
-wie ze ontvangt en welke rechten je hebt. Ze geldt voor de website
-dm2find.ai, de chatassistent op websites van bestemmingen, in de
-schermvullende chat op chat.dm2find.ai en in ingebouwde widgets,
-spraakgesprekken, dicteren en elk berichtenkanaal dat een bestemming
-aanzet.
+Deze verklaring legt uit welke persoonsgegevens we verwerken, waarom, wie ze ontvangt en welke rechten je hebt. Ze geldt voor de website dm2find.ai, de chatassistent op websites van bestemmingen, in de schermvullende chat op chat.dm2find.ai en in ingebouwde widgets, spraakgesprekken, dicteren, elk berichtenkanaal dat een bestemming aanzet en het optionele reisprofiel.
 
-Onze rol hangt af van waar je bent. Praat je met de assistent van een
-bestemming, dan bepaalt die bestemming waarom en hoe je gesprek wordt
-gebruikt en is zij normaal gesproken de verwerkingsverantwoordelijke.
-DM2find verwerkt de gegevens dan namens haar als verwerker. Voor onze
-eigen website, demo's en verkoopgesprekken is DM2find de
-verwerkingsverantwoordelijke. De naam en het logo van een bestemming in
-een demo laten zien over welke plaats de assistent gaat; ze betekenen
-niet dat de bestemming klant bij ons is.
+Onze rol hangt af van waar je bent. Praat je met de assistent van een bestemming, dan bepaalt die bestemming waarom en hoe je gesprek wordt gebruikt en is zij normaal gesproken de verwerkingsverantwoordelijke. DM2find verwerkt de gegevens dan namens haar als verwerker. Voor onze eigen website, demo's en verkoopgesprekken, en voor het optionele reisprofiel (zie "Reisprofiel"), is DM2find de verwerkingsverantwoordelijke. De naam en het logo van een bestemming in een demo laten zien over welke plaats de assistent gaat; ze betekenen niet dat de bestemming klant bij ons is.
 
 Je praat met een AI. De antwoorden kunnen onvolledig of fout zijn.
 Controleer openingstijden, prijzen en boekingen daarom bij de aanbieder
@@ -37,6 +25,7 @@ hoe je hem gebruikt, verwerken we het volgende.
 | Spraakgesprek | Je spraak tijdens een live spraakgesprek, de uitgeschreven tekst daarvan en het gesproken antwoord van de assistent |
 | Dicteren | Een korte opname als je op de microfoon in het tekstvak tikt, omgezet naar tekst |
 | Locatie en voorkeuren | De bestemming of stad die je kiest, en alles wat je de assistent vertelt, zoals data, eten of interesses. Een precieze locatie alleen als je die zelf deelt |
+| Reisprofiel | Alleen als je er een aanmaakt: de voorkeuren die je uit vaste lijsten kiest, bewaard onder een willekeurige ID, en een gesleutelde hash van je chataccount zodat we het kunnen herkennen |
 | Technische gegevens | IP-adres, browser- en apparaattype, taal, de pagina waar je vandaan kwam en een willekeurige sessie-ID |
 | Contactgegevens | Alleen als je ons zelf mailt of een rondleiding boekt: je naam, e-mailadres en bericht. We vragen in de chat en op deze website niet om contactgegevens |
 
@@ -113,6 +102,24 @@ dan zetten we het om in tekst zodat de assistent je kan antwoorden.
 DM2find bewaart het geluid niet meer zodra het is uitgeschreven. De tekst
 wordt maximaal 30 dagen bewaard en daarna verwijderd.
 
+## Reisprofiel
+
+Het reisprofiel is optioneel. Daarmee houdt de assistent bij elke DM2find-bestemming rekening met je voorkeuren, zodat je ze niet steeds hoeft te herhalen. Je kunt de assistent ook zonder profiel gebruiken.
+
+**Hoe het werkt.** In de webchat kies je "Mijn profiel" in het menu. In een berichtenkanaal waar het profiel beschikbaar is, stuur je PROFILE naar de assistent. In beide gevallen krijg je een persoonlijke link naar een pagina op dm2find.ai. De link is 30 minuten geldig. Op die pagina kies je je voorkeuren en ga je ermee akkoord dat ze worden opgeslagen. We maken pas een profiel aan nadat je akkoord bent gegaan.
+
+**Wat we opslaan.** Alleen keuzes uit vaste lijsten: met wie je reist, of je met een hond reist, je interesses, budgetniveau, tempo en hoe je je verplaatst. Er is geen vrij tekstveld en we vragen niet naar gezondheid, dieet, religie of toegankelijkheid. Het profiel wordt bewaard onder een willekeurige ID. We slaan er je naam, e-mailadres of telefoonnummer niet in op.
+
+**Hoe we je herkennen.** Om je profiel te vinden als je opnieuw schrijft, bewaren we een gesleutelde hash van de ID die we al van je ontvangen: in een berichtenkanaal de ID van het platform (bij WhatsApp is die afgeleid van je telefoonnummer), in de webchat de willekeurige ID die in je browser staat. Een hash is niet terug te lezen als het origineel, maar hij hoort nog steeds bij jou, dus behandelen we hem als persoonsgegevens. Op WhatsApp en Telegram herkent de assistent je bij elke bestemming automatisch zodra je een profiel hebt. De webchat herkent je in dezelfde browser. In een andere browser, of in een kanaal waar je ID per bestemming verschilt, koppel je zelf een chat met een eenmalige code van de profielpagina.
+
+**Wie verantwoordelijk is.** Een profiel werkt bij alle bestemmingen en hoort dus niet bij één bestemming. DM2find is de verwerkingsverantwoordelijke voor het reisprofiel. Het wordt opgeslagen op onze servers in Duitsland.
+
+**Hoe het wordt gebruikt.** Als je een vraag stelt, worden de voorkeuren meegestuurd zodat het antwoord beter bij je past, bijvoorbeeld doordat er rekening mee wordt gehouden dat je met kinderen reist. Heb je een profiel en kies je in de reisbalk van de webchat met wie je reist, dan onthoudt het profiel die keuze. We gebruiken het profiel niet voor reclame en delen het niet met bestemmingen, behalve als geanonimiseerde statistieken.
+
+**Bestemmingen met EU-hosting.** Voorkeuren die je opslaat bij een bestemming met de EU-only-optie worden alleen gebruikt bij bestemmingen met die optie. Ze worden nooit naar een aanbieder buiten de EU gestuurd. Voorkeuren die je opslaat bij een bestemming met de standaardopzet kunnen bij elke bestemming worden gebruikt, en bij de standaardopzet worden ze samen met je vraag naar het taalmodel gestuurd (zie "Wie je gegevens ontvangt").
+
+**Verwijderen.** Stuur FORGET in een gekoppelde chat en bevestig, of gebruik de verwijderknop op de profielpagina. Daarmee verdwijnen het profiel en alle koppelingen, voor elke bestemming en chat. Een profiel dat 24 maanden niet is gebruikt, verwijderen we automatisch.
+
 ## Waarom we gegevens verwerken en op welke grondslag
 
 We gebruiken persoonsgegevens alleen voor de doelen hieronder. Als een
@@ -123,16 +130,13 @@ de genoemde grondslagen zijn die normaal van toepassing zijn.
 |---|---|
 | Je vragen beantwoorden en de assistent laten werken | Gerechtvaardigd belang bij het leveren van de dienst waar je om vroeg, of uitvoering van een overeenkomst |
 | Gebruik van de microfoon voor spraak en dicteren | Je toestemming, gegeven als je op de knop tikt en in je browser toegang tot de microfoon toestaat |
+| Een reisprofiel bijhouden en gebruiken om antwoorden af te stemmen | Je toestemming, gegeven op de profielpagina |
 | Beveiliging, misbruik voorkomen en fouten herstellen | Gerechtvaardigd belang bij een veilige en werkende dienst |
 | De kwaliteit van de antwoorden en de dienst verbeteren | Gerechtvaardigd belang, met zo weinig mogelijk persoonsgegevens |
 | Vragen, demo's en verkoopgesprekken beantwoorden | Gerechtvaardigd belang, of maatregelen op jouw verzoek voordat een overeenkomst wordt gesloten |
 | Wettelijke en boekhoudkundige verplichtingen | Wettelijke verplichting |
 
-Je kunt je toestemming altijd intrekken door het gesprek te beëindigen of
-de toegang tot de microfoon in je browser te blokkeren. Dat heeft geen
-gevolgen voor verwerking die al heeft plaatsgevonden. We gebruiken je
-gesprekken niet voor reclame en niet voor besluiten die rechtsgevolgen of
-vergelijkbaar ingrijpende gevolgen voor je hebben.
+Je kunt je toestemming altijd intrekken door het gesprek te beëindigen of de toegang tot de microfoon in je browser te blokkeren, en voor het reisprofiel door het te verwijderen. Dat heeft geen gevolgen voor verwerking die al heeft plaatsgevonden. We gebruiken je gesprekken niet voor reclame en niet voor besluiten die rechtsgevolgen of vergelijkbaar ingrijpende gevolgen voor je hebben.
 
 ## Wie je gegevens ontvangt
 
@@ -188,6 +192,8 @@ ze zijn verzameld. Dit zijn de termijnen die we hanteren.
 | Spraakberichten via WhatsApp (geluid) | Niet bewaard door DM2find na het uitschrijven |
 | Uitgeschreven spraakberichten via WhatsApp | Maximaal 30 dagen, daarna verwijderd |
 | Chatgesprekken en uitgeschreven spraakgesprekken, behalve uitgeschreven WhatsApp-spraakberichten | Zolang ze helpen de kwaliteit van de antwoorden te verbeteren, en maximaal 12 maanden; daarna verwijderd of geanonimiseerd |
+| Reisprofiel | Tot je het verwijdert, en maximaal 24 maanden na je laatste gebruik |
+| Links naar de profielpagina en eenmalige koppelcodes | 30 minuten en 10 minuten |
 | Technische en serverlogs | Tot 7 dagen |
 | E-mails die je ons stuurt | Tot de zaak is afgehandeld |
 | Boekhouding | Zo lang als de wet voorschrijft |
@@ -203,6 +209,8 @@ houdt, en een kopie van de kleuren en de stijl van de bestemming zodat de
 pagina snel laadt. Dit is strikt noodzakelijk voor de dienst en wordt niet
 gebruikt voor tracking of reclame.
 
+De profielpagina bewaart de sleutel uit je persoonlijke link in de sessieopslag van je browser, zodat de pagina blijft werken als je hem opnieuw laadt. Hij wordt verwijderd zodra je het tabblad sluit.
+
 De website dm2find.ai gebruikt op dit moment geen analytics. Als we
 cookies toevoegen waarvoor je toestemming nodig is, vragen we die eerst.
 Je kunt opgeslagen gegevens altijd wissen in de instellingen van je
@@ -217,7 +225,7 @@ belang en je toestemming altijd intrekken. We antwoorden binnen een maand.
 Vond je gesprek plaats met de assistent van een bestemming, dan kunnen we
 je verzoek doorsturen naar die bestemming, die normaal gesproken de
 verwerkingsverantwoordelijke is. Vertel ons ongeveer wanneer en waar je de
-assistent gebruikte, zodat we je gesprek kunnen vinden.
+assistent gebruikte, zodat we je gesprek kunnen vinden. Je kunt een reisprofiel zelf bekijken, wijzigen en verwijderen op de profielpagina.
 
 **Beveiliging.** We gebruiken versleutelde verbindingen,
 toegangscontrole, Europese hosting en logische scheiding tussen
@@ -233,7 +241,7 @@ Persoonsgegevens of bij de toezichthouder in je eigen land.
 
 **Wijzigingen.** We passen deze verklaring aan als onze dienst of de wet
 verandert, en wijzigen dan de datum hieronder. Laatst bijgewerkt:
-30 oktober 2026.
+30 november 2026.
 
 **Contact.** DM2find BV, Hilversum, Nederland. KvK 89552407. E-mail:
 sales@dm2find.ai.

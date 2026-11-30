@@ -2,9 +2,9 @@
 
 DM2find BV ("DM2find" atau "kami") membangun asisten perjalanan AI untuk badan pariwisata dan organisasi pemasaran destinasi ("destinasi") serta untuk wisatawan yang menggunakannya. Kami berkedudukan di Hilversum, Belanda (nomor Kamar Dagang 89552407). Anda dapat menghubungi kami di sales@dm2find.ai.
 
-Kebijakan ini menjelaskan data pribadi apa yang kami proses, alasannya, siapa yang menerimanya, dan hak apa yang Anda miliki. Kebijakan ini berlaku untuk situs web dm2find.ai, asisten obrolan di situs web destinasi, di obrolan layar penuh di chat.dm2find.ai dan di widget tersemat, percakapan suara, dikte, serta setiap saluran perpesanan yang diaktifkan oleh destinasi.
+Kebijakan ini menjelaskan data pribadi apa yang kami proses, alasannya, siapa yang menerimanya, dan hak apa yang Anda miliki. Kebijakan ini berlaku untuk situs web dm2find.ai, asisten obrolan di situs web destinasi, di obrolan layar penuh di chat.dm2find.ai dan di widget tersemat, percakapan suara, dikte, setiap saluran perpesanan yang diaktifkan oleh destinasi, serta profil perjalanan opsional.
 
-Peran kami bergantung pada tempat Anda menggunakannya. Saat Anda mengobrol dengan asisten milik suatu destinasi, destinasi tersebut yang menentukan untuk apa dan bagaimana percakapan Anda digunakan, dan biasanya bertindak sebagai pengendali data. DM2find kemudian memproses data atas nama destinasi sebagai prosesor data. Untuk situs web, demo, dan pembicaraan penjualan kami sendiri, DM2find adalah pengendali data. Nama dan logo destinasi dalam demo hanya menunjukkan tempat yang dicakup oleh asisten, dan tidak berarti destinasi tersebut adalah pelanggan kami.
+Peran kami bergantung pada tempat Anda menggunakannya. Saat Anda mengobrol dengan asisten milik suatu destinasi, destinasi tersebut yang menentukan untuk apa dan bagaimana percakapan Anda digunakan, dan biasanya bertindak sebagai pengendali data. DM2find kemudian memproses data atas nama destinasi sebagai prosesor data. Untuk situs web, demo, dan pembicaraan penjualan kami sendiri, serta untuk profil perjalanan opsional (lihat "Profil perjalanan"), DM2find adalah pengendali data. Nama dan logo destinasi dalam demo hanya menunjukkan tempat yang dicakup oleh asisten, dan tidak berarti destinasi tersebut adalah pelanggan kami.
 
 Anda sedang berbicara dengan AI. Jawabannya bisa tidak lengkap atau salah, jadi periksalah jam buka, harga, dan pemesanan kepada penyedia sebelum mengandalkannya.
 
@@ -18,6 +18,7 @@ Anda tidak memerlukan akun untuk menggunakan asisten. Bergantung pada cara Anda 
 | Percakapan suara | Suara Anda selama percakapan suara langsung, transkripnya, dan jawaban suara asisten |
 | Dikte | Rekaman suara singkat saat Anda mengetuk mikrofon di kolom teks, yang diubah menjadi teks |
 | Lokasi dan preferensi | Destinasi atau kota yang Anda pilih dan apa pun yang Anda sampaikan kepada asisten, seperti tanggal, makanan, atau minat. Lokasi persis hanya jika Anda memilih untuk membagikannya |
+| Profil perjalanan | Hanya jika Anda membuatnya: preferensi yang Anda pilih dari daftar tetap, disimpan dengan pengenal acak, serta hash berkunci dari akun obrolan Anda agar kami dapat mengenalinya |
 | Data teknis | Alamat IP, jenis peramban dan perangkat, bahasa, halaman perujuk, dan pengenal sesi acak |
 | Data kontak | Hanya jika Anda sendiri mengirim email kepada kami atau memesan demo: nama, alamat email, dan pesan Anda. Kami tidak meminta data kontak di obrolan atau di situs web ini |
 
@@ -49,6 +50,24 @@ Destinasi dapat menawarkan asisten di WhatsApp, Facebook Messenger, Instagram Di
 
 **Pesan suara WhatsApp.** Jika Anda mengirim pesan suara melalui WhatsApp, kami mengubahnya menjadi teks agar asisten dapat menjawab Anda. DM2find tidak menyimpan audio setelah ditranskripsi. Transkrip disimpan paling lama 30 hari, lalu dihapus.
 
+## Profil perjalanan
+
+Profil perjalanan bersifat opsional. Profil ini memungkinkan asisten memperhatikan preferensi Anda di setiap destinasi DM2find, sehingga Anda tidak perlu mengulanginya. Anda dapat menggunakan asisten tanpa profil.
+
+**Cara kerjanya.** Di obrolan web, Anda memilih "Profil saya" di menu. Di saluran perpesanan yang menyediakan profil, Anda mengirim PROFILE kepada asisten. Dengan cara mana pun, Anda mendapat tautan pribadi ke halaman di dm2find.ai. Tautan berlaku selama 30 menit. Di halaman itu Anda memilih preferensi dan menyetujui penyimpanannya. Kami hanya membuat profil setelah Anda setuju.
+
+**Apa yang kami simpan.** Hanya pilihan dari daftar tetap: dengan siapa Anda bepergian, apakah Anda membawa anjing, minat Anda, tingkat anggaran, kecepatan perjalanan, dan cara Anda berpindah tempat. Tidak ada kolom teks bebas, dan kami tidak menanyakan kesehatan, diet, agama, atau aksesibilitas. Profil disimpan dengan pengenal acak. Kami tidak menyimpan nama, alamat email, atau nomor telepon Anda di dalamnya.
+
+**Cara kami mengenali Anda.** Untuk menemukan profil Anda saat Anda menulis lagi, kami menyimpan hash berkunci dari pengenal yang memang sudah kami terima tentang Anda: di saluran perpesanan berupa pengenal platform (di WhatsApp diturunkan dari nomor telepon Anda), di obrolan web berupa pengenal acak yang tersimpan di peramban Anda. Hash tidak dapat dikembalikan menjadi aslinya, tetapi tetap berkaitan dengan Anda, sehingga kami memperlakukannya sebagai data pribadi. Di WhatsApp dan Telegram, asisten mengenali Anda secara otomatis di setiap destinasi setelah Anda memiliki profil. Obrolan web mengenali Anda di peramban yang sama. Di peramban lain, atau di saluran yang pengenalnya berbeda untuk setiap destinasi, Anda menautkan obrolan sendiri dengan kode sekali pakai dari halaman profil.
+
+**Siapa yang bertanggung jawab.** Profil berlaku lintas destinasi, sehingga tidak dimiliki oleh satu destinasi saja. DM2find adalah pengendali data untuk profil perjalanan. Profil disimpan di server kami di Jerman.
+
+**Cara penggunaannya.** Saat Anda mengajukan pertanyaan, preferensi dikirim bersama pertanyaan itu agar jawaban lebih sesuai dengan Anda, misalnya dengan memperhatikan bahwa Anda bepergian bersama anak. Jika Anda memiliki profil dan memilih teman perjalanan di bilah perjalanan obrolan web, profil mengingat pilihan itu. Kami tidak menggunakan profil untuk iklan dan tidak membagikannya kepada destinasi, kecuali sebagai statistik yang dianonimkan.
+
+**Destinasi yang di-hosting di UE.** Preferensi yang Anda simpan di destinasi yang menggunakan opsi khusus UE hanya digunakan di destinasi dengan opsi tersebut. Preferensi itu tidak pernah dikirim ke penyedia di luar UE. Preferensi yang Anda simpan di destinasi dengan pengaturan standar dapat digunakan di setiap destinasi, dan pada pengaturan standar preferensi tersebut dikirim ke model bahasa bersama pertanyaan Anda (lihat "Siapa yang menerima data Anda").
+
+**Menghapusnya.** Kirim FORGET di obrolan yang tertaut lalu konfirmasi, atau gunakan tombol hapus di halaman profil. Ini menghapus profil beserta semua tautannya, untuk setiap destinasi dan obrolan. Kami menghapus profil secara otomatis jika tidak digunakan selama 24 bulan.
+
 ## Alasan kami memproses data dan dasar hukumnya
 
 Kami hanya menggunakan data pribadi untuk tujuan di bawah ini. Jika destinasi adalah pengendali data, destinasi yang menentukan dasar hukumnya; dasar yang disebutkan adalah yang biasanya berlaku.
@@ -57,12 +76,13 @@ Kami hanya menggunakan data pribadi untuk tujuan di bawah ini. Jika destinasi ad
 |---|---|
 | Menjawab pertanyaan Anda dan menjalankan asisten | Kepentingan sah dalam menyediakan layanan yang Anda minta, atau pelaksanaan kontrak |
 | Menggunakan mikrofon untuk suara dan dikte | Persetujuan Anda, yang diberikan saat Anda mengetuk tombol dan mengizinkan akses mikrofon di peramban |
+| Menyimpan profil perjalanan dan menggunakannya untuk menyesuaikan jawaban | Persetujuan Anda, yang diberikan di halaman profil |
 | Keamanan, pencegahan penyalahgunaan, dan perbaikan kesalahan | Kepentingan sah dalam menjaga layanan tetap aman dan berfungsi |
 | Meningkatkan kualitas jawaban dan layanan | Kepentingan sah, dengan penggunaan data pribadi seminimal mungkin |
 | Menanggapi pertanyaan, demo, dan pembicaraan penjualan | Kepentingan sah, atau langkah atas permintaan Anda sebelum kontrak |
 | Memenuhi kewajiban hukum dan akuntansi | Kewajiban hukum |
 
-Anda dapat menarik persetujuan kapan saja dengan mengakhiri percakapan atau memblokir akses mikrofon di peramban. Hal ini tidak memengaruhi pemrosesan yang sudah terjadi. Kami tidak menggunakan percakapan Anda untuk iklan, maupun untuk keputusan yang memiliki akibat hukum atau dampak signifikan serupa bagi Anda.
+Anda dapat menarik persetujuan kapan saja dengan mengakhiri percakapan atau memblokir akses mikrofon di peramban, dan untuk profil perjalanan dengan menghapusnya. Hal ini tidak memengaruhi pemrosesan yang sudah terjadi. Kami tidak menggunakan percakapan Anda untuk iklan, maupun untuk keputusan yang memiliki akibat hukum atau dampak signifikan serupa bagi Anda.
 
 ## Siapa yang menerima data Anda
 
@@ -99,6 +119,8 @@ Kami tidak menyimpan data pribadi lebih lama dari yang diperlukan untuk tujuan p
 | Pesan suara WhatsApp (audio) | Tidak disimpan oleh DM2find setelah ditranskripsi |
 | Transkrip pesan suara WhatsApp | Paling lama 30 hari, lalu dihapus |
 | Percakapan obrolan dan transkrip suara, kecuali transkrip pesan suara WhatsApp | Selama masih membantu meningkatkan kualitas jawaban, paling lama 12 bulan, lalu dihapus atau dianonimkan |
+| Profil perjalanan | Sampai Anda menghapusnya, dan tidak lebih dari 24 bulan setelah terakhir digunakan |
+| Tautan ke halaman profil dan kode tautan sekali pakai | 30 menit dan 10 menit |
 | Log teknis dan log server | Paling lama 7 hari |
 | Email yang Anda kirim kepada kami | Sampai urusannya selesai |
 | Catatan akuntansi | Selama yang diwajibkan oleh hukum |
@@ -109,11 +131,13 @@ Jika destinasi adalah pengendali data, destinasi dapat menetapkan jangka waktu y
 
 Asisten hanya menyimpan sedikit data di peramban Anda agar dapat berfungsi: pengenal acak yang menyatukan percakapan Anda, dan salinan warna serta gaya destinasi agar halaman cepat dimuat. Ini benar-benar diperlukan untuk layanan dan tidak digunakan untuk pelacakan atau iklan.
 
+Halaman profil perjalanan menyimpan kunci dari tautan pribadi Anda di penyimpanan sesi peramban, sehingga halaman tetap berfungsi jika Anda memuat ulang. Kunci dihapus saat Anda menutup tab.
+
 Situs web dm2find.ai saat ini tidak menggunakan alat analitik. Jika kami menambahkan cookie yang memerlukan persetujuan Anda, kami akan memintanya terlebih dahulu. Anda dapat menghapus data yang tersimpan kapan saja di pengaturan peramban.
 
 ## Hak Anda, keamanan, dan kontak
 
-**Hak Anda.** Berdasarkan GDPR, Anda dapat meminta kami untuk memberikan akses, perbaikan, penghapusan, pembatasan pemrosesan, dan salinan data Anda yang dapat dipindahkan. Anda dapat menolak pemrosesan berdasarkan kepentingan sah dan menarik persetujuan kapan saja. Kami menjawab dalam waktu satu bulan. Jika percakapan Anda terjadi dengan asisten suatu destinasi, kami dapat meneruskan permintaan Anda kepada destinasi tersebut, karena destinasi biasanya adalah pengendali data. Untuk membantu kami menemukan percakapan Anda, beri tahu kami kira-kira kapan dan di mana Anda menggunakan asisten.
+**Hak Anda.** Berdasarkan GDPR, Anda dapat meminta kami untuk memberikan akses, perbaikan, penghapusan, pembatasan pemrosesan, dan salinan data Anda yang dapat dipindahkan. Anda dapat menolak pemrosesan berdasarkan kepentingan sah dan menarik persetujuan kapan saja. Kami menjawab dalam waktu satu bulan. Jika percakapan Anda terjadi dengan asisten suatu destinasi, kami dapat meneruskan permintaan Anda kepada destinasi tersebut, karena destinasi biasanya adalah pengendali data. Untuk membantu kami menemukan percakapan Anda, beri tahu kami kira-kira kapan dan di mana Anda menggunakan asisten. Anda dapat melihat, mengubah, dan menghapus profil perjalanan sendiri di halaman profil.
 
 **Keamanan.** Kami menggunakan koneksi terenkripsi, kontrol akses, hosting di Eropa, dan pemisahan logis antar destinasi. Kami membatasi akses ke data pribadi hanya untuk orang dan sistem yang memerlukannya. Tidak ada layanan daring yang sepenuhnya aman, jadi jangan bagikan informasi sensitif di obrolan.
 
@@ -121,6 +145,6 @@ Situs web dm2find.ai saat ini tidak menggunakan alat analitik. Jika kami menamba
 
 **Pengaduan.** Anda dapat mengajukan pengaduan kepada Otoritas Perlindungan Data Belanda (Autoriteit Persoonsgegevens) atau otoritas pengawas di negara Anda.
 
-**Perubahan.** Kami memperbarui kebijakan ini apabila layanan kami atau hukum berubah, dan menyesuaikan tanggal di bawah ini. Terakhir diperbarui: 30 Oktober 2026.
+**Perubahan.** Kami memperbarui kebijakan ini apabila layanan kami atau hukum berubah, dan menyesuaikan tanggal di bawah ini. Terakhir diperbarui: 30 November 2026.
 
 **Kontak.** DM2find BV, Hilversum, Belanda. Kamar Dagang 89552407. Email: sales@dm2find.ai.
