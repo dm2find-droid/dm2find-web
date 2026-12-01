@@ -75,5 +75,14 @@
     "provenance": "preview",
     "dataSource": null,
     "euTenantId": "nl-eu"
+  },
+  "TW": {
+    "tenantId": "aitaiwan",
+    "chatUrl": "https://chat.dm2find.ai/aitaiwan",
+    "logo": null,
+    "brandColor": null,
+    "website": "https://eng.taiwan.net.tw/",
+    "provenance": "official",
+    "dataSource": "taiwan"
   }
 }
