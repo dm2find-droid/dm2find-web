@@ -16739,8 +16739,8 @@
     "tenantId": "eetallinn",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/eetallinn",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "visitestonia",
     "status": "live",
     "channels": [
       "webchat"

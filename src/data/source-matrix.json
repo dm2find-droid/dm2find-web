@@ -223,6 +223,23 @@
       ]
     },
     {
+      "country": "Estonia",
+      "flag": "🇪🇪",
+      "eu": true,
+      "open": [
+        "Visit Estonia (EIS)"
+      ],
+      "guides": [
+        "Michelin"
+      ],
+      "charging": [],
+      "bathing": [],
+      "routes": [],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "South Korea",
       "flag": "🇰🇷",
       "eu": false,

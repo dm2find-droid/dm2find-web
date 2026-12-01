@@ -144,6 +144,18 @@
   "attribution": "Visit Finland – DataHub (business.finland.fi)"
  },
  {
+  "id": "visitestonia",
+  "name": "Visit Estonia (EIS)",
+  "geo": "Estonia",
+  "country": "EE",
+  "url": "https://andmed.eesti.ee/datasets/turismitoodete-ja-teenuste-andmed-puhkaeestis.ee-ja-visitestonia.com-eesti-riiklikus-turismiinfosusteemis",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Visit Estonia / Estonian Business and Innovation Agency (EIS) open data (CC BY 4.0), adapted by DM2find",
+  "coverage": "All of Estonia: sights, museums, nature, saunas and spas, places to stay, restaurants, tours, boat trips, rentals, trails and events from the Estonian National Tourism Information System",
+  "note": "The national open dataset behind puhkaeestis.ee and visitestonia.com, refreshed weekly. Addresses are placed on the map with the Estonian Land Board address service, and records are matched against our existing Estonian records so nothing is added twice. The open dataset carries Estonian text without photos; descriptions are translated for visitors."
+ },
+ {
   "id": "geofa",
   "name": "GeoFA (udinaturen.dk)",
   "geo": "Denmark",
