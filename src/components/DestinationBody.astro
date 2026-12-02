@@ -95,7 +95,7 @@ const chain = [
         <a href={chatUrl} target="_blank" rel="noopener"
            class="font-semibold text-(--color-pine) underline">{_('dest.bigger.link', { place })}</a>
       </p>
-      {eu && (
+      {eu && d.euTenantId !== d.tenantId && (
         <p class="mt-1 text-xs text-(--color-ink-3)">
           {_('eu.intl')}
           <a href={d.chatUrl} target="_blank" rel="noopener" class="underline hover:text-(--color-ink)">{_('eu.intl.link')}</a>

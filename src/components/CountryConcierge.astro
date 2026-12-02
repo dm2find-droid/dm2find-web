@@ -95,7 +95,7 @@ const social = c?.social
           {eu && <EuSovereignBadge locale={locale} />}
         </div>
         <p class="mt-2 max-w-2xl text-(--color-ink-2)">{_('country.national.body')}</p>
-        {eu && (
+        {eu && c.tenantId !== c.euTenantId && (
           <p class="mt-1 text-sm text-(--color-ink-3)">
             {_('eu.intl')} <a href={c.chatUrl} target="_blank" rel="noopener noreferrer" class="font-semibold underline underline-offset-2">{_('eu.intl.link')}</a>
           </p>

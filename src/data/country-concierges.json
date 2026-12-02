@@ -26,7 +26,10 @@
     "whatsappCall = ook bellen via WhatsApp; messenger/instagram = page-slug;",
     "telegram = bot-naam zonder @ (t.me/<naam>); lineUrl = de lin.ee-link van het",
     "officiële LINE-account; kakaoUrl/kakaoId = chatlink en zoek-ID van het",
-    "KakaoTalk-kanaal; zaloUrl/zaloName = zalo.me-link en naam van de Zalo-bot."
+    "KakaoTalk-kanaal; zaloUrl/zaloName = zalo.me-link en naam van de Zalo-bot.",
+    "",
+    "Alleen een -eu tenant (Estland): tenantId en euTenantId zijn dan gelijk. De landpagina",
+    "toont geen internationale variant, want die bestaat niet."
   ],
   "FR": {
     "tenantId": "fr",
@@ -84,5 +87,15 @@
     "website": "https://eng.taiwan.net.tw/",
     "provenance": "official",
     "dataSource": "taiwan"
+  },
+  "EE": {
+    "tenantId": "ee-eu",
+    "chatUrl": "https://chat.dm2find.ai/ee-eu",
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitestonia.jpg",
+    "brandColor": "#290087",
+    "website": "https://visitestonia.com/",
+    "provenance": "preview",
+    "dataSource": null,
+    "euTenantId": "ee-eu"
   }
 }
