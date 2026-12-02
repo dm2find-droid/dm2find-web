@@ -29,7 +29,11 @@
     "KakaoTalk-kanaal; zaloUrl/zaloName = zalo.me-link en naam van de Zalo-bot.",
     "",
     "Alleen een -eu tenant (Estland): tenantId en euTenantId zijn dan gelijk. De landpagina",
-    "toont geen internationale variant, want die bestaat niet."
+    "toont geen internationale variant, want die bestaat niet.",
+    "",
+    "Zuid-Korea (KR): alleen een internationale tenant 'kr', geen -eu twin. KTO Tourism",
+    "dekt heel Zuid-Korea, dus official + kto. logo en brandColor zijn voorlopig: de blauw",
+    "van de Koreaanse vlag en geen logo, tot er een echt logo is gekozen."
   ],
   "FR": {
     "tenantId": "fr",
@@ -97,5 +101,14 @@
     "provenance": "preview",
     "dataSource": null,
     "euTenantId": "ee-eu"
+  },
+  "KR": {
+    "tenantId": "kr",
+    "chatUrl": "https://chat.dm2find.ai/kr",
+    "logo": null,
+    "brandColor": "#003478",
+    "website": "https://english.visitkorea.or.kr/",
+    "provenance": "official",
+    "dataSource": "kto"
   }
 }
