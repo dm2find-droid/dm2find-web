@@ -10,8 +10,8 @@
     "tenantId": "aachen",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/aachen",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -2451,8 +2451,8 @@
     "tenantId": "berlin",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/berlin",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat",
@@ -4745,8 +4745,8 @@
     "tenantId": "cologne",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/cologne",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -5717,8 +5717,8 @@
     "tenantId": "dresden",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/dresden",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -5896,8 +5896,8 @@
     "tenantId": "dusseldorf",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/dusseldorf",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -6753,8 +6753,8 @@
     "tenantId": "frankfurtam",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/frankfurtam",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -7753,8 +7753,8 @@
     "tenantId": "hamburg",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/hamburg",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat",
@@ -7807,8 +7807,8 @@
     "tenantId": "hannover",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/hannover",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -8409,8 +8409,8 @@
     "tenantId": "heidelberg",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/heidelberg",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -9634,8 +9634,8 @@
     "tenantId": "karlsruhe",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/karlsruhe",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -9767,8 +9767,8 @@
     "tenantId": "kiel",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/kiel",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -10411,8 +10411,8 @@
     "tenantId": "leipzig",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/leipzig",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -11635,8 +11635,8 @@
     "tenantId": "mannheim",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/mannheim",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
@@ -16743,8 +16743,8 @@
     "tenantId": "stuttgart",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/stuttgart",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "germany",
     "status": "live",
     "channels": [
       "webchat"
