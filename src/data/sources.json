@@ -47,7 +47,7 @@
   "status": "connected",
   "attributionRequired": true,
   "attribution": "Open Data Germany",
-  "coverage": "Nuremberg, Munich and Freiburg only — other German destinations run on public sources"
+  "coverage": "17 cities — Aachen, Berlin, Cologne, Dresden, Düsseldorf, Frankfurt, Freiburg, Hamburg, Hannover, Heidelberg, Karlsruhe, Kiel, Leipzig, Mannheim, Munich, Nuremberg and Stuttgart; other German destinations run on public sources"
  },
  {
   "id": "belgium",
@@ -59,13 +59,47 @@
   "attribution": "Visit Flanders / Wallonie Tourisme"
  },
  {
-  "id": "spain",
-  "name": "Datos Abiertos Turismo",
-  "geo": "Spain",
+  "id": "euskadi",
+  "name": "Open Data Euskadi",
+  "geo": "Spain — Basque Country",
   "country": "ES",
-  "status": "planned",
+  "url": "https://opendata.euskadi.eus",
+  "status": "connected",
   "attributionRequired": true,
-  "attribution": "Datos Abiertos Turismo"
+  "attribution": "Open Data Euskadi – Gobierno Vasco / Eusko Jaurlaritza",
+  "coverage": "Basque Country only — other Spanish destinations run on public sources"
+ },
+ {
+  "id": "madrid",
+  "name": "Madrid open data",
+  "geo": "Spain — Madrid",
+  "country": "ES",
+  "url": "https://datos.madrid.es",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Portal de datos abiertos – Ayuntamiento de Madrid",
+  "coverage": "Madrid only — other Spanish destinations run on public sources"
+ },
+ {
+  "id": "castillayleon",
+  "name": "Datos Abiertos Castilla y León",
+  "geo": "Spain — Castilla y León",
+  "country": "ES",
+  "url": "https://datosabiertos.jcyl.es",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Datos Abiertos – Junta de Castilla y León",
+  "coverage": "Castilla y León only — other Spanish destinations run on public sources"
+ },
+ {
+  "id": "discoverswiss",
+  "name": "discover.swiss Infocenter OpenData",
+  "geo": "Switzerland and Liechtenstein",
+  "country": "CH",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "discover.swiss partner open data (CC BY / CC BY-SA); Bundesamt für Strassen, Kanton, SchweizMobil (opendata.swiss BY)",
+  "coverage": "All of Switzerland and Liechtenstein. Each record names its partner (Zürich Tourismus, HotellerieSuisse, Liechtenstein Marketing and others) and carries that partner's own licence; walking, cycling, mountain-bike and skate routes come from SchweizMobil"
  },
  {
   "id": "suedtirol",

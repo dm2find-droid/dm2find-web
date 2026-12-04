@@ -1201,8 +1201,8 @@
     "tenantId": "anzere",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/anzere",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat"
@@ -2063,8 +2063,8 @@
     "tenantId": "basel",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/basel",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat"
@@ -2639,8 +2639,8 @@
     "tenantId": "bilbao",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/bilbao",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "euskadi",
     "status": "live",
     "channels": [
       "webchat"
@@ -3398,6 +3398,43 @@
     "brandColor": "#347AAD",
     "calendarUrl": "https://www.burgenland.info/en/experience/events",
     "euTenantId": "burgenland-eu"
+  },
+  {
+    "slug": "burgos",
+    "name": {
+      "en": "Burgos"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "burgos-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/burgos-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://turismoburgos.org/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.342,
+      -3.699
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/favicon-turismoburgos-org-64x64.png",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "burgos-eu"
   },
   {
     "slug": "busan",
@@ -6886,8 +6923,8 @@
     "tenantId": "geneva",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/geneva",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat"
@@ -10454,6 +10491,43 @@
     "euTenantId": "lelystad-eu"
   },
   {
+    "slug": "leon",
+    "name": {
+      "en": "León"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "leon-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/leon-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismocastillayleon.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.5987,
+      -5.5671
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/castillayleon.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "leon-eu"
+  },
+  {
     "slug": "leuven",
     "name": {
       "en": "Leuven"
@@ -10510,8 +10584,8 @@
     "tenantId": "liechtenstein",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/liechtenstein",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat"
@@ -11154,8 +11228,8 @@
     "tenantId": "lucerne",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/lucerne",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat"
@@ -11432,8 +11506,8 @@
     "tenantId": "madrid",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/madrid",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "madrid",
     "status": "live",
     "channels": [
       "webchat"
@@ -13940,6 +14014,43 @@
     "euTenantId": "oviedo-eu"
   },
   {
+    "slug": "palencia",
+    "name": {
+      "en": "Palencia"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "palencia-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/palencia-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.palenciaturismo.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.01,
+      -4.531
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/palenciaturismo.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "palencia-eu"
+  },
+  {
     "slug": "paris",
     "name": {
       "en": "Paris"
@@ -14464,6 +14575,43 @@
     "brandColor": "#43206D",
     "calendarUrl": "https://www.visitpoitiers.fr/en/vivre-des-experiences/evenements-et-temps-forts/tout-lagenda/",
     "euTenantId": "poitiers-eu"
+  },
+  {
+    "slug": "ponferrada",
+    "name": {
+      "en": "Ponferrada"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "ponferrada-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/ponferrada-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.ponferrada.org/turismo/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.546,
+      -6.596
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/ponferrada.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "ponferrada-eu"
   },
   {
     "slug": "pontevedra",
@@ -15680,6 +15828,43 @@
     "euTenantId": "saintmalo-eu"
   },
   {
+    "slug": "salamanca",
+    "name": {
+      "en": "Salamanca"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "salamanca-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/salamanca-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.salamanca.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.965,
+      -5.664
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/salamanca.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "salamanca-eu"
+  },
+  {
     "slug": "salzburger-land",
     "name": {
       "en": "Salzburger Land"
@@ -15774,8 +15959,8 @@
     "tenantId": "donostia",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/donostia",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "euskadi",
     "status": "live",
     "channels": [
       "webchat"
@@ -18058,6 +18243,43 @@
     "euTenantId": "valencia-eu"
   },
   {
+    "slug": "valladolid",
+    "name": {
+      "en": "Valladolid"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "valladolid-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/valladolid-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://info.valladolid.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.6521,
+      -4.7245
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/valladolid.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "valladolid-eu"
+  },
+  {
     "slug": "vallee-d-ossau",
     "name": {
       "en": "Vallée d'Ossau"
@@ -18494,8 +18716,8 @@
     "tenantId": "vitoriagasteiz",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/vitoriagasteiz",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "euskadi",
     "status": "live",
     "channels": [
       "webchat"
@@ -19223,6 +19445,43 @@
     "euTenantId": "zagreb-eu"
   },
   {
+    "slug": "zamora",
+    "name": {
+      "en": "Zamora"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "zamora-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/zamora-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://turismo-zamora.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.5034,
+      -5.7458
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/zamora.png",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "zamora-eu"
+  },
+  {
     "slug": "zandvoort",
     "name": {
       "en": "Zandvoort"
@@ -19278,8 +19537,8 @@
     "tenantId": "zermatt",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/zermatt",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat"
@@ -19358,8 +19617,8 @@
     "tenantId": "zuerich",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/zuerich",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "discoverswiss",
     "status": "live",
     "channels": [
       "webchat",
