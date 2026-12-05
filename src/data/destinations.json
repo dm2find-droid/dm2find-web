@@ -398,8 +398,8 @@
     "tenantId": "albarracin-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/albarracin-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "aragon",
     "status": "live",
     "channels": [
       "webchat",
@@ -524,8 +524,8 @@
     "tenantId": "alicante",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/alicante",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat"
@@ -2061,8 +2061,8 @@
     "tenantId": "barcelona",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/barcelona",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
@@ -2453,8 +2453,8 @@
     "tenantId": "benidorm",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/benidorm",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat"
@@ -3942,8 +3942,8 @@
     "tenantId": "castellon-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/castellon-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat",
@@ -5460,8 +5460,8 @@
     "tenantId": "denia-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/denia-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat",
@@ -6169,8 +6169,8 @@
     "tenantId": "elche-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/elche-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat",
@@ -6387,8 +6387,8 @@
     "tenantId": "estella-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/estella-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "navarra",
     "status": "live",
     "channels": [
       "webchat",
@@ -6764,8 +6764,8 @@
     "tenantId": "figueres",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/figueres",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
@@ -7060,8 +7060,8 @@
     "tenantId": "gandia-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/gandia-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat",
@@ -7373,8 +7373,8 @@
     "tenantId": "girona",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/girona",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat",
@@ -9219,8 +9219,8 @@
     "tenantId": "huesca-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/huesca-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "aragon",
     "status": "live",
     "channels": [
       "webchat",
@@ -9735,8 +9735,8 @@
     "tenantId": "jaca-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/jaca-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "aragon",
     "status": "live",
     "channels": [
       "webchat",
@@ -11678,8 +11678,8 @@
     "tenantId": "luxcity",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/luxcity",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "luxembourg",
     "status": "live",
     "channels": [
       "webchat",
@@ -14162,8 +14162,8 @@
     "tenantId": "olite-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/olite-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "navarra",
     "status": "live",
     "channels": [
       "webchat",
@@ -14513,8 +14513,8 @@
     "tenantId": "pamplona-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/pamplona-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "navarra",
     "status": "live",
     "channels": [
       "webchat",
@@ -14917,8 +14917,8 @@
     "tenantId": "peniscola-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/peniscola-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat",
@@ -17123,8 +17123,8 @@
     "tenantId": "sitges",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/sitges",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
@@ -17778,8 +17778,8 @@
     "tenantId": "estarragona",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/estarragona",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
@@ -17902,8 +17902,8 @@
     "tenantId": "esteruel-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/esteruel-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "aragon",
     "status": "live",
     "channels": [
       "webchat",
@@ -18405,8 +18405,8 @@
     "tenantId": "estudela-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/estudela-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "navarra",
     "status": "live",
     "channels": [
       "webchat",
@@ -18976,8 +18976,8 @@
     "tenantId": "valencia",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/valencia",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat"
@@ -20323,8 +20323,8 @@
     "tenantId": "zaragoza-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/zaragoza-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "aragon",
     "status": "live",
     "channels": [
       "webchat",

@@ -59,6 +59,18 @@
   "attribution": "Visit Flanders / Wallonie Tourisme"
  },
  {
+  "id": "luxembourg",
+  "name": "Luxembourg for Tourism",
+  "geo": "Luxembourg",
+  "country": "LU",
+  "url": "https://data.public.lu/en/datasets/base-de-donnees-nationale-des-attractions-touristiques-national-database-of-tourism-attractions/",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Luxembourg for Tourism – Base de données nationale des attractions touristiques (CC BY 4.0), adapted by DM2find",
+  "coverage": "All of Luxembourg: sights, museums, nature, restaurants, places to stay, local products and winemakers, sports and leisure, bike rental, and hiking and cycling routes from the national database of tourism attractions",
+  "note": "The national open dataset on data.public.lu, refreshed daily. Records are matched against our existing Luxembourg records so nothing is added twice; holiday homes listed under a private person's name are left out."
+ },
+ {
   "id": "euskadi",
   "name": "Open Data Euskadi",
   "geo": "Spain — Basque Country",
@@ -67,7 +79,7 @@
   "status": "connected",
   "attributionRequired": true,
   "attribution": "Open Data Euskadi – Gobierno Vasco / Eusko Jaurlaritza",
-  "coverage": "Basque Country only — other Spanish destinations run on public sources"
+  "coverage": "Basque Country only"
  },
  {
   "id": "madrid",
@@ -78,7 +90,7 @@
   "status": "connected",
   "attributionRequired": true,
   "attribution": "Portal de datos abiertos – Ayuntamiento de Madrid",
-  "coverage": "Madrid only — other Spanish destinations run on public sources"
+  "coverage": "City of Madrid only"
  },
  {
   "id": "castillayleon",
@@ -89,7 +101,51 @@
   "status": "connected",
   "attributionRequired": true,
   "attribution": "Datos Abiertos – Junta de Castilla y León",
-  "coverage": "Castilla y León only — other Spanish destinations run on public sources"
+  "coverage": "Castilla y León only"
+ },
+ {
+  "id": "comunitatvalenciana",
+  "name": "Dades Obertes Generalitat Valenciana",
+  "geo": "Spain — Comunitat Valenciana",
+  "country": "ES",
+  "url": "https://dadesobertes.gva.es",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Generalitat Valenciana – Dades Obertes (CC BY 4.0); Ajuntament de València – Dades Obertes (CC BY 4.0); CartoCiudad © IGN (CC BY 4.0)",
+  "coverage": "Comunitat Valenciana only: the tourism registers, Bienes de Interés Cultural, active tourism and the Institut Valencià de Cultura agenda; in València also the city's monuments and tourist offices"
+ },
+ {
+  "id": "aragon",
+  "name": "Aragón Open Data",
+  "geo": "Spain — Aragón",
+  "country": "ES",
+  "url": "https://opendata.aragon.es",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Gobierno de Aragón – Aragón Open Data (CC BY 4.0); Ayuntamiento de Zaragoza – Datos Abiertos; CartoCiudad © IGN (CC BY 4.0)",
+  "coverage": "Aragón only: the tourism register (including restaurants) and Bienes de Interés Cultural; in Zaragoza also the city's monuments and agenda"
+ },
+ {
+  "id": "navarra",
+  "name": "Datos Abiertos Navarra",
+  "geo": "Spain — Navarra",
+  "country": "ES",
+  "url": "https://datosabiertos.navarra.es",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Gobierno de Navarra – Datos Abiertos / IDENA (CC BY 4.0); CartoCiudad © IGN (CC BY 4.0)",
+  "coverage": "Navarra only: the tourism register (including restaurants), monuments, museums and natural spaces of the Gobierno de Navarra and IDENA"
+ },
+ {
+  "id": "catalunya",
+  "name": "Dades Obertes de Catalunya",
+  "geo": "Spain — Catalonia",
+  "country": "ES",
+  "url": "https://analisi.transparenciacatalunya.cat",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Generalitat de Catalunya – Dades Obertes (Llicència oberta d'ús d'informació – Catalunya); CartoCiudad © IGN (CC BY 4.0)",
+  "coverage": "Catalonia only: the Registre de Turisme de Catalunya, the Equipaments de Catalunya (museums, performance venues, tourist offices, youth hostels) and the Agenda cultural de Catalunya"
  },
  {
   "id": "discoverswiss",

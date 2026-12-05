@@ -105,6 +105,23 @@
       ]
     },
     {
+      "country": "Luxembourg",
+      "flag": "🇱🇺",
+      "eu": true,
+      "open": [
+        "Luxembourg for Tourism"
+      ],
+      "guides": [],
+      "charging": [],
+      "bathing": [],
+      "routes": [
+        "Luxembourg for Tourism"
+      ],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "Germany",
       "flag": "🇩🇪",
       "eu": true,
@@ -190,9 +207,13 @@
       "open": [
         "Open Data Euskadi",
         "Madrid open data",
-        "Datos Abiertos Castilla y León"
+        "Datos Abiertos Castilla y León",
+        "Dades Obertes Generalitat Valenciana",
+        "Aragón Open Data",
+        "Datos Abiertos Navarra",
+        "Dades Obertes de Catalunya"
       ],
-      "openNote": "Basque Country, Madrid, Castilla y León",
+      "openNote": "Basque Country, Madrid, Castilla y León, Comunitat Valenciana, Aragón, Navarra, Catalonia",
       "guides": [],
       "charging": [],
       "bathing": [],
