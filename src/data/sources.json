@@ -148,6 +148,18 @@
   "coverage": "Catalonia only: the Registre de Turisme de Catalunya, the Equipaments de Catalunya (museums, performance venues, tourist offices, youth hostels) and the Agenda cultural de Catalunya"
  },
  {
+  "id": "canarias",
+  "name": "Datos Abiertos de Canarias",
+  "geo": "Spain — Canary Islands",
+  "country": "ES",
+  "url": "https://datos.canarias.es",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Gobierno de Canarias / Cabildo de Tenerife – Datos Abiertos (CC BY 4.0); CartoCiudad © IGN (CC BY 4.0)",
+  "coverage": "Canary Islands: the Registro General Turístico de Canarias on all eight islands (hotels, apartments, rural and emblematic houses, restaurants and guachinches) and, for Tenerife, the Cabildo's points of interest, tourist offices, recreational areas, Bienes de Interés Cultural and footpaths",
+  "note": "The Gobierno de Canarias and Cabildo de Tenerife open data, refreshed daily. Records are matched against our existing records so nothing is added twice; holiday rentals (viviendas vacacionales), bar-cafeterías and owner details are not imported."
+ },
+ {
   "id": "portugal",
   "name": "Turismo de Portugal",
   "geo": "Portugal",

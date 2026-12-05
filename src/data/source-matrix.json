@@ -211,13 +211,16 @@
         "Dades Obertes Generalitat Valenciana",
         "Aragón Open Data",
         "Datos Abiertos Navarra",
-        "Dades Obertes de Catalunya"
+        "Dades Obertes de Catalunya",
+        "Datos Abiertos de Canarias"
       ],
-      "openNote": "Basque Country, Madrid, Castilla y León, Comunitat Valenciana, Aragón, Navarra, Catalonia",
+      "openNote": "Basque Country, Madrid, Castilla y León, Comunitat Valenciana, Aragón, Navarra, Catalonia, Canary Islands",
       "guides": [],
       "charging": [],
       "bathing": [],
-      "routes": [],
+      "routes": [
+        "Cabildo de Tenerife"
+      ],
       "map": [
         "OpenStreetMap"
       ]
