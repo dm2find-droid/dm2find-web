@@ -148,6 +148,18 @@
   "coverage": "Catalonia only: the Registre de Turisme de Catalunya, the Equipaments de Catalunya (museums, performance venues, tourist offices, youth hostels) and the Agenda cultural de Catalunya"
  },
  {
+  "id": "portugal",
+  "name": "Turismo de Portugal",
+  "geo": "Portugal",
+  "country": "PT",
+  "url": "https://dadosabertos.turismodeportugal.pt",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Turismo de Portugal, I.P. – Dados Abertos (CC BY 4.0), adapted by DM2find",
+  "coverage": "Mainland Portugal: the national register of tourist accommodation (hotels, pousadas, rural and country houses, aparthotels, campsites), golf courses, casinos, thermal spas, marinas, beaches, surf spots, UNESCO sites, historic, schist and mountain villages, Jewish and Islamic heritage, Marian shrines, and the Grandes Rotas, EuroVelo and Caminhos de Santiago walking and cycling routes",
+  "note": "Turismo de Portugal's open GIS data, refreshed daily. Records are matched against our existing Portuguese records so nothing is added twice; local lodging (Alojamento Local) and operator details are not imported."
+ },
+ {
   "id": "discoverswiss",
   "name": "discover.swiss Infocenter OpenData",
   "geo": "Switzerland and Liechtenstein",

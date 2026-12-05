@@ -223,6 +223,24 @@
       ]
     },
     {
+      "country": "Portugal",
+      "flag": "🇵🇹",
+      "eu": true,
+      "open": [
+        "Turismo de Portugal"
+      ],
+      "openNote": "Mainland Portugal",
+      "guides": [],
+      "charging": [],
+      "bathing": [],
+      "routes": [
+        "Turismo de Portugal"
+      ],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "Switzerland & Liechtenstein",
       "flag": "🇨🇭",
       "eu": false,
