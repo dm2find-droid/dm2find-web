@@ -160,6 +160,18 @@
   "note": "The Gobierno de Canarias and Cabildo de Tenerife open data, refreshed daily. Records are matched against our existing records so nothing is added twice; holiday rentals (viviendas vacacionales), bar-cafeterías and owner details are not imported."
  },
  {
+  "id": "galicia",
+  "name": "Turismo de Galicia – REAT",
+  "geo": "Spain — Galicia",
+  "country": "ES",
+  "url": "https://abertos.xunta.gal/catalogo/cultura-ocio-deporte/-/dataset/0022/rexistro-empresas-actividades-turisticas",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Turismo de Galicia – REAT (CC BY-SA 4.0); CartoCiudad © IGN (CC BY 4.0)",
+  "coverage": "Galicia: Turismo de Galicia's Rexistro de Empresas e Actividades Turísticas — hotels, paradores and spa hotels, guesthouses, tourist apartments, albergues (the Xacobeo pilgrim hostels of the Camino de Santiago included), turismo rural (pazos and village houses), campings, restaurants and cafeterías in all four provinces",
+  "note": "The Turismo de Galicia register (REAT), refreshed monthly. Records are matched against our existing records so nothing is added twice; holiday rentals (viviendas de uso turístico), bars and owner details are not imported."
+ },
+ {
   "id": "portugal",
   "name": "Turismo de Portugal",
   "geo": "Portugal",

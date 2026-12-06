@@ -15344,8 +15344,8 @@
     "tenantId": "pontevedra",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/pontevedra",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "galicia",
     "status": "live",
     "channels": [
       "webchat"
@@ -19631,8 +19631,8 @@
     "tenantId": "vigo",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/vigo",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "galicia",
     "status": "live",
     "channels": [
       "webchat"
