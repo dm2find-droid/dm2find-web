@@ -7065,8 +7065,8 @@
     "tenantId": "fuerteventura-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/fuerteventura-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "canarias",
     "status": "live",
     "channels": [
       "webchat",
@@ -7645,8 +7645,8 @@
     "tenantId": "grancanaria-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/grancanaria-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "canarias",
     "status": "live",
     "channels": [
       "webchat",
@@ -10543,8 +10543,8 @@
     "tenantId": "lanzarote-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/lanzarote-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "canarias",
     "status": "live",
     "channels": [
       "webchat",
@@ -17996,8 +17996,8 @@
     "tenantId": "estenerife-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/estenerife-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "canarias",
     "status": "live",
     "channels": [
       "webchat",
