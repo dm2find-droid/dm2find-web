@@ -117,8 +117,8 @@
     "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/ireland-persona-512.png",
     "brandColor": "#31484B",
     "website": "https://www.discoverireland.ie/",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "euTenantId": "ie-eu"
   }
 }

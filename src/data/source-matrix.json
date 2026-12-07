@@ -319,6 +319,21 @@
       ]
     },
     {
+      "country": "Ireland",
+      "flag": "🇮🇪",
+      "eu": true,
+      "open": [
+        "Fáilte Ireland Open Data API"
+      ],
+      "guides": [],
+      "charging": [],
+      "bathing": [],
+      "routes": [],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "South Korea",
       "flag": "🇰🇷",
       "eu": false,

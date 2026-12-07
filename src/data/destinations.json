@@ -4982,8 +4982,8 @@
     "tenantId": "cork-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/cork-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"
@@ -5803,8 +5803,8 @@
     "tenantId": "dingle-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/dingle-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"
@@ -6066,8 +6066,8 @@
     "tenantId": "dublin-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/dublin-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"
@@ -10444,8 +10444,8 @@
     "tenantId": "kilkenny-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/kilkenny-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"
@@ -10481,8 +10481,8 @@
     "tenantId": "killarney-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/killarney-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"
@@ -17652,8 +17652,8 @@
     "tenantId": "sligo-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/sligo-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"
@@ -20361,8 +20361,8 @@
     "tenantId": "waterford-eu",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/waterford-eu",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "failteireland",
     "status": "live",
     "channels": [
       "webchat"

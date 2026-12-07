@@ -184,6 +184,16 @@
   "note": "Turismo de Portugal's open GIS data, refreshed daily. Records are matched against our existing Portuguese records so nothing is added twice; local lodging (Alojamento Local) and operator details are not imported."
  },
  {
+  "id": "failteireland",
+  "name": "Fáilte Ireland Open Data API",
+  "geo": "Ireland",
+  "country": "IE",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Fáilte Ireland – Open Data API (CC BY 4.0), adapted by DM2find",
+  "coverage": "All of Ireland: the national attractions dataset"
+ },
+ {
   "id": "discoverswiss",
   "name": "discover.swiss Infocenter OpenData",
   "geo": "Switzerland and Liechtenstein",
