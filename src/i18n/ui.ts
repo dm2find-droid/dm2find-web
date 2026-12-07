@@ -1268,6 +1268,7 @@ const COUNTRY: Record<string, Partial<Record<Locale, string>>> = {
   GE: { en: "Georgia", fr: "Géorgie", de: "Georgien", nl: "Georgië", es: "Georgia", it: "Georgia", zh: "格鲁吉亚", ja: "ジョージア", ko: "조지아" },
   HK: { en: "Hong Kong", fr: "Hong Kong", de: "Hongkong", nl: "Hongkong", es: "Hong Kong", it: "Hong Kong", zh: "香港", ja: "香港", ko: "홍콩" },
   HR: { en: "Croatia", fr: "Croatie", de: "Kroatien", nl: "Kroatië", es: "Croacia", it: "Croazia", zh: "克罗地亚", ja: "クロアチア", ko: "크로아티아" },
+  IE: { en: "Ireland", fr: "Irlande", de: "Irland", nl: "Ierland", es: "Irlanda", it: "Irlanda", zh: "爱尔兰", ja: "アイルランド", ko: "아일랜드" },
   IT: { en: "Italy", fr: "Italie", de: "Italien", nl: "Italië", es: "Italia", it: "Italia", zh: "意大利", ja: "イタリア", ko: "이탈리아" },
   JP: { en: "Japan", fr: "Japon", de: "Japan", nl: "Japan", es: "Japón", it: "Giappone", zh: "日本", ja: "日本", ko: "일본" },
   KR: { en: "South Korea", fr: "Corée du Sud", de: "Südkorea", nl: "Zuid-Korea", es: "Corea del Sur", it: "Corea del Sud", zh: "韩国", ja: "韓国", ko: "대한민국" },

@@ -2121,6 +2121,62 @@
    "langs": "fr|en|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "cork-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "dingle-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "dublin-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "ie-eu",
+   "iso": "IE",
+   "level": "country",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "kilkenny-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "killarney-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "sligo-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "waterford-eu",
+   "iso": "IE",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "alkmaar-eu",
    "iso": "NL",
    "level": "city",

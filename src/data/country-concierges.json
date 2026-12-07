@@ -28,7 +28,7 @@
     "officiële LINE-account; kakaoUrl/kakaoId = chatlink en zoek-ID van het",
     "KakaoTalk-kanaal; zaloUrl/zaloName = zalo.me-link en naam van de Zalo-bot.",
     "",
-    "Alleen een -eu tenant (Estland): tenantId en euTenantId zijn dan gelijk. De landpagina",
+    "Alleen een -eu tenant (Estland, Ierland): tenantId en euTenantId zijn dan gelijk. De landpagina",
     "toont geen internationale variant, want die bestaat niet.",
     "",
     "Zuid-Korea (KR): alleen een internationale tenant 'kr', geen -eu twin. KTO Tourism",
@@ -110,5 +110,15 @@
     "website": "https://english.visitkorea.or.kr/",
     "provenance": "official",
     "dataSource": "kto"
+  },
+  "IE": {
+    "tenantId": "ie-eu",
+    "chatUrl": "https://chat.dm2find.ai/ie-eu",
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/ireland-persona-512.png",
+    "brandColor": "#31484B",
+    "website": "https://www.discoverireland.ie/",
+    "provenance": "preview",
+    "dataSource": null,
+    "euTenantId": "ie-eu"
   }
 }

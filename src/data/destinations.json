@@ -4833,6 +4833,43 @@
     "euTenantId": "cordoba-eu"
   },
   {
+    "slug": "cork",
+    "name": {
+      "en": "Cork"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Cork",
+    "tenantId": "cork-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/cork-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.purecork.ie/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      51.8985,
+      -8.4756
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/purecork.jpg",
+    "brandColor": "#E63B2F",
+    "calendarUrl": "https://www.purecork.ie/whats-on",
+    "voiceAgentId": null,
+    "euTenantId": "cork-eu"
+  },
+  {
     "slug": "correze",
     "name": {
       "en": "Corrèze"
@@ -5575,6 +5612,43 @@
     "euTenantId": "dinant-eu"
   },
   {
+    "slug": "dingle",
+    "name": {
+      "en": "Dingle"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Kerry",
+    "tenantId": "dingle-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/dingle-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.dingle-peninsula.ie/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      52.1408,
+      -10.2689
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/dinglepeninsula.jpg",
+    "brandColor": "#15666C",
+    "calendarUrl": "https://www.dingle-peninsula.ie/attractions-on-the-dingle-peninsula-co-kerry/festivals-and-entertainment-on-the-dingle-peninsula.html",
+    "voiceAgentId": null,
+    "euTenantId": "dingle-eu"
+  },
+  {
     "slug": "dordogne",
     "name": {
       "en": "Dordogne"
@@ -5799,6 +5873,43 @@
     "website": "https://www.drome-tourism.com/",
     "calendarUrl": "https://www.drome-tourism.com/preparing-your-trip/diary/",
     "euTenantId": "26-eu"
+  },
+  {
+    "slug": "dublin",
+    "name": {
+      "en": "Dublin"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Dublin",
+    "tenantId": "dublin-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/dublin-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitdublin.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      53.3473,
+      -6.2591
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/dublin.jpg",
+    "brandColor": "#85ABDE",
+    "calendarUrl": "https://www.visitdublin.com/events",
+    "voiceAgentId": null,
+    "euTenantId": "dublin-eu"
   },
   {
     "slug": "dubrovnik",
@@ -9795,6 +9906,80 @@
     "brandColor": "#8ACEF0",
     "calendarUrl": "https://kiel-sailing-city.de/en/events/calendar",
     "euTenantId": "kiel-eu"
+  },
+  {
+    "slug": "kilkenny",
+    "name": {
+      "en": "Kilkenny"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Kilkenny",
+    "tenantId": "kilkenny-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/kilkenny-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitkilkenny.ie/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      52.6541,
+      -7.2448
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/kilkenny.jpg",
+    "brandColor": "#FFC100",
+    "calendarUrl": "https://visitkilkenny.ie/events/",
+    "voiceAgentId": null,
+    "euTenantId": "kilkenny-eu"
+  },
+  {
+    "slug": "killarney",
+    "name": {
+      "en": "Killarney"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Kerry",
+    "tenantId": "killarney-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/killarney-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.killarney.ie/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      52.0599,
+      -9.5044
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/killarney.jpg",
+    "brandColor": "#EF9D34",
+    "calendarUrl": "https://killarney.ie/festivals-events/",
+    "voiceAgentId": null,
+    "euTenantId": "killarney-eu"
   },
   {
     "slug": "kortrijk",
@@ -16514,6 +16699,43 @@
     "euTenantId": "sitges-eu"
   },
   {
+    "slug": "sligo",
+    "name": {
+      "en": "Sligo"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Sligo",
+    "tenantId": "sligo-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/sligo-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.sligococo.ie/visitsligo/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      54.2766,
+      -8.4761
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/sligo.jpg",
+    "brandColor": "#414141",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "sligo-eu"
+  },
+  {
     "slug": "somme",
     "name": {
       "en": "Somme"
@@ -18999,6 +19221,43 @@
     "brandColor": "#466E82",
     "calendarUrl": "https://washington.org/find-dc-listings/dc-events",
     "euTenantId": null
+  },
+  {
+    "slug": "waterford",
+    "name": {
+      "en": "Waterford"
+    },
+    "country": "IE",
+    "countryName": "Ireland",
+    "region": "County Waterford",
+    "tenantId": "waterford-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/waterford-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitwaterford.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      52.2593,
+      -7.1101
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/waterford.jpg",
+    "brandColor": "#018AA1",
+    "calendarUrl": "https://visitwaterford.com/our-events",
+    "voiceAgentId": null,
+    "euTenantId": "waterford-eu"
   },
   {
     "slug": "west-vlaanderen",
