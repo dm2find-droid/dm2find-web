@@ -1,5 +1,47 @@
 [
   {
+    "slug": "a-coruna",
+    "name": {
+      "en": "A Coruña"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": null,
+    "tenantId": "acoruna-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/acoruna-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 48,
+      "attractions": 51,
+      "restaurants": 668
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.coruna.gal/tourism/en?argIdioma=en",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      43.3709,
+      -8.3959
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/acoruna.jpg",
+    "brandColor": "#198ABF",
+    "calendarUrl": "https://www.coruna.gal/tourism/en/event-calendar",
+    "voiceAgentId": null,
+    "euTenantId": "acoruna-eu"
+  },
+  {
     "slug": "aachen",
     "name": {
       "en": "Aachen"
@@ -19,11 +61,11 @@
     "languages": [],
     "inventory": {
       "trails": 1,
-      "swimming": 1,
-      "walkNodes": 508,
-      "cycleNodes": 88,
-      "attractions": 19,
-      "restaurants": 7
+      "swimming": 4,
+      "walkNodes": 497,
+      "cycleNodes": 79,
+      "attractions": 38,
+      "restaurants": 8
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -62,13 +104,13 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 29,
+      "events": 26,
       "trails": 24,
       "swimming": 22,
-      "walkNodes": 378,
-      "cycleNodes": 120,
-      "attractions": 177,
-      "restaurants": 45
+      "walkNodes": 376,
+      "cycleNodes": 99,
+      "attractions": 178,
+      "restaurants": 44
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -148,10 +190,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 46,
+      "events": 47,
       "trails": 146,
       "swimming": 4,
-      "attractions": 365,
+      "attractions": 371,
       "restaurants": 102
     },
     "enrichments": [],
@@ -190,12 +232,12 @@
     ],
     "languages": [],
     "inventory": {
-      "golf": 2,
-      "events": 6,
+      "golf": 3,
+      "events": 3,
       "trails": 24,
       "swimming": 8,
-      "attractions": 338,
-      "restaurants": 163
+      "attractions": 339,
+      "restaurants": 167
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -234,7 +276,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 65,
+      "events": 60,
       "trails": 62,
       "swimming": 3,
       "attractions": 100,
@@ -277,11 +319,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 300,
+      "events": 285,
       "trails": 109,
       "swimming": 25,
       "attractions": 1769,
-      "restaurants": 725
+      "restaurants": 726
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -388,6 +430,47 @@
     "euTenantId": null
   },
   {
+    "slug": "albarracin",
+    "name": {
+      "en": "Albarracín"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Aragon",
+    "tenantId": "albarracin-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/albarracin-eu",
+    "provenance": "official",
+    "dataSource": "aragon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "attractions": 34,
+      "restaurants": 46
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.albarracin.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.4078,
+      -1.4414
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/albarracin.png",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "albarracin-eu"
+  },
+  {
     "slug": "albi",
     "name": {
       "en": "Albi"
@@ -410,7 +493,7 @@
       "trails": 13,
       "swimming": 8,
       "attractions": 257,
-      "restaurants": 122
+      "restaurants": 123
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -449,11 +532,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 88,
+      "events": 72,
       "trails": 57,
       "swimming": 2,
       "attractions": 144,
-      "restaurants": 43
+      "restaurants": 42
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -479,20 +562,21 @@
     },
     "country": "ES",
     "countryName": "Spain",
-    "region": "Valencia",
+    "region": "Valencian Community",
     "tenantId": "alicante",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/alicante",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat"
     ],
     "languages": [],
     "inventory": {
+      "events": 6,
       "swimming": 26,
-      "attractions": 28,
+      "attractions": 145,
       "restaurants": 23
     },
     "enrichments": [],
@@ -532,7 +616,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 25,
+      "events": 26,
       "trails": 5,
       "swimming": 29,
       "walkNodes": 419,
@@ -578,10 +662,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 94,
+      "events": 99,
       "trails": 105,
       "swimming": 1,
-      "attractions": 294,
+      "attractions": 293,
       "restaurants": 68
     },
     "enrichments": [],
@@ -621,11 +705,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 42,
+      "events": 39,
       "trails": 7,
       "swimming": 33,
-      "walkNodes": 179,
-      "cycleNodes": 107,
+      "walkNodes": 187,
+      "cycleNodes": 106,
       "attractions": 170,
       "restaurants": 43
     },
@@ -708,10 +792,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 5,
+      "events": 6,
       "trails": 4,
       "swimming": 1,
-      "attractions": 123,
+      "attractions": 124,
       "restaurants": 71
     },
     "enrichments": [],
@@ -751,13 +835,13 @@
     "languages": [],
     "inventory": {
       "golf": 7,
-      "events": 100,
+      "events": 99,
       "trails": 31,
       "swimming": 22,
-      "walkNodes": 200,
-      "cycleNodes": 187,
+      "walkNodes": 614,
+      "cycleNodes": 177,
       "attractions": 99,
-      "restaurants": 104
+      "restaurants": 103
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -802,7 +886,7 @@
       "swimming": 5,
       "cycleNodes": 12,
       "attractions": 232,
-      "restaurants": 196
+      "restaurants": 197
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -845,13 +929,13 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 251,
+      "events": 250,
       "trails": 7,
       "swimming": 60,
-      "walkNodes": 470,
+      "walkNodes": 471,
       "cycleNodes": 141,
-      "attractions": 723,
-      "restaurants": 303
+      "attractions": 722,
+      "restaurants": 305
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -892,14 +976,14 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 255,
+      "events": 256,
       "trails": 10,
       "swimming": 58,
       "districts": 110,
       "walkNodes": 459,
-      "cycleNodes": 146,
-      "attractions": 751,
-      "restaurants": 302
+      "cycleNodes": 147,
+      "attractions": 750,
+      "restaurants": 304
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -962,7 +1046,7 @@
     "brandColor": "#E55817",
     "calendarUrl": "https://visitandorra.com/en/events/",
     "website": "https://visitandorra.com/en/",
-    "euTenantId": null
+    "euTenantId": "andorra-eu"
   },
   {
     "slug": "angers",
@@ -984,11 +1068,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 131,
+      "events": 121,
       "trails": 34,
       "swimming": 16,
-      "attractions": 454,
-      "restaurants": 242
+      "attractions": 455,
+      "restaurants": 244
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1031,10 +1115,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 158,
+      "events": 117,
       "trails": 117,
       "swimming": 7,
-      "attractions": 489,
+      "attractions": 490,
       "restaurants": 169
     },
     "enrichments": [],
@@ -1074,11 +1158,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 3,
-      "trails": 40,
+      "events": 2,
+      "trails": 41,
       "swimming": 19,
       "attractions": 597,
-      "restaurants": 263
+      "restaurants": 264
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1117,11 +1201,11 @@
     "languages": [],
     "inventory": {
       "golf": 15,
-      "events": 22,
+      "events": 24,
       "trails": 20,
       "swimming": 101,
       "attractions": 788,
-      "restaurants": 899
+      "restaurants": 900
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1209,6 +1293,7 @@
     ],
     "languages": [],
     "inventory": {
+      "trails": 39,
       "restaurants": 14
     },
     "enrichments": [],
@@ -1248,13 +1333,13 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 37,
+      "events": 35,
       "trails": 21,
       "swimming": 17,
-      "walkNodes": 240,
-      "cycleNodes": 129,
+      "walkNodes": 239,
+      "cycleNodes": 100,
       "attractions": 181,
-      "restaurants": 38
+      "restaurants": 37
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1293,11 +1378,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 6,
+      "events": 4,
       "trails": 18,
       "swimming": 15,
-      "attractions": 404,
-      "restaurants": 171
+      "attractions": 405,
+      "restaurants": 172
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1336,11 +1421,11 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 441,
+      "events": 316,
       "trails": 137,
       "swimming": 19,
-      "attractions": 2256,
-      "restaurants": 771
+      "attractions": 2258,
+      "restaurants": 768
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1378,7 +1463,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 113,
+      "events": 100,
       "trails": 79,
       "swimming": 6,
       "attractions": 546,
@@ -1424,8 +1509,8 @@
       "events": 1,
       "trails": 3,
       "swimming": 4,
-      "attractions": 253,
-      "restaurants": 148
+      "attractions": 251,
+      "restaurants": 147
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1465,10 +1550,10 @@
     "inventory": {
       "golf": 1,
       "events": 13,
-      "trails": 3,
+      "trails": 8,
       "swimming": 4,
-      "attractions": 124,
-      "restaurants": 57
+      "attractions": 127,
+      "restaurants": 55
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1506,13 +1591,13 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 78,
-      "trails": 24,
+      "events": 77,
+      "trails": 25,
       "swimming": 21,
-      "walkNodes": 743,
-      "cycleNodes": 236,
-      "attractions": 59,
-      "restaurants": 48
+      "walkNodes": 731,
+      "cycleNodes": 175,
+      "attractions": 60,
+      "restaurants": 49
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1552,7 +1637,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 73,
+      "events": 35,
       "trails": 14,
       "swimming": 11,
       "cycleNodes": 18,
@@ -1595,12 +1680,12 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 22,
+      "events": 23,
       "trails": 35,
       "swimming": 53,
-      "walkNodes": 334,
-      "cycleNodes": 80,
-      "attractions": 528,
+      "walkNodes": 318,
+      "cycleNodes": 71,
+      "attractions": 529,
       "restaurants": 102
     },
     "enrichments": [],
@@ -1641,10 +1726,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 367,
+      "events": 315,
       "trails": 47,
       "swimming": 8,
-      "attractions": 737,
+      "attractions": 738,
       "restaurants": 347
     },
     "enrichments": [],
@@ -1686,8 +1771,8 @@
       "golf": 2,
       "trails": 6,
       "swimming": 3,
-      "attractions": 156,
-      "restaurants": 55
+      "attractions": 158,
+      "restaurants": 54
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1726,7 +1811,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 103,
+      "events": 90,
       "trails": 10,
       "swimming": 8,
       "attractions": 204,
@@ -1769,10 +1854,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 4,
+      "events": 3,
       "trails": 43,
       "swimming": 7,
-      "attractions": 210,
+      "attractions": 211,
       "restaurants": 101
     },
     "enrichments": [],
@@ -1812,11 +1897,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 21,
+      "events": 15,
       "trails": 46,
       "swimming": 15,
-      "attractions": 995,
-      "restaurants": 1170
+      "attractions": 997,
+      "restaurants": 1169
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1855,10 +1940,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 120,
+      "events": 111,
       "trails": 30,
       "swimming": 3,
-      "attractions": 324,
+      "attractions": 323,
       "restaurants": 113
     },
     "enrichments": [],
@@ -1897,10 +1982,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 207,
+      "events": 191,
       "trails": 126,
       "swimming": 12,
-      "attractions": 341,
+      "attractions": 340,
       "restaurants": 251
     },
     "enrichments": [],
@@ -1940,11 +2025,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 124,
+      "events": 116,
       "trails": 75,
       "swimming": 14,
-      "attractions": 1514,
-      "restaurants": 620
+      "attractions": 1516,
+      "restaurants": 621
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -2018,17 +2103,18 @@
     "tenantId": "barcelona",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/barcelona",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
     ],
     "languages": [],
     "inventory": {
+      "events": 305,
       "swimming": 17,
       "districts": 73,
-      "attractions": 113,
+      "attractions": 438,
       "restaurants": 157
     },
     "enrichments": [],
@@ -2071,7 +2157,7 @@
     ],
     "languages": [],
     "inventory": {
-      "trails": 43,
+      "trails": 87,
       "attractions": 11,
       "restaurants": 18
     },
@@ -2158,10 +2244,10 @@
     "languages": [],
     "inventory": {
       "golf": 10,
-      "events": 717,
+      "events": 686,
       "trails": 95,
       "swimming": 71,
-      "attractions": 1322,
+      "attractions": 1333,
       "restaurants": 842
     },
     "enrichments": [],
@@ -2202,10 +2288,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 160,
+      "events": 164,
       "trails": 66,
       "swimming": 9,
-      "attractions": 376,
+      "attractions": 379,
       "restaurants": 95
     },
     "enrichments": [],
@@ -2246,11 +2332,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 123,
+      "events": 101,
       "trails": 66,
       "swimming": 8,
       "attractions": 1028,
-      "restaurants": 219
+      "restaurants": 218
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -2288,11 +2374,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 38,
+      "events": 39,
       "trails": 106,
       "swimming": 4,
-      "attractions": 159,
-      "restaurants": 61
+      "attractions": 158,
+      "restaurants": 60
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -2376,10 +2462,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 232,
-      "trails": 269,
+      "events": 216,
+      "trails": 271,
       "swimming": 9,
-      "attractions": 438,
+      "attractions": 440,
       "restaurants": 240
     },
     "enrichments": [],
@@ -2406,12 +2492,12 @@
     },
     "country": "ES",
     "countryName": "Spain",
-    "region": "Valencia",
+    "region": "Valencian Community",
     "tenantId": "benidorm",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/benidorm",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat"
@@ -2419,7 +2505,7 @@
     "languages": [],
     "inventory": {
       "swimming": 27,
-      "attractions": 29,
+      "attractions": 95,
       "restaurants": 1
     },
     "enrichments": [],
@@ -2513,10 +2599,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 237,
+      "events": 229,
       "trails": 233,
       "swimming": 2,
-      "attractions": 411,
+      "attractions": 412,
       "restaurants": 209
     },
     "enrichments": [],
@@ -2561,10 +2647,10 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 676,
+      "events": 640,
       "trails": 100,
       "swimming": 61,
-      "attractions": 1140,
+      "attractions": 1150,
       "restaurants": 750
     },
     "enrichments": [],
@@ -2605,10 +2691,10 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 678,
-      "trails": 123,
+      "events": 638,
+      "trails": 125,
       "swimming": 62,
-      "attractions": 1271,
+      "attractions": 1281,
       "restaurants": 846
     },
     "enrichments": [],
@@ -2635,7 +2721,7 @@
     },
     "country": "ES",
     "countryName": "Spain",
-    "region": null,
+    "region": "Basque Country",
     "tenantId": "bilbao",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/bilbao",
@@ -2647,9 +2733,12 @@
     ],
     "languages": [],
     "inventory": {
-      "swimming": 12,
-      "attractions": 36,
-      "restaurants": 40
+      "golf": 4,
+      "events": 8,
+      "trails": 5,
+      "swimming": 14,
+      "attractions": 272,
+      "restaurants": 200
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -2693,11 +2782,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 38,
+      "events": 39,
       "trails": 25,
       "swimming": 2,
-      "attractions": 143,
-      "restaurants": 100
+      "attractions": 140,
+      "restaurants": 104
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -2739,6 +2828,7 @@
     ],
     "languages": [],
     "inventory": {
+      "events": 1,
       "attractions": 4,
       "restaurants": 3
     },
@@ -2780,6 +2870,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
+      "events": 2,
       "attractions": 26,
       "restaurants": 28
     },
@@ -2870,7 +2961,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 97,
+      "events": 80,
       "trails": 136,
       "swimming": 16,
       "districts": 8,
@@ -2957,11 +3048,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 935,
+      "events": 897,
       "trails": 148,
       "swimming": 72,
       "attractions": 2560,
-      "restaurants": 1299
+      "restaurants": 1298
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -2999,12 +3090,12 @@
     ],
     "languages": [],
     "inventory": {
-      "golf": 2,
-      "events": 6,
+      "golf": 3,
+      "events": 3,
       "trails": 24,
       "swimming": 8,
-      "attractions": 338,
-      "restaurants": 163
+      "attractions": 339,
+      "restaurants": 167
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3043,11 +3134,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 95,
+      "events": 79,
       "trails": 7,
       "swimming": 1,
-      "attractions": 166,
-      "restaurants": 72
+      "attractions": 146,
+      "restaurants": 74
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3086,10 +3177,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 131,
+      "events": 121,
       "trails": 75,
       "swimming": 13,
-      "attractions": 568,
+      "attractions": 571,
       "restaurants": 232
     },
     "enrichments": [],
@@ -3132,10 +3223,10 @@
       "events": 18,
       "trails": 11,
       "swimming": 20,
-      "walkNodes": 425,
+      "walkNodes": 426,
       "cycleNodes": 116,
       "attractions": 36,
-      "restaurants": 26
+      "restaurants": 27
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3175,11 +3266,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 352,
+      "events": 331,
       "trails": 103,
       "swimming": 37,
-      "attractions": 170,
-      "restaurants": 59
+      "attractions": 172,
+      "restaurants": 60
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3222,7 +3313,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 35,
+      "events": 30,
       "trails": 131,
       "swimming": 6,
       "attractions": 128,
@@ -3325,7 +3416,7 @@
       "swimming": 1,
       "districts": 145,
       "walkNodes": 142,
-      "cycleNodes": 216,
+      "cycleNodes": 200,
       "attractions": 78,
       "restaurants": 146
     },
@@ -3377,10 +3468,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 4512,
+      "events": 4338,
       "swimming": 390,
-      "attractions": 9389,
-      "restaurants": 5907
+      "attractions": 9408,
+      "restaurants": 5919
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3414,10 +3505,15 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "events": 13,
+      "attractions": 68,
+      "restaurants": 313
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -3551,11 +3647,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 407,
+      "events": 367,
       "trails": 87,
       "swimming": 26,
-      "attractions": 663,
-      "restaurants": 219
+      "attractions": 660,
+      "restaurants": 222
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3593,10 +3689,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 249,
+      "events": 256,
       "trails": 85,
       "swimming": 12,
-      "attractions": 514,
+      "attractions": 513,
       "restaurants": 195
     },
     "enrichments": [],
@@ -3636,11 +3732,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 407,
+      "events": 367,
       "trails": 87,
       "swimming": 26,
-      "attractions": 663,
-      "restaurants": 219
+      "attractions": 660,
+      "restaurants": 222
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3686,11 +3782,11 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 549,
+      "events": 510,
       "trails": 110,
       "swimming": 48,
-      "attractions": 953,
-      "restaurants": 634
+      "attractions": 964,
+      "restaurants": 635
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3771,10 +3867,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 4,
+      "events": 3,
       "trails": 43,
       "swimming": 7,
-      "attractions": 210,
+      "attractions": 211,
       "restaurants": 101
     },
     "enrichments": [],
@@ -3814,7 +3910,7 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 8,
+      "events": 10,
       "trails": 57,
       "swimming": 11,
       "attractions": 241,
@@ -3857,7 +3953,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 103,
+      "events": 90,
       "trails": 10,
       "swimming": 8,
       "attractions": 204,
@@ -3881,6 +3977,49 @@
     "euTenantId": "carcassone-eu"
   },
   {
+    "slug": "castellon",
+    "name": {
+      "en": "Castellón"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "castellon-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/castellon-eu",
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 11,
+      "swimming": 27,
+      "attractions": 130,
+      "restaurants": 9
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.castellonturismo.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      39.9864,
+      -0.0513
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/castellon.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "castellon-eu"
+  },
+  {
     "slug": "caux-vexin",
     "name": {
       "en": "Caux Vexin"
@@ -3900,10 +4039,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 127,
+      "events": 111,
       "trails": 104,
       "attractions": 145,
-      "restaurants": 45
+      "restaurants": 44
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3985,7 +4124,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 58,
+      "events": 47,
       "trails": 16,
       "attractions": 105,
       "restaurants": 48
@@ -4027,11 +4166,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 4,
+      "events": 2,
       "trails": 60,
       "swimming": 30,
-      "attractions": 667,
-      "restaurants": 285
+      "attractions": 671,
+      "restaurants": 286
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4070,11 +4209,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 57,
-      "trails": 102,
+      "events": 67,
+      "trails": 106,
       "swimming": 8,
-      "attractions": 833,
-      "restaurants": 335
+      "attractions": 834,
+      "restaurants": 339
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4113,10 +4252,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 158,
+      "events": 117,
       "trails": 117,
       "swimming": 7,
-      "attractions": 489,
+      "attractions": 490,
       "restaurants": 169
     },
     "enrichments": [],
@@ -4156,11 +4295,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 182,
+      "events": 147,
       "trails": 12,
       "swimming": 36,
       "attractions": 327,
-      "restaurants": 212
+      "restaurants": 210
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4198,7 +4337,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 113,
+      "events": 100,
       "trails": 79,
       "swimming": 6,
       "attractions": 546,
@@ -4241,7 +4380,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 3,
+      "events": 2,
       "trails": 19,
       "swimming": 1,
       "attractions": 83,
@@ -4284,11 +4423,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 127,
+      "events": 110,
       "trails": 24,
       "swimming": 1,
-      "attractions": 89,
-      "restaurants": 35
+      "attractions": 88,
+      "restaurants": 36
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4327,11 +4466,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 121,
+      "events": 118,
       "trails": 18,
       "swimming": 5,
-      "attractions": 140,
-      "restaurants": 48
+      "attractions": 139,
+      "restaurants": 49
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4370,10 +4509,10 @@
     "languages": [],
     "inventory": {
       "golf": 11,
-      "events": 23,
-      "trails": 36,
+      "events": 25,
+      "trails": 37,
       "swimming": 4,
-      "attractions": 344,
+      "attractions": 345,
       "restaurants": 230
     },
     "enrichments": [],
@@ -4412,10 +4551,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 52,
-      "trails": 56,
+      "events": 45,
+      "trails": 58,
       "swimming": 2,
-      "attractions": 712,
+      "attractions": 713,
       "restaurants": 70
     },
     "enrichments": [],
@@ -4455,11 +4594,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 95,
+      "events": 79,
       "trails": 7,
       "swimming": 1,
-      "attractions": 166,
-      "restaurants": 72
+      "attractions": 146,
+      "restaurants": 74
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4575,11 +4714,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 35,
+      "events": 27,
       "trails": 40,
       "swimming": 10,
       "attractions": 496,
-      "restaurants": 321
+      "restaurants": 318
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4622,11 +4761,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 191,
+      "events": 168,
       "trails": 192,
       "swimming": 6,
-      "attractions": 648,
-      "restaurants": 148
+      "attractions": 650,
+      "restaurants": 149
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4667,10 +4806,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 177,
+      "events": 162,
       "trails": 80,
       "swimming": 10,
-      "attractions": 362,
+      "attractions": 363,
       "restaurants": 82
     },
     "enrichments": [],
@@ -4711,11 +4850,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 522,
+      "events": 461,
       "trails": 251,
       "swimming": 8,
-      "attractions": 1516,
-      "restaurants": 368
+      "attractions": 1526,
+      "restaurants": 369
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4889,7 +5028,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 125,
+      "events": 113,
       "trails": 148,
       "swimming": 15,
       "attractions": 500,
@@ -5012,10 +5151,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 131,
+      "events": 121,
       "trails": 75,
       "swimming": 13,
-      "attractions": 570,
+      "attractions": 573,
       "restaurants": 232
     },
     "enrichments": [],
@@ -5055,7 +5194,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 347,
+      "events": 338,
       "trails": 243,
       "swimming": 33,
       "attractions": 200,
@@ -5097,10 +5236,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 164,
+      "events": 163,
       "trails": 127,
       "swimming": 9,
-      "attractions": 331,
+      "attractions": 332,
       "restaurants": 76
     },
     "enrichments": [],
@@ -5222,11 +5361,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 716,
+      "events": 685,
       "trails": 44,
       "swimming": 27,
-      "attractions": 744,
-      "restaurants": 397
+      "attractions": 740,
+      "restaurants": 394
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -5265,12 +5404,12 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 239,
+      "events": 235,
       "trails": 11,
       "swimming": 45,
       "walkNodes": 518,
       "cycleNodes": 338,
-      "attractions": 156,
+      "attractions": 154,
       "restaurants": 179
     },
     "enrichments": [],
@@ -5316,10 +5455,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 61,
+      "events": 60,
       "trails": 14,
       "swimming": 36,
-      "walkNodes": 462,
+      "walkNodes": 464,
       "cycleNodes": 150,
       "attractions": 67,
       "restaurants": 44
@@ -5368,7 +5507,7 @@
       "events": 22,
       "trails": 11,
       "swimming": 12,
-      "walkNodes": 151,
+      "walkNodes": 155,
       "cycleNodes": 48,
       "attractions": 45,
       "restaurants": 11
@@ -5393,6 +5532,48 @@
     "euTenantId": "denhelder-eu"
   },
   {
+    "slug": "denia",
+    "name": {
+      "en": "Dénia"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "denia-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/denia-eu",
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 30,
+      "attractions": 128,
+      "restaurants": 14
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://denia.net/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      38.8418,
+      0.1066
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/denia.png",
+    "brandColor": "#D92429",
+    "calendarUrl": "https://denia.net/agenda-denia/",
+    "voiceAgentId": null,
+    "euTenantId": "denia-eu"
+  },
+  {
     "slug": "deux-sevres",
     "name": {
       "en": "Deux-Sèvres"
@@ -5412,10 +5593,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 110,
+      "events": 112,
       "trails": 130,
       "swimming": 10,
-      "attractions": 503,
+      "attractions": 504,
       "restaurants": 174
     },
     "enrichments": [],
@@ -5455,7 +5636,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 203,
+      "events": 193,
       "trails": 70,
       "swimming": 9,
       "attractions": 188,
@@ -5498,10 +5679,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 5,
+      "events": 6,
       "trails": 4,
       "swimming": 1,
-      "attractions": 123,
+      "attractions": 124,
       "restaurants": 71
     },
     "enrichments": [],
@@ -5541,10 +5722,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 131,
+      "events": 121,
       "trails": 75,
       "swimming": 13,
-      "attractions": 570,
+      "attractions": 573,
       "restaurants": 232
     },
     "enrichments": [],
@@ -5668,7 +5849,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 252,
+      "events": 239,
       "trails": 59,
       "swimming": 8,
       "attractions": 297,
@@ -5711,10 +5892,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 121,
+      "events": 118,
       "trails": 4,
       "swimming": 25,
-      "walkNodes": 436,
+      "walkNodes": 437,
       "cycleNodes": 169,
       "attractions": 73,
       "restaurants": 81
@@ -5757,10 +5938,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 237,
+      "events": 229,
       "trails": 233,
       "swimming": 2,
-      "attractions": 411,
+      "attractions": 412,
       "restaurants": 209
     },
     "enrichments": [],
@@ -5851,11 +6032,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 369,
+      "events": 261,
       "trails": 54,
       "swimming": 10,
-      "attractions": 1426,
-      "restaurants": 498
+      "attractions": 1427,
+      "restaurants": 496
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -5972,7 +6153,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 6,
+      "events": 4,
       "trails": 3,
       "swimming": 8,
       "walkNodes": 21,
@@ -6065,8 +6246,8 @@
       "swimming": 29,
       "walkNodes": 119,
       "cycleNodes": 49,
-      "attractions": 874,
-      "restaurants": 193
+      "attractions": 877,
+      "restaurants": 194
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6109,8 +6290,8 @@
       "events": 54,
       "trails": 28,
       "swimming": 23,
-      "walkNodes": 443,
-      "cycleNodes": 135,
+      "walkNodes": 445,
+      "cycleNodes": 138,
       "attractions": 46,
       "restaurants": 56
     },
@@ -6132,6 +6313,49 @@
       5.4842
     ],
     "euTenantId": "eindhoven-eu"
+  },
+  {
+    "slug": "elche",
+    "name": {
+      "en": "Elche"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "elche-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/elche-eu",
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 6,
+      "swimming": 21,
+      "attractions": 91,
+      "restaurants": 7
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitelche.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      38.2669,
+      -0.6983
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitelche.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "elche-eu"
   },
   {
     "slug": "enkhuizen",
@@ -6199,10 +6423,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 60,
+      "events": 54,
       "trails": 36,
       "swimming": 1,
-      "attractions": 524,
+      "attractions": 526,
       "restaurants": 108
     },
     "enrichments": [],
@@ -6242,7 +6466,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 101,
+      "events": 92,
       "trails": 168,
       "swimming": 5,
       "attractions": 204,
@@ -6285,11 +6509,11 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 7,
+      "events": 4,
       "trails": 15,
       "swimming": 24,
-      "attractions": 605,
-      "restaurants": 305
+      "attractions": 604,
+      "restaurants": 308
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6307,6 +6531,49 @@
     "website": "https://www.essonnetourisme.com/en/tourism-in-essonne-3/",
     "calendarUrl": "https://www.essonnetourisme.com/en/events-in-essonne/",
     "euTenantId": "91-eu"
+  },
+  {
+    "slug": "estella-lizarra",
+    "name": {
+      "en": "Estella-Lizarra"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Navarre",
+    "tenantId": "estella-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/estella-eu",
+    "provenance": "official",
+    "dataSource": "navarra",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "trails": 1,
+      "swimming": 2,
+      "attractions": 76,
+      "restaurants": 44
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.estellaturismo.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.671,
+      -2.031
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/estella.jpg",
+    "brandColor": "#C8002D",
+    "calendarUrl": "https://www.estellaturismo.com/es/agenda-de-eventos/diciembre.php",
+    "voiceAgentId": null,
+    "euTenantId": "estella-eu"
   },
   {
     "slug": "etretat",
@@ -6328,10 +6595,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 79,
+      "events": 75,
       "trails": 28,
       "swimming": 8,
-      "attractions": 141,
+      "attractions": 142,
       "restaurants": 62
     },
     "enrichments": [],
@@ -6371,11 +6638,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 127,
+      "events": 110,
       "trails": 24,
       "swimming": 1,
-      "attractions": 89,
-      "restaurants": 35
+      "attractions": 88,
+      "restaurants": 36
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6413,11 +6680,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 69,
+      "events": 61,
       "trails": 26,
       "swimming": 2,
-      "attractions": 102,
-      "restaurants": 40
+      "attractions": 98,
+      "restaurants": 41
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6456,11 +6723,11 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 7,
+      "events": 4,
       "trails": 15,
       "swimming": 24,
-      "attractions": 605,
-      "restaurants": 305
+      "attractions": 604,
+      "restaurants": 308
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6499,11 +6766,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 21,
+      "events": 24,
       "trails": 21,
       "swimming": 70,
-      "attractions": 825,
-      "restaurants": 873
+      "attractions": 827,
+      "restaurants": 874
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6540,10 +6807,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 61,
-      "trails": 33,
+      "events": 51,
+      "trails": 32,
       "swimming": 1,
-      "attractions": 134,
+      "attractions": 132,
       "restaurants": 36
     },
     "enrichments": [],
@@ -6574,15 +6841,18 @@
     "tenantId": "faro",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/faro",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "portugal",
     "status": "live",
     "channels": [
       "webchat"
     ],
     "languages": [],
     "inventory": {
-      "golf": 4,
+      "golf": 17,
+      "trails": 14,
+      "swimming": 24,
+      "attractions": 37,
       "restaurants": 5
     },
     "enrichments": [],
@@ -6653,16 +6923,17 @@
     "tenantId": "figueres",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/figueres",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
     ],
     "languages": [],
     "inventory": {
+      "events": 10,
       "swimming": 15,
-      "attractions": 16,
+      "attractions": 64,
       "restaurants": 14
     },
     "enrichments": [],
@@ -6704,10 +6975,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 153,
+      "events": 166,
       "trails": 199,
       "swimming": 32,
-      "attractions": 183,
+      "attractions": 182,
       "restaurants": 95
     },
     "enrichments": [],
@@ -6794,8 +7065,8 @@
       "events": 1,
       "trails": 3,
       "swimming": 4,
-      "attractions": 253,
-      "restaurants": 148
+      "attractions": 251,
+      "restaurants": 147
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6874,7 +7145,7 @@
     "inventory": {
       "swimming": 29,
       "attractions": 358,
-      "restaurants": 282
+      "restaurants": 40
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6939,6 +7210,90 @@
     "euTenantId": "freiburg-eu"
   },
   {
+    "slug": "fuerteventura",
+    "name": {
+      "en": "Fuerteventura"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Canary Islands",
+    "tenantId": "fuerteventura-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/fuerteventura-eu",
+    "provenance": "official",
+    "dataSource": "canarias",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 29,
+      "attractions": 29,
+      "restaurants": 523
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitfuerteventura.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      28.38,
+      -14.08
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/fuertaventura.png",
+    "brandColor": "#1EBABF",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "fuerteventura-eu"
+  },
+  {
+    "slug": "gandia",
+    "name": {
+      "en": "Gandia"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "gandia-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/gandia-eu",
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 21,
+      "attractions": 89,
+      "restaurants": 2
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visitgandia.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      38.9675,
+      -0.1814
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/gandia.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "gandia-eu"
+  },
+  {
     "slug": "gap",
     "name": {
       "en": "Gap"
@@ -6960,7 +7315,7 @@
       "golf": 1,
       "trails": 17,
       "swimming": 9,
-      "attractions": 323,
+      "attractions": 321,
       "restaurants": 94
     },
     "enrichments": [],
@@ -7000,11 +7355,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 10,
+      "events": 8,
       "trails": 1,
       "swimming": 13,
       "attractions": 428,
-      "restaurants": 183
+      "restaurants": 185
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7042,7 +7397,7 @@
     ],
     "languages": [],
     "inventory": {
-      "trails": 54,
+      "trails": 72,
       "attractions": 12,
       "restaurants": 49
     },
@@ -7090,8 +7445,8 @@
       "golf": 2,
       "trails": 6,
       "swimming": 3,
-      "attractions": 156,
-      "restaurants": 55
+      "attractions": 158,
+      "restaurants": 54
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7220,8 +7575,8 @@
     "tenantId": "girona",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/girona",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat",
@@ -7230,8 +7585,9 @@
     "languages": [],
     "inventory": {
       "golf": 1,
+      "events": 53,
       "swimming": 1,
-      "attractions": 1,
+      "attractions": 80,
       "restaurants": 19
     },
     "enrichments": [],
@@ -7273,7 +7629,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 97,
+      "events": 80,
       "trails": 136,
       "swimming": 16,
       "attractions": 552,
@@ -7316,13 +7672,13 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 110,
+      "events": 106,
       "trails": 27,
       "swimming": 51,
-      "walkNodes": 383,
-      "cycleNodes": 192,
+      "walkNodes": 584,
+      "cycleNodes": 191,
       "attractions": 182,
-      "restaurants": 117
+      "restaurants": 116
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7363,9 +7719,9 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 75,
+      "events": 67,
       "swimming": 22,
-      "attractions": 1092,
+      "attractions": 1093,
       "restaurants": 830
     },
     "enrichments": [],
@@ -7406,12 +7762,12 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 115,
+      "events": 112,
       "trails": 11,
       "swimming": 26,
       "walkNodes": 385,
       "cycleNodes": 215,
-      "attractions": 85,
+      "attractions": 84,
       "restaurants": 91
     },
     "enrichments": [],
@@ -7432,6 +7788,48 @@
       4.7056
     ],
     "euTenantId": "gouda-eu"
+  },
+  {
+    "slug": "gran-canaria",
+    "name": {
+      "en": "Gran Canaria"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Canary Islands",
+    "tenantId": "grancanaria-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/grancanaria-eu",
+    "provenance": "official",
+    "dataSource": "canarias",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 44,
+      "attractions": 44,
+      "restaurants": 1516
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.grancanaria.com/turismo/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      28.1036,
+      -15.4146
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/grancanaria.jpg",
+    "brandColor": "#3968B1",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "grancanaria-eu"
   },
   {
     "slug": "granada",
@@ -7499,10 +7897,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 218,
+      "events": 199,
       "trails": 174,
       "swimming": 16,
-      "attractions": 877,
+      "attractions": 878,
       "restaurants": 445
     },
     "enrichments": [],
@@ -7542,11 +7940,11 @@
     "languages": [],
     "inventory": {
       "golf": 15,
-      "events": 17,
+      "events": 20,
       "trails": 27,
       "swimming": 75,
-      "attractions": 713,
-      "restaurants": 660
+      "attractions": 714,
+      "restaurants": 662
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7585,11 +7983,11 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 4,
+      "events": 1,
       "trails": 56,
       "swimming": 26,
-      "attractions": 1144,
-      "restaurants": 409
+      "attractions": 1147,
+      "restaurants": 413
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7630,14 +8028,14 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 67,
+      "events": 69,
       "trails": 194,
       "swimming": 68,
       "districts": 17,
-      "walkNodes": 287,
-      "cycleNodes": 111,
-      "attractions": 2742,
-      "restaurants": 949
+      "walkNodes": 284,
+      "cycleNodes": 109,
+      "attractions": 2741,
+      "restaurants": 952
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7687,13 +8085,13 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 67,
+      "events": 69,
       "trails": 194,
       "swimming": 68,
-      "walkNodes": 287,
-      "cycleNodes": 111,
-      "attractions": 2742,
-      "restaurants": 949
+      "walkNodes": 284,
+      "cycleNodes": 109,
+      "attractions": 2741,
+      "restaurants": 952
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7762,6 +8160,50 @@
     "euTenantId": null
   },
   {
+    "slug": "haapsalu",
+    "name": {
+      "en": "Haapsalu"
+    },
+    "country": "EE",
+    "countryName": "Estonia",
+    "region": null,
+    "tenantId": "eehaapsalu-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/eehaapsalu-eu",
+    "provenance": "official",
+    "dataSource": "visitestonia",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 1,
+      "trails": 5,
+      "swimming": 3,
+      "attractions": 89,
+      "restaurants": 30
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visithaapsalu.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      58.9431,
+      23.5414
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visithaapsalu.png",
+    "brandColor": "#009DD6",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "eehaapsalu-eu"
+  },
+  {
     "slug": "haarlem",
     "name": {
       "en": "Haarlem"
@@ -7781,13 +8223,13 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 242,
+      "events": 243,
       "trails": 23,
       "swimming": 44,
       "walkNodes": 544,
       "cycleNodes": 159,
-      "attractions": 658,
-      "restaurants": 283
+      "attractions": 657,
+      "restaurants": 285
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -7828,10 +8270,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 378,
+      "events": 311,
       "trails": 205,
       "swimming": 12,
-      "attractions": 892,
+      "attractions": 890,
       "restaurants": 295
     },
     "enrichments": [],
@@ -7926,8 +8368,8 @@
     ],
     "languages": [],
     "inventory": {
-      "swimming": 20,
-      "attractions": 53,
+      "swimming": 32,
+      "attractions": 94,
       "restaurants": 9
     },
     "enrichments": [],
@@ -7966,11 +8408,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 27,
+      "events": 26,
       "trails": 6,
       "swimming": 27,
       "walkNodes": 263,
-      "cycleNodes": 116,
+      "cycleNodes": 100,
       "attractions": 45,
       "restaurants": 26
     },
@@ -8060,7 +8502,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 160,
+      "events": 140,
       "trails": 156,
       "swimming": 5,
       "attractions": 398,
@@ -8104,11 +8546,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 522,
+      "events": 461,
       "trails": 251,
       "swimming": 8,
-      "attractions": 1516,
-      "restaurants": 368
+      "attractions": 1526,
+      "restaurants": 369
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8187,10 +8629,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 498,
+      "events": 472,
       "swimming": 26,
-      "attractions": 582,
-      "restaurants": 471
+      "attractions": 586,
+      "restaurants": 473
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8228,11 +8670,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 128,
+      "events": 93,
       "trails": 13,
       "swimming": 8,
       "attractions": 499,
-      "restaurants": 160
+      "restaurants": 159
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8270,10 +8712,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 52,
-      "trails": 56,
+      "events": 45,
+      "trails": 58,
       "swimming": 2,
-      "attractions": 712,
+      "attractions": 713,
       "restaurants": 70
     },
     "enrichments": [],
@@ -8313,7 +8755,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 56,
+      "events": 45,
       "trails": 26,
       "swimming": 5,
       "attractions": 147,
@@ -8355,11 +8797,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 3,
-      "trails": 40,
+      "events": 2,
+      "trails": 41,
       "swimming": 19,
       "attractions": 597,
-      "restaurants": 263
+      "restaurants": 264
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8399,7 +8841,7 @@
       "golf": 1,
       "trails": 17,
       "swimming": 9,
-      "attractions": 323,
+      "attractions": 321,
       "restaurants": 94
     },
     "enrichments": [],
@@ -8438,11 +8880,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 183,
+      "events": 163,
       "trails": 4,
       "swimming": 1,
       "cycleNodes": 162,
-      "attractions": 310,
+      "attractions": 307,
       "restaurants": 329
     },
     "enrichments": [],
@@ -8482,11 +8924,11 @@
     "languages": [],
     "inventory": {
       "golf": 16,
-      "events": 23,
+      "events": 14,
       "trails": 34,
       "swimming": 77,
-      "attractions": 3413,
-      "restaurants": 2916
+      "attractions": 3412,
+      "restaurants": 2922
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8528,9 +8970,9 @@
     ],
     "languages": [],
     "inventory": {
-      "swimming": 24,
-      "attractions": 69,
-      "restaurants": 18
+      "swimming": 49,
+      "attractions": 156,
+      "restaurants": 38
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8573,7 +9015,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 11,
+      "events": 10,
       "swimming": 1,
       "attractions": 338,
       "restaurants": 24
@@ -8616,8 +9058,8 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 227,
-      "trails": 67,
+      "events": 211,
+      "trails": 75,
       "swimming": 26,
       "attractions": 662,
       "restaurants": 315
@@ -8666,10 +9108,10 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 501,
+      "events": 466,
       "trails": 51,
       "swimming": 40,
-      "attractions": 533,
+      "attractions": 536,
       "restaurants": 330
     },
     "enrichments": [],
@@ -8712,10 +9154,10 @@
       "events": 83,
       "trails": 32,
       "swimming": 22,
-      "walkNodes": 368,
-      "cycleNodes": 185,
+      "walkNodes": 701,
+      "cycleNodes": 184,
       "attractions": 73,
-      "restaurants": 102
+      "restaurants": 101
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8763,13 +9205,13 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 111,
+      "events": 107,
       "trails": 27,
       "swimming": 51,
-      "walkNodes": 397,
-      "cycleNodes": 188,
+      "walkNodes": 594,
+      "cycleNodes": 187,
       "attractions": 185,
-      "restaurants": 116
+      "restaurants": 115
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8808,11 +9250,11 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 634,
+      "events": 606,
       "trails": 39,
       "swimming": 23,
-      "attractions": 615,
-      "restaurants": 333
+      "attractions": 616,
+      "restaurants": 332
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8898,7 +9340,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 33,
+      "events": 35,
       "trails": 4,
       "swimming": 20,
       "walkNodes": 281,
@@ -8945,7 +9387,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 2,
+      "events": 3,
       "trails": 27,
       "swimming": 2,
       "attractions": 184,
@@ -9012,6 +9454,48 @@
     "euTenantId": "huelva-eu"
   },
   {
+    "slug": "huesca",
+    "name": {
+      "en": "Huesca"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Aragon",
+    "tenantId": "huesca-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/huesca-eu",
+    "provenance": "official",
+    "dataSource": "aragon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 1,
+      "attractions": 65,
+      "restaurants": 173
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.huescaturismo.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.1401,
+      -0.4089
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/huesca.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "huesca-eu"
+  },
+  {
     "slug": "ijmuiden",
     "name": {
       "en": "IJmuiden"
@@ -9030,11 +9514,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 77,
+      "events": 78,
       "trails": 19,
       "swimming": 37,
       "walkNodes": 477,
-      "cycleNodes": 124,
+      "cycleNodes": 125,
       "attractions": 278,
       "restaurants": 63
     },
@@ -9077,11 +9561,11 @@
     "languages": [],
     "inventory": {
       "golf": 19,
-      "events": 19,
+      "events": 12,
       "trails": 38,
       "swimming": 69,
-      "attractions": 3369,
-      "restaurants": 2943
+      "attractions": 3371,
+      "restaurants": 2947
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9120,7 +9604,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 35,
+      "events": 30,
       "trails": 131,
       "swimming": 6,
       "attractions": 128,
@@ -9241,11 +9725,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 121,
+      "events": 118,
       "trails": 18,
       "swimming": 5,
-      "attractions": 140,
-      "restaurants": 48
+      "attractions": 139,
+      "restaurants": 49
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9284,11 +9768,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 159,
+      "events": 139,
       "trails": 73,
       "swimming": 8,
-      "attractions": 173,
-      "restaurants": 174
+      "attractions": 169,
+      "restaurants": 179
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9327,9 +9811,9 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 429,
+      "events": 392,
       "swimming": 5,
-      "attractions": 666,
+      "attractions": 667,
       "restaurants": 344
     },
     "enrichments": [],
@@ -9374,11 +9858,11 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 4,
+      "events": 1,
       "trails": 56,
       "swimming": 26,
-      "attractions": 1144,
-      "restaurants": 409
+      "attractions": 1147,
+      "restaurants": 413
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9484,6 +9968,48 @@
       27.06871
     ],
     "euTenantId": null
+  },
+  {
+    "slug": "jaca",
+    "name": {
+      "en": "Jaca"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Aragon",
+    "tenantId": "jaca-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/jaca-eu",
+    "provenance": "official",
+    "dataSource": "aragon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 3,
+      "attractions": 36,
+      "restaurants": 150
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visitjaca.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.5704,
+      -0.549
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/jaca.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "jaca-eu"
   },
   {
     "slug": "jaen",
@@ -9666,11 +10192,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 216,
+      "events": 204,
       "trails": 107,
       "swimming": 8,
       "attractions": 363,
-      "restaurants": 129
+      "restaurants": 128
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9710,7 +10236,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 13,
+      "events": 11,
       "trails": 13,
       "swimming": 1,
       "attractions": 256,
@@ -9801,10 +10327,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 3843,
+      "events": 3703,
       "swimming": 575,
-      "attractions": 11504,
-      "restaurants": 5570
+      "attractions": 11514,
+      "restaurants": 5578
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9842,10 +10368,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 550,
+      "events": 491,
       "trails": 399,
       "swimming": 8,
-      "attractions": 1492,
+      "attractions": 1497,
       "restaurants": 393
     },
     "enrichments": [],
@@ -9886,9 +10412,9 @@
     ],
     "languages": [],
     "inventory": {
-      "swimming": 46,
-      "attractions": 67,
-      "restaurants": 4
+      "swimming": 78,
+      "attractions": 148,
+      "restaurants": 11
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -10002,7 +10528,7 @@
     "inventory": {
       "trails": 4,
       "swimming": 3,
-      "walkNodes": 280,
+      "walkNodes": 281,
       "cycleNodes": 190,
       "attractions": 11,
       "restaurants": 34
@@ -10169,11 +10695,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 182,
+      "events": 147,
       "trails": 12,
       "swimming": 36,
       "attractions": 327,
-      "restaurants": 212
+      "restaurants": 210
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -10212,7 +10738,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 112,
+      "events": 101,
       "trails": 12,
       "swimming": 6,
       "attractions": 349,
@@ -10236,6 +10762,48 @@
     "euTenantId": "40-eu"
   },
   {
+    "slug": "lanzarote",
+    "name": {
+      "en": "Lanzarote"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Canary Islands",
+    "tenantId": "lanzarote-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/lanzarote-eu",
+    "provenance": "official",
+    "dataSource": "canarias",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 27,
+      "attractions": 27,
+      "restaurants": 972
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismolanzarote.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      28.9635,
+      -13.5477
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/lanzarote.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "lanzarote-eu"
+  },
+  {
     "slug": "laon",
     "name": {
       "en": "Laon"
@@ -10255,7 +10823,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 65,
+      "events": 60,
       "trails": 62,
       "swimming": 3,
       "attractions": 100,
@@ -10298,8 +10866,8 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 12,
-      "trails": 37,
+      "events": 11,
+      "trails": 38,
       "swimming": 2,
       "attractions": 270,
       "restaurants": 91
@@ -10341,7 +10909,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 102,
+      "events": 80,
       "trails": 30,
       "swimming": 1,
       "attractions": 197,
@@ -10384,7 +10952,7 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 557,
+      "events": 559,
       "trails": 12,
       "swimming": 2,
       "attractions": 583,
@@ -10427,10 +10995,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 370,
-      "trails": 178,
+      "events": 362,
+      "trails": 179,
       "swimming": 8,
-      "attractions": 373,
+      "attractions": 370,
       "restaurants": 231
     },
     "enrichments": [],
@@ -10469,11 +11037,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 128,
+      "events": 93,
       "trails": 13,
       "swimming": 8,
       "attractions": 499,
-      "restaurants": 160
+      "restaurants": 159
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -10511,13 +11079,13 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 27,
+      "events": 26,
       "trails": 1,
       "swimming": 11,
-      "walkNodes": 284,
-      "cycleNodes": 157,
+      "walkNodes": 276,
+      "cycleNodes": 133,
       "attractions": 26,
-      "restaurants": 12
+      "restaurants": 11
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -10558,11 +11126,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 168,
+      "events": 167,
       "trails": 11,
       "swimming": 41,
-      "walkNodes": 500,
-      "cycleNodes": 337,
+      "walkNodes": 502,
+      "cycleNodes": 339,
       "attractions": 130,
       "restaurants": 121
     },
@@ -10652,7 +11220,7 @@
       "trails": 4,
       "swimming": 7,
       "walkNodes": 21,
-      "cycleNodes": 52,
+      "cycleNodes": 50,
       "attractions": 18,
       "restaurants": 5
     },
@@ -10690,10 +11258,15 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "events": 13,
+      "attractions": 51,
+      "restaurants": 336
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -10732,7 +11305,7 @@
     "languages": [],
     "inventory": {
       "swimming": 2,
-      "walkNodes": 269,
+      "walkNodes": 271,
       "cycleNodes": 141,
       "attractions": 10,
       "restaurants": 38
@@ -10776,7 +11349,12 @@
       "webchat"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "trails": 93,
+      "swimming": 5,
+      "attractions": 212,
+      "restaurants": 137
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -10794,7 +11372,7 @@
       47.1418,
       9.51858
     ],
-    "euTenantId": null
+    "euTenantId": "liechtenstein-eu"
   },
   {
     "slug": "liege",
@@ -10859,11 +11437,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 183,
+      "events": 163,
       "trails": 4,
       "swimming": 1,
       "cycleNodes": 161,
-      "attractions": 310,
+      "attractions": 307,
       "restaurants": 329
     },
     "enrichments": [],
@@ -10909,8 +11487,8 @@
       "events": 24,
       "trails": 9,
       "swimming": 3,
-      "walkNodes": 652,
-      "cycleNodes": 166,
+      "walkNodes": 638,
+      "cycleNodes": 146,
       "attractions": 18,
       "restaurants": 73
     },
@@ -10953,8 +11531,8 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 443,
-      "trails": 144,
+      "events": 389,
+      "trails": 149,
       "swimming": 12,
       "attractions": 646,
       "restaurants": 344
@@ -11039,11 +11617,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 38,
+      "events": 39,
       "trails": 25,
       "swimming": 2,
-      "attractions": 143,
-      "restaurants": 100
+      "attractions": 140,
+      "restaurants": 104
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11082,11 +11660,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 75,
+      "events": 67,
       "trails": 119,
       "swimming": 4,
       "attractions": 337,
-      "restaurants": 216
+      "restaurants": 215
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11125,11 +11703,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 41,
+      "events": 35,
       "trails": 91,
       "swimming": 12,
-      "attractions": 453,
-      "restaurants": 134
+      "attractions": 433,
+      "restaurants": 155
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11167,11 +11745,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 216,
+      "events": 204,
       "trails": 107,
       "swimming": 8,
       "attractions": 363,
-      "restaurants": 129
+      "restaurants": 128
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11250,10 +11828,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 249,
+      "events": 256,
       "trails": 85,
       "swimming": 12,
-      "attractions": 514,
+      "attractions": 513,
       "restaurants": 195
     },
     "enrichments": [],
@@ -11293,10 +11871,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 46,
+      "events": 47,
       "trails": 146,
       "swimming": 4,
-      "attractions": 365,
+      "attractions": 371,
       "restaurants": 102
     },
     "enrichments": [],
@@ -11336,10 +11914,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 269,
-      "trails": 52,
+      "events": 294,
+      "trails": 51,
       "swimming": 2,
-      "attractions": 1375,
+      "attractions": 1376,
       "restaurants": 520
     },
     "enrichments": [],
@@ -11380,7 +11958,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 123,
+      "events": 109,
       "trails": 215,
       "swimming": 9,
       "attractions": 188,
@@ -11423,7 +12001,9 @@
     "inventory": {
       "golf": 1,
       "events": 1,
-      "attractions": 2,
+      "trails": 68,
+      "swimming": 1,
+      "attractions": 16,
       "restaurants": 39
     },
     "enrichments": [],
@@ -11449,6 +12029,48 @@
     "euTenantId": "lucerne-eu"
   },
   {
+    "slug": "lugo",
+    "name": {
+      "en": "Lugo"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": null,
+    "tenantId": "lugo-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/lugo-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 4,
+      "attractions": 4,
+      "restaurants": 196
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.lugo.gal/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      43.0097,
+      -7.5567
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/concellodelugo.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "lugo-eu"
+  },
+  {
     "slug": "luxembourg-city",
     "name": {
       "en": "Luxembourg City"
@@ -11459,8 +12081,8 @@
     "tenantId": "luxcity",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/luxcity",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "luxembourg",
     "status": "live",
     "channels": [
       "webchat",
@@ -11468,10 +12090,11 @@
     ],
     "languages": [],
     "inventory": {
-      "golf": 2,
-      "trails": 16,
-      "attractions": 4,
-      "restaurants": 44
+      "golf": 6,
+      "trails": 286,
+      "swimming": 17,
+      "attractions": 489,
+      "restaurants": 309
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11556,12 +12179,12 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 21,
+      "events": 15,
       "trails": 45,
       "swimming": 14,
       "districts": 21,
-      "attractions": 994,
-      "restaurants": 1167
+      "attractions": 996,
+      "restaurants": 1166
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11608,8 +12231,8 @@
       "trails": 9,
       "swimming": 3,
       "districts": 37,
-      "walkNodes": 638,
-      "cycleNodes": 164,
+      "walkNodes": 622,
+      "cycleNodes": 144,
       "attractions": 19,
       "restaurants": 76
     },
@@ -11657,11 +12280,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 185,
+      "events": 155,
       "trails": 143,
       "swimming": 12,
-      "attractions": 682,
-      "restaurants": 230
+      "attractions": 680,
+      "restaurants": 231
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11687,7 +12310,7 @@
     },
     "country": "ES",
     "countryName": "Spain",
-    "region": "Madrid",
+    "region": "Community of Madrid",
     "tenantId": "madrid",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/madrid",
@@ -11699,7 +12322,9 @@
     ],
     "languages": [],
     "inventory": {
-      "attractions": 71,
+      "events": 1167,
+      "swimming": 56,
+      "attractions": 2377,
       "restaurants": 175
     },
     "enrichments": [],
@@ -11787,7 +12412,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 145,
+      "events": 128,
       "trails": 37,
       "attractions": 143,
       "restaurants": 68
@@ -11828,9 +12453,9 @@
     ],
     "languages": [],
     "inventory": {
-      "swimming": 36,
-      "attractions": 88,
-      "restaurants": 17
+      "swimming": 59,
+      "attractions": 142,
+      "restaurants": 23
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -11871,7 +12496,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 58,
+      "events": 47,
       "trails": 16,
       "attractions": 105,
       "restaurants": 48
@@ -11954,12 +12579,12 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 935,
+      "events": 897,
       "trails": 148,
       "swimming": 72,
       "districts": 30,
       "attractions": 2560,
-      "restaurants": 1299
+      "restaurants": 1298
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -12002,7 +12627,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 102,
+      "events": 80,
       "trails": 30,
       "swimming": 1,
       "attractions": 197,
@@ -12171,7 +12796,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 123,
+      "events": 109,
       "trails": 215,
       "swimming": 9,
       "attractions": 188,
@@ -12255,10 +12880,10 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 361,
+      "events": 349,
       "trails": 127,
       "swimming": 10,
-      "attractions": 667,
+      "attractions": 665,
       "restaurants": 358
     },
     "enrichments": [],
@@ -12302,10 +12927,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 305,
-      "trails": 65,
+      "events": 295,
+      "trails": 79,
       "swimming": 9,
-      "attractions": 498,
+      "attractions": 502,
       "restaurants": 267
     },
     "enrichments": [],
@@ -12345,7 +12970,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 131,
+      "events": 116,
       "trails": 6,
       "swimming": 3,
       "attractions": 367,
@@ -12538,7 +13163,7 @@
       43.7396,
       7.4069
     ],
-    "euTenantId": null
+    "euTenantId": "monaco-eu"
   },
   {
     "slug": "mont-de-marsan",
@@ -12560,7 +13185,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 112,
+      "events": 101,
       "trails": 12,
       "swimming": 6,
       "attractions": 349,
@@ -12602,11 +13227,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 144,
+      "events": 127,
       "trails": 48,
       "swimming": 9,
-      "attractions": 140,
-      "restaurants": 91
+      "attractions": 143,
+      "restaurants": 92
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -12645,11 +13270,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 20,
+      "events": 11,
       "trails": 49,
       "swimming": 8,
       "attractions": 126,
-      "restaurants": 28
+      "restaurants": 29
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -12692,7 +13317,7 @@
       "trails": 75,
       "swimming": 7,
       "attractions": 924,
-      "restaurants": 776
+      "restaurants": 777
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -12731,10 +13356,10 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 501,
+      "events": 466,
       "trails": 51,
       "swimming": 40,
-      "attractions": 533,
+      "attractions": 536,
       "restaurants": 330
     },
     "enrichments": [],
@@ -12819,7 +13444,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 99,
+      "events": 83,
       "trails": 62,
       "swimming": 54,
       "attractions": 147,
@@ -12861,10 +13486,10 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 361,
+      "events": 349,
       "trails": 127,
       "swimming": 10,
-      "attractions": 667,
+      "attractions": 665,
       "restaurants": 358
     },
     "enrichments": [],
@@ -12904,10 +13529,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 94,
+      "events": 99,
       "trails": 105,
       "swimming": 1,
-      "attractions": 294,
+      "attractions": 293,
       "restaurants": 68
     },
     "enrichments": [],
@@ -12947,10 +13572,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 381,
-      "trails": 250,
+      "events": 328,
+      "trails": 251,
       "swimming": 14,
-      "attractions": 1043,
+      "attractions": 1048,
       "restaurants": 409
     },
     "enrichments": [],
@@ -13088,10 +13713,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 305,
-      "trails": 65,
+      "events": 295,
+      "trails": 79,
       "swimming": 9,
-      "attractions": 498,
+      "attractions": 502,
       "restaurants": 267
     },
     "enrichments": [],
@@ -13148,11 +13773,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 75,
+      "events": 67,
       "trails": 119,
       "swimming": 4,
       "attractions": 337,
-      "restaurants": 216
+      "restaurants": 215
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13195,7 +13820,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 8,
+      "events": 15,
       "trails": 115,
       "attractions": 488,
       "restaurants": 362
@@ -13237,7 +13862,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 97,
+      "events": 83,
       "trails": 47,
       "swimming": 6,
       "attractions": 194,
@@ -13326,11 +13951,11 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 22,
+      "events": 25,
       "trails": 19,
       "swimming": 90,
-      "attractions": 818,
-      "restaurants": 861
+      "attractions": 820,
+      "restaurants": 862
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13374,10 +13999,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 5730,
+      "events": 5488,
       "swimming": 460,
-      "attractions": 10356,
-      "restaurants": 5753
+      "attractions": 10377,
+      "restaurants": 5761
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13417,7 +14042,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 97,
+      "events": 83,
       "trails": 47,
       "swimming": 6,
       "attractions": 194,
@@ -13460,13 +14085,13 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 85,
-      "trails": 16,
+      "events": 84,
+      "trails": 17,
       "swimming": 27,
-      "walkNodes": 972,
-      "cycleNodes": 298,
-      "attractions": 66,
-      "restaurants": 43
+      "walkNodes": 956,
+      "cycleNodes": 220,
+      "attractions": 67,
+      "restaurants": 44
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13507,11 +14132,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 10,
+      "events": 8,
       "trails": 1,
       "swimming": 13,
       "attractions": 428,
-      "restaurants": 183
+      "restaurants": 185
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13554,10 +14179,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 110,
+      "events": 112,
       "trails": 130,
       "swimming": 10,
-      "attractions": 503,
+      "attractions": 504,
       "restaurants": 174
     },
     "enrichments": [],
@@ -13597,11 +14222,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 157,
+      "events": 156,
       "trails": 19,
       "swimming": 33,
-      "walkNodes": 380,
-      "cycleNodes": 215,
+      "walkNodes": 381,
+      "cycleNodes": 217,
       "attractions": 121,
       "restaurants": 116
     },
@@ -13644,11 +14269,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 183,
+      "events": 163,
       "trails": 4,
       "swimming": 1,
       "cycleNodes": 161,
-      "attractions": 310,
+      "attractions": 307,
       "restaurants": 329
     },
     "enrichments": [],
@@ -13688,10 +14313,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 223,
+      "events": 200,
       "trails": 44,
       "swimming": 8,
-      "attractions": 291,
+      "attractions": 290,
       "restaurants": 113
     },
     "enrichments": [],
@@ -13732,7 +14357,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 98,
+      "events": 80,
       "trails": 138,
       "swimming": 16,
       "attractions": 550,
@@ -13821,11 +14446,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 387,
+      "events": 309,
       "trails": 611,
       "swimming": 11,
-      "attractions": 1890,
-      "restaurants": 455
+      "attractions": 1885,
+      "restaurants": 452
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13864,10 +14489,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 10239,
+      "events": 9741,
       "swimming": 947,
-      "attractions": 22933,
-      "restaurants": 10901
+      "attractions": 22978,
+      "restaurants": 10912
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13908,10 +14533,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 498,
+      "events": 472,
       "swimming": 26,
-      "attractions": 582,
-      "restaurants": 471
+      "attractions": 586,
+      "restaurants": 473
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13929,6 +14554,47 @@
     "brandColor": "#DF232E",
     "calendarUrl": "https://www.tourisme-occitanie.com/agenda/par-date/mois/",
     "euTenantId": "occitanie-eu"
+  },
+  {
+    "slug": "olite",
+    "name": {
+      "en": "Olite"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Navarre",
+    "tenantId": "olite-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/olite-eu",
+    "provenance": "official",
+    "dataSource": "navarra",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "attractions": 42,
+      "restaurants": 36
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitnavarra.es/es/home",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.4818,
+      -1.6513
+    ],
+    "logo": null,
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "olite-eu"
   },
   {
     "slug": "orange",
@@ -13950,11 +14616,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 6,
+      "events": 3,
       "trails": 20,
       "swimming": 13,
-      "attractions": 865,
-      "restaurants": 319
+      "attractions": 866,
+      "restaurants": 320
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13993,11 +14659,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 41,
+      "events": 35,
       "trails": 91,
       "swimming": 12,
-      "attractions": 453,
-      "restaurants": 134
+      "attractions": 433,
+      "restaurants": 155
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14112,6 +14778,48 @@
     "euTenantId": "ostend-eu"
   },
   {
+    "slug": "ourense",
+    "name": {
+      "en": "Ourense"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": null,
+    "tenantId": "ourense-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/ourense-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 3,
+      "attractions": 3,
+      "restaurants": 229
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://turismo.ourense.gal/en/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.3358,
+      -7.8639
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/ourense.jpg",
+    "brandColor": "#22A0D3",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "ourense-eu"
+  },
+  {
     "slug": "outaouais",
     "name": {
       "en": "Outaouais"
@@ -14213,10 +14921,15 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "events": 12,
+      "attractions": 52,
+      "restaurants": 112
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -14234,6 +14947,48 @@
     "calendarUrl": null,
     "voiceAgentId": null,
     "euTenantId": "palencia-eu"
+  },
+  {
+    "slug": "pamplona",
+    "name": {
+      "en": "Pamplona"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Navarre",
+    "tenantId": "pamplona-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/pamplona-eu",
+    "provenance": "official",
+    "dataSource": "navarra",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 1,
+      "attractions": 127,
+      "restaurants": 240
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visitpamplonairuna.com/en/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.818,
+      -1.6432
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitpamplona.jpg",
+    "brandColor": "#3D8A14",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "pamplona-eu"
   },
   {
     "slug": "paris",
@@ -14256,12 +15011,12 @@
     "languages": [],
     "inventory": {
       "golf": 19,
-      "events": 19,
+      "events": 12,
       "trails": 38,
       "swimming": 69,
       "districts": 106,
-      "attractions": 3369,
-      "restaurants": 2943
+      "attractions": 3371,
+      "restaurants": 2947
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14327,6 +15082,50 @@
     "euTenantId": "parma-eu"
   },
   {
+    "slug": "parnu",
+    "name": {
+      "en": "Pärnu"
+    },
+    "country": "EE",
+    "countryName": "Estonia",
+    "region": null,
+    "tenantId": "eeparnu-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/eeparnu-eu",
+    "provenance": "official",
+    "dataSource": "visitestonia",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "golf": 2,
+      "trails": 11,
+      "swimming": 11,
+      "attractions": 214,
+      "restaurants": 101
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visitparnu.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      58.3859,
+      24.4971
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitparnu.jpg",
+    "brandColor": "#0000B4",
+    "calendarUrl": "https://visitparnu.com/en/events/",
+    "voiceAgentId": null,
+    "euTenantId": "eeparnu-eu"
+  },
+  {
     "slug": "pas-de-calais",
     "name": {
       "en": "Pas-de-Calais"
@@ -14346,7 +15145,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 73,
+      "events": 35,
       "trails": 14,
       "swimming": 11,
       "cycleNodes": 18,
@@ -14391,10 +15190,10 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 559,
+      "events": 495,
       "trails": 201,
       "swimming": 10,
-      "attractions": 604,
+      "attractions": 607,
       "restaurants": 355
     },
     "enrichments": [],
@@ -14443,10 +15242,10 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 722,
+      "events": 693,
       "trails": 126,
       "swimming": 70,
-      "attractions": 1359,
+      "attractions": 1369,
       "restaurants": 885
     },
     "enrichments": [],
@@ -14487,8 +15286,8 @@
     "languages": [],
     "inventory": {
       "trails": 3,
-      "walkNodes": 92,
-      "cycleNodes": 108,
+      "walkNodes": 91,
+      "cycleNodes": 109,
       "attractions": 20,
       "restaurants": 43
     },
@@ -14530,11 +15329,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 75,
+      "events": 67,
       "trails": 119,
       "swimming": 4,
       "attractions": 337,
-      "restaurants": 216
+      "restaurants": 215
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14552,6 +15351,49 @@
     "brandColor": "#000FA0",
     "calendarUrl": "https://www.atlantic-loire-valley.com/festivals-and-events",
     "euTenantId": "paysdelaloire-eu"
+  },
+  {
+    "slug": "peniscola",
+    "name": {
+      "en": "Peñíscola"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "peniscola-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/peniscola-eu",
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 2,
+      "swimming": 22,
+      "attractions": 55,
+      "restaurants": 4
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://peniscola.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.359,
+      0.4065
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/peniscola.png",
+    "brandColor": "#24B32B",
+    "calendarUrl": "https://peniscola.es/en/events/",
+    "voiceAgentId": null,
+    "euTenantId": "peniscola-eu"
   },
   {
     "slug": "perigueux",
@@ -14573,7 +15415,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 252,
+      "events": 239,
       "trails": 59,
       "swimming": 8,
       "attractions": 297,
@@ -14616,9 +15458,9 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 320,
+      "events": 344,
       "swimming": 51,
-      "attractions": 336,
+      "attractions": 335,
       "restaurants": 286
     },
     "enrichments": [],
@@ -14738,10 +15580,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 34,
+      "events": 23,
       "trails": 16,
       "swimming": 12,
-      "attractions": 316,
+      "attractions": 317,
       "restaurants": 313
     },
     "enrichments": [],
@@ -14776,10 +15618,16 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "events": 1,
+      "swimming": 3,
+      "attractions": 61,
+      "restaurants": 176
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -14809,8 +15657,8 @@
     "tenantId": "pontevedra",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/pontevedra",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "galicia",
     "status": "live",
     "channels": [
       "webchat"
@@ -14819,7 +15667,7 @@
     "inventory": {
       "swimming": 76,
       "attractions": 77,
-      "restaurants": 13
+      "restaurants": 535
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14860,11 +15708,11 @@
     "languages": [],
     "inventory": {
       "golf": 18,
-      "events": 13,
+      "events": 7,
       "trails": 20,
       "swimming": 18,
-      "attractions": 807,
-      "restaurants": 776
+      "attractions": 808,
+      "restaurants": 777
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14945,11 +15793,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 6,
+      "events": 4,
       "trails": 18,
       "swimming": 15,
-      "attractions": 404,
-      "restaurants": 171
+      "attractions": 405,
+      "restaurants": 172
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14988,11 +15836,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 935,
+      "events": 897,
       "trails": 148,
       "swimming": 72,
       "attractions": 2560,
-      "restaurants": 1299
+      "restaurants": 1298
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -15031,11 +15879,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 35,
+      "events": 27,
       "trails": 40,
       "swimming": 10,
       "attractions": 496,
-      "restaurants": 321
+      "restaurants": 318
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -15075,8 +15923,8 @@
       "golf": 3,
       "events": 94,
       "swimming": 3,
-      "attractions": 410,
-      "restaurants": 108
+      "attractions": 409,
+      "restaurants": 110
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -15116,10 +15964,10 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 559,
+      "events": 495,
       "trails": 201,
       "swimming": 10,
-      "attractions": 604,
+      "attractions": 607,
       "restaurants": 355
     },
     "enrichments": [],
@@ -15159,9 +16007,9 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 320,
+      "events": 344,
       "swimming": 51,
-      "attractions": 336,
+      "attractions": 335,
       "restaurants": 286
     },
     "enrichments": [],
@@ -15201,9 +16049,9 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 95,
-      "attractions": 716,
-      "restaurants": 218
+      "events": 90,
+      "attractions": 713,
+      "restaurants": 217
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -15243,10 +16091,10 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 21,
-      "trails": 22,
+      "events": 22,
+      "trails": 23,
       "swimming": 3,
-      "attractions": 248,
+      "attractions": 249,
       "restaurants": 213
     },
     "enrichments": [],
@@ -15286,10 +16134,10 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 153,
+      "events": 166,
       "trails": 199,
       "swimming": 32,
-      "attractions": 183,
+      "attractions": 182,
       "restaurants": 95
     },
     "enrichments": [],
@@ -15411,10 +16259,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 202,
+      "events": 189,
       "trails": 42,
-      "attractions": 343,
-      "restaurants": 193
+      "attractions": 345,
+      "restaurants": 192
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -15452,7 +16300,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 35,
+      "events": 30,
       "trails": 131,
       "swimming": 6,
       "attractions": 128,
@@ -15579,10 +16427,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 207,
+      "events": 191,
       "trails": 126,
       "swimming": 12,
-      "attractions": 341,
+      "attractions": 340,
       "restaurants": 251
     },
     "enrichments": [],
@@ -15665,10 +16513,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 14,
+      "events": 13,
       "trails": 11,
       "swimming": 10,
-      "walkNodes": 270,
+      "walkNodes": 271,
       "cycleNodes": 89,
       "attractions": 19,
       "restaurants": 14
@@ -15710,13 +16558,13 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 138,
+      "events": 135,
       "trails": 12,
       "swimming": 36,
       "districts": 14,
-      "walkNodes": 648,
+      "walkNodes": 649,
       "cycleNodes": 362,
-      "attractions": 112,
+      "attractions": 111,
       "restaurants": 111
     },
     "enrichments": [],
@@ -15772,10 +16620,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 224,
+      "events": 201,
       "trails": 44,
       "swimming": 8,
-      "attractions": 292,
+      "attractions": 291,
       "restaurants": 114
     },
     "enrichments": [],
@@ -15839,6 +16687,51 @@
     "euTenantId": "rovaniemi-eu"
   },
   {
+    "slug": "saaremaa",
+    "name": {
+      "en": "Saaremaa"
+    },
+    "country": "EE",
+    "countryName": "Estonia",
+    "region": null,
+    "tenantId": "eesaaremaa-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/eesaaremaa-eu",
+    "provenance": "official",
+    "dataSource": "visitestonia",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "golf": 1,
+      "events": 2,
+      "trails": 18,
+      "swimming": 10,
+      "attractions": 192,
+      "restaurants": 61
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visitsaaremaa.ee/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      58.25,
+      22.7
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitsaarema.png",
+    "brandColor": "#196666",
+    "calendarUrl": "https://www.visitsaaremaa.ee/en/plan/events/",
+    "voiceAgentId": null,
+    "euTenantId": "eesaaremaa-eu"
+  },
+  {
     "slug": "saint-brieuc",
     "name": {
       "en": "Saint-Brieuc"
@@ -15858,7 +16751,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 347,
+      "events": 338,
       "trails": 243,
       "swimming": 33,
       "attractions": 200,
@@ -15903,7 +16796,7 @@
       "events": 36,
       "trails": 26,
       "swimming": 14,
-      "attractions": 562,
+      "attractions": 564,
       "restaurants": 279
     },
     "enrichments": [],
@@ -15946,7 +16839,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 145,
+      "events": 128,
       "trails": 37,
       "attractions": 143,
       "restaurants": 68
@@ -15988,7 +16881,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 254,
+      "events": 260,
       "trails": 153,
       "swimming": 75,
       "attractions": 280,
@@ -16027,10 +16920,16 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "golf": 1,
+      "events": 11,
+      "attractions": 79,
+      "restaurants": 332
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -16068,10 +16967,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 5589,
+      "events": 5423,
       "swimming": 466,
-      "attractions": 13923,
-      "restaurants": 5809
+      "attractions": 13949,
+      "restaurants": 5813
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16140,7 +17039,7 @@
     },
     "country": "ES",
     "countryName": "Spain",
-    "region": null,
+    "region": "Basque Country",
     "tenantId": "donostia",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/donostia",
@@ -16152,11 +17051,12 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 1,
-      "trails": 12,
-      "swimming": 8,
-      "attractions": 28,
-      "restaurants": 43
+      "golf": 4,
+      "events": 7,
+      "trails": 21,
+      "swimming": 9,
+      "attractions": 251,
+      "restaurants": 260
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16221,6 +17121,48 @@
     "euTenantId": "santander-eu"
   },
   {
+    "slug": "santiago-de-compostela",
+    "name": {
+      "en": "Santiago de Compostela"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": null,
+    "tenantId": "santiagodecompostela-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/santiagodecompostela-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 5,
+      "attractions": 5,
+      "restaurants": 444
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.santiagoturismo.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.8805,
+      -8.5448
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/santiagodecompostela.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": "https://www.santiagoturismo.com/axenda-cultural",
+    "voiceAgentId": null,
+    "euTenantId": "santiagodecompostela-eu"
+  },
+  {
     "slug": "sarthe",
     "name": {
       "en": "Sarthe"
@@ -16240,10 +17182,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 370,
-      "trails": 178,
+      "events": 362,
+      "trails": 179,
       "swimming": 8,
-      "attractions": 373,
+      "attractions": 370,
       "restaurants": 231
     },
     "enrichments": [],
@@ -16283,11 +17225,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 4,
+      "events": 2,
       "trails": 60,
       "swimming": 30,
-      "attractions": 667,
-      "restaurants": 285
+      "attractions": 671,
+      "restaurants": 286
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16450,10 +17392,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 224,
+      "events": 201,
       "trails": 44,
       "swimming": 8,
-      "attractions": 292,
+      "attractions": 291,
       "restaurants": 114
     },
     "enrichments": [],
@@ -16493,11 +17435,11 @@
     "languages": [],
     "inventory": {
       "golf": 16,
-      "events": 17,
+      "events": 10,
       "trails": 35,
       "swimming": 63,
-      "attractions": 3134,
-      "restaurants": 2798
+      "attractions": 3136,
+      "restaurants": 2802
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16669,16 +17611,17 @@
     "tenantId": "sitges",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/sitges",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
     ],
     "languages": [],
     "inventory": {
+      "events": 14,
       "swimming": 24,
-      "attractions": 43,
+      "attractions": 91,
       "restaurants": 7
     },
     "enrichments": [],
@@ -16760,7 +17703,7 @@
       "swimming": 5,
       "cycleNodes": 12,
       "attractions": 232,
-      "restaurants": 196
+      "restaurants": 197
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16801,8 +17744,8 @@
       "events": 8,
       "trails": 42,
       "swimming": 27,
-      "walkNodes": 273,
-      "cycleNodes": 83,
+      "walkNodes": 265,
+      "cycleNodes": 80,
       "attractions": 291,
       "restaurants": 47
     },
@@ -16843,10 +17786,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 6205,
+      "events": 5905,
       "swimming": 826,
-      "attractions": 17313,
-      "restaurants": 9517
+      "attractions": 17334,
+      "restaurants": 9532
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16883,8 +17826,8 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 605,
-      "attractions": 46,
+      "events": 522,
+      "attractions": 52,
       "restaurants": 66
     },
     "enrichments": [],
@@ -16925,7 +17868,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 226,
+      "events": 204,
       "trails": 202,
       "swimming": 16,
       "districts": 15,
@@ -16973,7 +17916,8 @@
     ],
     "languages": [],
     "inventory": {
-      "attractions": 81,
+      "swimming": 7,
+      "attractions": 101,
       "restaurants": 41
     },
     "enrichments": [],
@@ -17016,7 +17960,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 4,
+      "events": 11,
       "trails": 70,
       "attractions": 744,
       "restaurants": 466
@@ -17108,7 +18052,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 12,
+      "events": 20,
       "trails": 82,
       "districts": 12,
       "attractions": 637,
@@ -17242,11 +18186,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 188,
+      "events": 190,
       "trails": 18,
       "swimming": 1,
-      "attractions": 1331,
-      "restaurants": 468
+      "attractions": 1332,
+      "restaurants": 467
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17288,7 +18232,7 @@
       "trails": 13,
       "swimming": 8,
       "attractions": 257,
-      "restaurants": 122
+      "restaurants": 123
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17326,11 +18270,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 20,
+      "events": 11,
       "trails": 49,
       "swimming": 8,
       "attractions": 126,
-      "restaurants": 28
+      "restaurants": 29
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17360,16 +18304,17 @@
     "tenantId": "estarragona",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/estarragona",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "catalunya",
     "status": "live",
     "channels": [
       "webchat"
     ],
     "languages": [],
     "inventory": {
+      "events": 20,
       "swimming": 24,
-      "attractions": 24,
+      "attractions": 119,
       "restaurants": 20
     },
     "enrichments": [],
@@ -17387,6 +18332,93 @@
     "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/tarragonaturisme.jpg",
     "brandColor": "#043A56",
     "euTenantId": "estarragona-eu"
+  },
+  {
+    "slug": "tartu",
+    "name": {
+      "en": "Tartu"
+    },
+    "country": "EE",
+    "countryName": "Estonia",
+    "region": null,
+    "tenantId": "eetartu-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/eetartu-eu",
+    "provenance": "official",
+    "dataSource": "visitestonia",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 10,
+      "trails": 4,
+      "swimming": 7,
+      "attractions": 266,
+      "restaurants": 82
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visittartu.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      58.378,
+      26.729
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visit-tartu.jpg",
+    "brandColor": "#F14C2A",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "eetartu-eu"
+  },
+  {
+    "slug": "tenerife",
+    "name": {
+      "en": "Tenerife"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Canary Islands",
+    "tenantId": "estenerife-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/estenerife-eu",
+    "provenance": "official",
+    "dataSource": "canarias",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "trails": 201,
+      "swimming": 46,
+      "attractions": 414,
+      "restaurants": 4189
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.webtenerife.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      28.414,
+      -16.548
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/tenerife.jpg",
+    "brandColor": "#000B8C",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "estenerife-eu"
   },
   {
     "slug": "territoire-de-belfort",
@@ -17407,10 +18439,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 232,
-      "trails": 269,
+      "events": 216,
+      "trails": 271,
       "swimming": 9,
-      "attractions": 438,
+      "attractions": 440,
       "restaurants": 240
     },
     "enrichments": [],
@@ -17428,6 +18460,48 @@
     "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/belforttourisme.jpg",
     "brandColor": "#972B7C",
     "euTenantId": "90-eu"
+  },
+  {
+    "slug": "teruel",
+    "name": {
+      "en": "Teruel"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Aragon",
+    "tenantId": "esteruel-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/esteruel-eu",
+    "provenance": "official",
+    "dataSource": "aragon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 1,
+      "attractions": 35,
+      "restaurants": 98
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://turismo.teruel.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.3441,
+      -1.1069
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/teruel.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": "https://turismo.teruel.es/que-hacer/agenda-de-actividades/",
+    "voiceAgentId": null,
+    "euTenantId": "esteruel-eu"
   },
   {
     "slug": "texel",
@@ -17451,7 +18525,7 @@
       "events": 20,
       "trails": 14,
       "swimming": 5,
-      "walkNodes": 116,
+      "walkNodes": 118,
       "cycleNodes": 39,
       "attractions": 26,
       "restaurants": 9
@@ -17500,13 +18574,13 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 159,
+      "events": 158,
       "trails": 11,
       "swimming": 39,
       "districts": 44,
       "walkNodes": 376,
       "cycleNodes": 239,
-      "attractions": 119,
+      "attractions": 118,
       "restaurants": 125
     },
     "enrichments": [],
@@ -17556,7 +18630,7 @@
       "walkNodes": 480,
       "cycleNodes": 141,
       "attractions": 51,
-      "restaurants": 40
+      "restaurants": 41
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17594,11 +18668,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 3822,
-      "trails": 44,
+      "events": 3786,
+      "trails": 108,
       "swimming": 189,
-      "attractions": 7000,
-      "restaurants": 3959
+      "attractions": 7024,
+      "restaurants": 3964
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17682,10 +18756,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 498,
+      "events": 472,
       "swimming": 26,
-      "attractions": 582,
-      "restaurants": 471
+      "attractions": 586,
+      "restaurants": 473
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17728,11 +18802,11 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 159,
+      "events": 139,
       "trails": 73,
       "swimming": 8,
-      "attractions": 173,
-      "restaurants": 174
+      "attractions": 169,
+      "restaurants": 179
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17824,11 +18898,11 @@
     "languages": [],
     "inventory": {
       "golf": 7,
-      "events": 717,
+      "events": 686,
       "trails": 45,
       "swimming": 28,
-      "attractions": 749,
-      "restaurants": 398
+      "attractions": 745,
+      "restaurants": 395
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17867,10 +18941,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 367,
+      "events": 315,
       "trails": 47,
       "swimming": 8,
-      "attractions": 737,
+      "attractions": 738,
       "restaurants": 347
     },
     "enrichments": [],
@@ -17889,6 +18963,48 @@
     "brandColor": "#0F68B3",
     "calendarUrl": "https://en.troyeslachampagne.com/going-out/calendar/",
     "euTenantId": "frtroyes-eu"
+  },
+  {
+    "slug": "tudela",
+    "name": {
+      "en": "Tudela"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Navarre",
+    "tenantId": "estudela-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/estudela-eu",
+    "provenance": "official",
+    "dataSource": "navarra",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "swimming": 1,
+      "attractions": 57,
+      "restaurants": 43
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismotudela.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.0619,
+      -1.6044
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/tudela.png",
+    "brandColor": "#38B4E9",
+    "calendarUrl": "https://www.turismotudela.com/app/pages/agenda-es.html",
+    "voiceAgentId": null,
+    "euTenantId": "estudela-eu"
   },
   {
     "slug": "tulle",
@@ -17910,7 +19026,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 125,
+      "events": 113,
       "trails": 148,
       "swimming": 15,
       "attractions": 500,
@@ -18047,10 +19163,10 @@
       "events": 16,
       "trails": 14,
       "swimming": 44,
-      "walkNodes": 682,
-      "cycleNodes": 128,
+      "walkNodes": 676,
+      "cycleNodes": 121,
       "attractions": 547,
-      "restaurants": 89
+      "restaurants": 88
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18090,14 +19206,14 @@
     "languages": [],
     "inventory": {
       "golf": 10,
-      "events": 89,
+      "events": 91,
       "trails": 28,
       "swimming": 31,
       "districts": 27,
-      "walkNodes": 566,
-      "cycleNodes": 290,
+      "walkNodes": 719,
+      "cycleNodes": 291,
       "attractions": 106,
-      "restaurants": 107
+      "restaurants": 106
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18146,8 +19262,8 @@
       "golf": 1,
       "trails": 4,
       "swimming": 10,
-      "attractions": 487,
-      "restaurants": 93
+      "attractions": 489,
+      "restaurants": 95
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18185,11 +19301,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 7,
+      "events": 6,
       "trails": 36,
       "swimming": 2,
-      "attractions": 317,
-      "restaurants": 254
+      "attractions": 321,
+      "restaurants": 259
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18228,11 +19344,11 @@
     "languages": [],
     "inventory": {
       "golf": 18,
-      "events": 13,
+      "events": 7,
       "trails": 20,
       "swimming": 18,
-      "attractions": 807,
-      "restaurants": 776
+      "attractions": 808,
+      "restaurants": 777
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18271,11 +19387,11 @@
     "languages": [],
     "inventory": {
       "golf": 11,
-      "events": 14,
+      "events": 10,
       "trails": 21,
       "swimming": 71,
       "attractions": 2936,
-      "restaurants": 2427
+      "restaurants": 2433
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18314,10 +19430,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 155,
+      "events": 139,
       "trails": 107,
       "swimming": 8,
-      "attractions": 407,
+      "attractions": 408,
       "restaurants": 85
     },
     "enrichments": [],
@@ -18396,11 +19512,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 369,
+      "events": 261,
       "trails": 54,
       "swimming": 10,
-      "attractions": 1426,
-      "restaurants": 498
+      "attractions": 1427,
+      "restaurants": 496
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18426,12 +19542,12 @@
     },
     "country": "ES",
     "countryName": "Spain",
-    "region": "Valencia",
+    "region": "Valencian Community",
     "tenantId": "valencia",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/valencia",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
     "status": "live",
     "channels": [
       "webchat"
@@ -18439,8 +19555,9 @@
     "languages": [],
     "inventory": {
       "golf": 1,
+      "events": 22,
       "swimming": 22,
-      "attractions": 36,
+      "attractions": 353,
       "restaurants": 37
     },
     "enrichments": [],
@@ -18479,10 +19596,17 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "golf": 1,
+      "events": 27,
+      "swimming": 1,
+      "attractions": 87,
+      "restaurants": 539
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -18522,10 +19646,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 452,
-      "trails": 234,
+      "events": 435,
+      "trails": 235,
       "swimming": 7,
-      "attractions": 671,
+      "attractions": 673,
       "restaurants": 344
     },
     "enrichments": [],
@@ -18565,7 +19689,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 99,
+      "events": 83,
       "trails": 62,
       "swimming": 52,
       "attractions": 148,
@@ -18608,11 +19732,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 14,
+      "events": 13,
       "trails": 16,
       "swimming": 78,
-      "attractions": 964,
-      "restaurants": 721
+      "attractions": 962,
+      "restaurants": 719
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18650,9 +19774,9 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 88,
+      "events": 77,
       "swimming": 4,
-      "attractions": 221,
+      "attractions": 223,
       "restaurants": 28
     },
     "enrichments": [],
@@ -18734,11 +19858,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 20,
+      "events": 19,
       "trails": 7,
       "swimming": 10,
       "walkNodes": 404,
-      "cycleNodes": 84,
+      "cycleNodes": 70,
       "attractions": 17,
       "restaurants": 8
     },
@@ -18779,10 +19903,10 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 6,
+      "events": 4,
       "trails": 8,
       "swimming": 4,
-      "attractions": 369,
+      "attractions": 370,
       "restaurants": 318
     },
     "enrichments": [],
@@ -18821,10 +19945,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 125,
+      "events": 107,
       "trails": 113,
-      "swimming": 2,
-      "attractions": 839,
+      "swimming": 3,
+      "attractions": 842,
       "restaurants": 211
     },
     "enrichments": [],
@@ -18865,10 +19989,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 34,
+      "events": 23,
       "trails": 16,
       "swimming": 12,
-      "attractions": 316,
+      "attractions": 317,
       "restaurants": 313
     },
     "enrichments": [],
@@ -18899,8 +20023,8 @@
     "tenantId": "vigo",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/vigo",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "galicia",
     "status": "live",
     "channels": [
       "webchat"
@@ -18909,7 +20033,7 @@
     "inventory": {
       "swimming": 88,
       "attractions": 88,
-      "restaurants": 14
+      "restaurants": 751
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18946,9 +20070,12 @@
     ],
     "languages": [],
     "inventory": {
-      "swimming": 5,
-      "attractions": 16,
-      "restaurants": 4
+      "golf": 2,
+      "events": 7,
+      "trails": 8,
+      "swimming": 6,
+      "attractions": 130,
+      "restaurants": 61
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18987,12 +20114,12 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 179,
+      "events": 175,
       "trails": 11,
       "swimming": 48,
-      "walkNodes": 573,
-      "cycleNodes": 310,
-      "attractions": 142,
+      "walkNodes": 574,
+      "cycleNodes": 311,
+      "attractions": 140,
       "restaurants": 152
     },
     "enrichments": [],
@@ -19034,7 +20161,7 @@
       "events": 22,
       "trails": 13,
       "swimming": 29,
-      "walkNodes": 145,
+      "walkNodes": 146,
       "cycleNodes": 70,
       "attractions": 41,
       "restaurants": 21
@@ -19076,13 +20203,13 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 195,
+      "events": 194,
       "trails": 5,
       "swimming": 34,
       "walkNodes": 198,
       "cycleNodes": 75,
       "attractions": 560,
-      "restaurants": 199
+      "restaurants": 200
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19120,10 +20247,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 2480,
+      "events": 2453,
+      "trails": 333,
       "swimming": 26,
-      "attractions": 512,
-      "restaurants": 1339
+      "attractions": 513,
+      "restaurants": 1342
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19161,7 +20289,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 101,
+      "events": 92,
       "trails": 168,
       "swimming": 5,
       "attractions": 204,
@@ -19322,11 +20450,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 1753,
+      "events": 1693,
       "swimming": 119,
       "districts": 23,
-      "attractions": 3227,
-      "restaurants": 2292
+      "attractions": 3229,
+      "restaurants": 2297
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19368,10 +20496,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 136,
-      "trails": 155,
+      "events": 108,
+      "trails": 156,
       "swimming": 5,
-      "attractions": 444,
+      "attractions": 443,
       "restaurants": 121
     },
     "enrichments": [],
@@ -19411,11 +20539,11 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 89,
+      "events": 91,
       "trails": 14,
       "swimming": 31,
-      "walkNodes": 378,
-      "cycleNodes": 210,
+      "walkNodes": 387,
+      "cycleNodes": 211,
       "attractions": 88,
       "restaurants": 91
     },
@@ -19498,10 +20626,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 120,
+      "events": 111,
       "trails": 30,
       "swimming": 3,
-      "attractions": 324,
+      "attractions": 323,
       "restaurants": 113
     },
     "enrichments": [],
@@ -19540,11 +20668,11 @@
     "languages": [],
     "inventory": {
       "golf": 18,
-      "events": 19,
+      "events": 12,
       "trails": 21,
       "swimming": 39,
-      "attractions": 2817,
-      "restaurants": 2732
+      "attractions": 2816,
+      "restaurants": 2735
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19586,10 +20714,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 4,
-      "trails": 23,
+      "events": 2,
+      "trails": 39,
       "swimming": 20,
-      "attractions": 432,
+      "attractions": 433,
       "restaurants": 142
     },
     "enrichments": [],
@@ -19630,13 +20758,13 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 252,
+      "events": 253,
       "trails": 10,
       "swimming": 51,
       "walkNodes": 521,
-      "cycleNodes": 154,
-      "attractions": 779,
-      "restaurants": 303
+      "cycleNodes": 155,
+      "attractions": 778,
+      "restaurants": 305
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19718,10 +20846,16 @@
     "dataSource": "castillayleon",
     "status": "live",
     "channels": [
-      "webchat"
+      "webchat",
+      "voice"
     ],
     "languages": [],
-    "inventory": {},
+    "inventory": {
+      "events": 7,
+      "swimming": 1,
+      "attractions": 53,
+      "restaurants": 116
+    },
     "enrichments": [],
     "sampleQuestions": {},
     "dtFeed": false,
@@ -19760,11 +20894,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 53,
+      "events": 54,
       "trails": 18,
       "swimming": 33,
-      "walkNodes": 463,
-      "cycleNodes": 138,
+      "walkNodes": 464,
+      "cycleNodes": 140,
       "attractions": 168,
       "restaurants": 49
     },
@@ -19786,6 +20920,48 @@
     "euTenantId": "zandvoort-eu"
   },
   {
+    "slug": "zaragoza",
+    "name": {
+      "en": "Zaragoza"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Aragon",
+    "tenantId": "zaragoza-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/zaragoza-eu",
+    "provenance": "official",
+    "dataSource": "aragon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 641,
+      "attractions": 203,
+      "restaurants": 1135
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.zaragoza.es/sede/portal/turismo/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.656,
+      -0.878
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/zaragoza.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "zaragoza-eu"
+  },
+  {
     "slug": "zermatt",
     "name": {
       "en": "Zermatt"
@@ -19804,6 +20980,7 @@
     ],
     "languages": [],
     "inventory": {
+      "trails": 13,
       "attractions": 1,
       "restaurants": 16
     },
@@ -19885,8 +21062,10 @@
     ],
     "languages": [],
     "inventory": {
-      "attractions": 16,
-      "restaurants": 71
+      "trails": 53,
+      "swimming": 15,
+      "attractions": 422,
+      "restaurants": 483
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19932,10 +21111,10 @@
       "events": 25,
       "trails": 54,
       "swimming": 37,
-      "walkNodes": 370,
-      "cycleNodes": 115,
+      "walkNodes": 367,
+      "cycleNodes": 102,
       "attractions": 424,
-      "restaurants": 201
+      "restaurants": 200
     },
     "enrichments": [],
     "sampleQuestions": {},

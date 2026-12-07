@@ -44,6 +44,14 @@ const shade = (hex: string, amount = 0.45) => {
    recognisable while letting the page stay calm. */
 const from = d.brandColor ? shade(d.brandColor, 0.14) : plate[0];
 const to   = d.brandColor ? shade(d.brandColor, 0.58) : plate[1];
+
+/* Spain: the comunidad first, then the country ("Catalonia, Spain"), on every
+   card. The national card (slug = country code) keeps its own line. */
+const countryLabel = countryName(locale, d.country, d.countryName);
+const isNational = d.slug === String(d.country).toLowerCase();
+const where = d.country === 'ES' && d.region && !isNational
+  ? `${d.region}, ${countryLabel}`
+  : (d.region ?? countryLabel);
 ---
 <a href={href ?? localeHref(locale, `/destinations/${d.slug}`)}
    class="group flex flex-col overflow-hidden rounded-xl border border-(--color-line) bg-white transition hover:-translate-y-0.5 hover:border-(--color-terra)">
@@ -74,7 +82,7 @@ const to   = d.brandColor ? shade(d.brandColor, 0.58) : plate[1];
   </div>
   <div class="p-4">
     <h3 class="font-serif text-lg font-semibold">{d.name.en}</h3>
-    <p class="mt-0.5 text-sm text-(--color-ink-3)">{d.region ?? countryName(locale, d.country, d.countryName)}</p>
+    <p class="mt-0.5 text-sm text-(--color-ink-3)">{where}</p>
     <p class="mt-2 text-xs text-(--color-ink-3)">{channels.join(' · ')}</p>
   </div>
   <div class="mt-auto flex flex-wrap items-center gap-1.5 border-t border-(--color-line-2) bg-(--color-paper-2) px-4 py-2.5">
