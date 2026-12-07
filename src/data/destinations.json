@@ -742,8 +742,8 @@
     "tenantId": "almeria",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/almeria",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -3597,8 +3597,8 @@
     "tenantId": "cadiz",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/cadiz",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -4942,8 +4942,8 @@
     "tenantId": "cordoba",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/cordoba",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -7842,8 +7842,8 @@
     "tenantId": "granada",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/granada",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat",
@@ -9422,8 +9422,8 @@
     "tenantId": "huelva",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/huelva",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -10022,8 +10022,8 @@
     "tenantId": "jaen",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/jaen",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -10142,8 +10142,8 @@
     "tenantId": "jerez",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/jerez",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -12359,8 +12359,8 @@
     "tenantId": "malaga",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/malaga",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat"
@@ -17521,8 +17521,8 @@
     "tenantId": "sevilla",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/sevilla",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "andalucia",
     "status": "live",
     "channels": [
       "webchat",

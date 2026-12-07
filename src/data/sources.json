@@ -172,6 +172,18 @@
   "note": "The Turismo de Galicia register (REAT), refreshed monthly. Records are matched against our existing records so nothing is added twice; holiday rentals (viviendas de uso turístico), bars and owner details are not imported."
  },
  {
+  "id": "andalucia",
+  "name": "Junta de Andalucía – OpenRTA",
+  "geo": "Spain — Andalusia",
+  "country": "ES",
+  "url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/openrta",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Junta de Andalucía – Registro de Turismo de Andalucía (OpenRTA), CC BY 4.0",
+  "coverage": "Andalusia: the Registro de Turismo de Andalucía (OpenRTA) of the Junta de Andalucía — hotels and paradores, hostales and pensiones, albergues, tourist apartments, casas rurales and rural complexes, campings and motorhome areas, and the tourist offices and information points, in all eight provinces",
+  "note": "The Junta de Andalucía tourism register, refreshed daily. Records are matched against our existing records so nothing is added twice; holiday rentals (viviendas de uso turístico), tourist guides and owner details are not imported."
+ },
+ {
   "id": "portugal",
   "name": "Turismo de Portugal",
   "geo": "Portugal",

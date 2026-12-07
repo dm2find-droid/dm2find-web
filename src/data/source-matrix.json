@@ -213,9 +213,10 @@
         "Datos Abiertos Navarra",
         "Dades Obertes de Catalunya",
         "Datos Abiertos de Canarias",
-        "Turismo de Galicia – REAT"
+        "Turismo de Galicia – REAT",
+        "Junta de Andalucía – OpenRTA"
       ],
-      "openNote": "Basque Country, Madrid, Castilla y León, Comunitat Valenciana, Aragón, Navarra, Catalonia, Canary Islands, Galicia",
+      "openNote": "Basque Country, Madrid, Castilla y León, Comunitat Valenciana, Aragón, Navarra, Catalonia, Canary Islands, Galicia, Andalusia",
       "guides": [],
       "charging": [],
       "bathing": [],
