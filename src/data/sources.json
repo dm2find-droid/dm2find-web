@@ -309,9 +309,10 @@
   "geo": "Denmark",
   "country": "DK",
   "url": "https://udinaturen.dk",
-  "status": "ready",
+  "status": "connected",
   "attributionRequired": true,
-  "coverage": "Outdoor facilities and routes maintained by Denmark’s municipalities: shelters, beaches, campsites, viewpoints, walking, cycling and riding routes",
-  "note": "All of Denmark is imported and refreshed weekly — about 16,000 outdoor facilities and 5,800 routes, with Danish descriptions translated. It goes live with the first Danish destination."
+  "attribution": "GeoFA – udinaturen.dk (Danish municipalities)",
+  "coverage": "All of Denmark, outdoors: facilities and routes maintained by the municipalities — shelters, beaches, campsites, viewpoints, walking, cycling and riding routes",
+  "note": "All of Denmark is imported and refreshed weekly — about 16,000 outdoor facilities and 5,800 routes, with Danish descriptions translated."
  }
 ]

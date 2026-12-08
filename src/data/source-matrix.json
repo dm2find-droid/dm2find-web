@@ -320,6 +320,24 @@
       ]
     },
     {
+      "country": "Denmark",
+      "flag": "🇩🇰",
+      "eu": true,
+      "open": [
+        "GeoFA (udinaturen.dk)"
+      ],
+      "openNote": "Outdoor facilities and routes",
+      "guides": [],
+      "charging": [],
+      "bathing": [],
+      "routes": [
+        "GeoFA (udinaturen.dk)"
+      ],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "Ireland",
       "flag": "🇮🇪",
       "eu": true,
