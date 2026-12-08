@@ -1,0 +1,130 @@
+---
+/**
+ * "Open data already connected" — kaart van Europa op /platform, gekleurd per bron.
+ * Wordt bij elke build opnieuw getekend uit sources.json (status 'connected') en
+ * source-map.json; er staat niets met de hand in. Zie src/lib/sourcesMap.ts.
+ */
+import { buildSourcesMap } from '../lib/sourcesMap';
+import geo from '../data/map/europe.json';
+import sourceMap from '../data/source-map.json';
+
+interface Props {
+  sources: { id: string; name: string; geo: string; country: string; status: string }[];
+  dests: { dataSource: string | null; coords?: [number, number]; name: { en: string } }[];
+  title?: string;
+}
+const { sources, dests, title = 'Open tourism data already connected' } = Astro.props;
+
+const m = buildSourcesMap(geo as any, sources, (sourceMap as any).sources, dests as any);
+for (const w of m.warnings) console.warn('[SourcesMap] ' + w);
+
+const [W, H] = m.viewBox;
+const stamp = new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const euCount = m.legend.length;
+const desc = `Map of Europe in which ${euCount} connected open tourism data sources are coloured: ` +
+  m.legend.map((l) => `${l.name} (${l.where}${l.extra ? ', ' + l.extra : ''})`).join('; ') + '.';
+const ib = m.inset?.box;
+---
+<figure class="sm" data-sourcesmap>
+  <div class="sm-head">
+    <h2 class="sm-title">{title}</h2>
+    <p class="sm-sub">Coloured by source, drawn from the list of connected platforms. Status {stamp}.</p>
+  </div>
+
+  <div class="sm-body">
+    <svg class="sm-svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="sm-t sm-d" preserveAspectRatio="xMidYMid meet">
+      <title id="sm-t">{title}</title>
+      <desc id="sm-d">{desc}</desc>
+      <rect class="sm-sea" width={W} height={H} rx="14" />
+      <g class="sm-land">
+        {m.land.map((l) => (
+          <path d={l.d} class:list={['land', l.src && 'cov']} data-src={l.src ?? undefined} style={l.color ? `fill:${l.color}` : undefined}><title>{l.title}</title></path>
+        ))}
+        {m.regions.map((r) => (
+          <path d={r.d} class="land cov reg" data-src={r.src ?? undefined} style={`fill:${r.color}`}><title>{r.title}</title></path>
+        ))}
+      </g>
+      {m.points.length > 0 && (
+        <g class="sm-pts">
+          {m.points.map((p) => (
+            <circle cx={p.x.toFixed(1)} cy={p.y.toFixed(1)} r="4.6" class="cov pt" data-src={p.src} style={`fill:${(sourceMap as any).sources[p.src].color}`}><title>{p.title}</title></circle>
+          ))}
+        </g>
+      )}
+      {m.inset && ib && (
+        <g class="sm-inset">
+          <rect x={ib[0]} y={ib[1]} width={ib[2]} height={ib[3]} rx="6" class="sm-box" />
+          <text x={ib[0] + 8} y={ib[1] + 15} class="sm-boxlabel">Canary Islands</text>
+          <path d={m.inset.d} class:list={['land', m.inset.src && 'cov']} data-src={m.inset.src ?? undefined} style={m.inset.color ? `fill:${m.inset.color}` : undefined}><title>{m.inset.title}</title></path>
+        </g>
+      )}
+    </svg>
+
+    <ul class="sm-legend" aria-label="Connected sources">
+      {m.legend.map((l) => (
+        <li data-src={l.id}>
+          <a href={l.href}>
+            <span class="sw" style={`background:${l.color}`} aria-hidden="true"></span>
+            <span class="tx"><b>{l.name}</b> <span class="wh">· {l.where}{l.extra ? ` · ${l.extra}` : ''}</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  {m.outside.length > 0 && (
+    <p class="sm-out">
+      Also connected outside Europe:
+      {m.outside.map((o, i) => (<>{i > 0 ? ', ' : ' '}<a href={o.href}>{o.name}</a> ({o.geo})</>))}.
+    </p>
+  )}
+  <figcaption class="sm-foot">
+    Only platforms we read today are coloured. Partial coverage is drawn as it is: dots mark individual cities, regions are shaded as regions.
+    Borders: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>, equal-area projection.
+  </figcaption>
+</figure>
+
+<style>
+  .sm { margin: 3rem 0; }
+  .sm-title { font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
+  .sm-sub { margin-top: .4rem; color: var(--color-ink-3, #6b7280); font-size: .95rem; }
+  .sm-body { margin-top: 1.25rem; display: grid; gap: 1.25rem; align-items: start; }
+  @media (min-width: 900px) { .sm-body { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+  .sm-svg { width: 100%; height: auto; display: block; }
+  .sm-sea { fill: var(--color-paper-2, #eef2f5); }
+  .land { fill: #d9d4cb; stroke: #fff; stroke-width: .6; stroke-linejoin: round; transition: opacity .15s; }
+  .reg { stroke: #fff; stroke-width: .5; }
+  .pt { stroke: #fff; stroke-width: 1.4; transition: opacity .15s; }
+  .sm-box { fill: #fff; fill-opacity: .55; stroke: #8a8f98; stroke-width: 1; stroke-dasharray: 4 3; }
+  .sm-boxlabel { font: 600 11px/1 system-ui, sans-serif; fill: #3a3f47; }
+  .sm-legend { list-style: none; margin: 0; padding: 0; columns: 1; font-size: .875rem; }
+  @media (min-width: 560px) { .sm-legend { columns: 2; column-gap: 1.25rem; } }
+  @media (min-width: 900px) { .sm-legend { columns: 1; } }
+  .sm-legend li { break-inside: avoid; margin: 0 0 .15rem; }
+  .sm-legend a { display: flex; align-items: flex-start; gap: .55rem; padding: .28rem .4rem; border-radius: .5rem; text-decoration: none; color: inherit; }
+  .sm-legend a:hover, .sm-legend a:focus-visible { background: var(--color-paper-2, #f1f3f5); }
+  .sw { flex: none; width: .9rem; height: .9rem; margin-top: .22rem; border-radius: 3px; }
+  .wh { color: var(--color-ink-3, #6b7280); }
+  .sm-out, .sm-foot { margin-top: 1rem; font-size: .8rem; color: var(--color-ink-3, #6b7280); max-width: 46rem; }
+  .sm-out a, .sm-foot a { text-decoration: underline; }
+  /* hover/focus op een bron dempt de rest (zie script) */
+  .sm[data-hl] .cov:not(.on) { opacity: .28; }
+  .sm[data-hl] .land:not(.cov) { opacity: .65; }
+  @media (prefers-reduced-motion: reduce) { .land, .pt { transition: none; } }
+</style>
+
+<script>
+  /* Kleine verbetering: wijs je een bron aan in de legenda of op de kaart, dan licht die op. Zonder JS blijft alles zichtbaar. */
+  document.querySelectorAll<HTMLElement>('[data-sourcesmap]').forEach((root) => {
+    const on = (id: string | null) => {
+      root.querySelectorAll('.cov').forEach((el) => el.classList.toggle('on', !!id && (el as HTMLElement).dataset.src === id));
+      if (id) root.setAttribute('data-hl', id); else root.removeAttribute('data-hl');
+    };
+    root.querySelectorAll<HTMLElement>('li[data-src], .cov[data-src]').forEach((el) => {
+      el.addEventListener('mouseenter', () => on(el.dataset.src ?? null));
+      el.addEventListener('mouseleave', () => on(null));
+      el.addEventListener('focusin', () => on(el.dataset.src ?? null));
+      el.addEventListener('focusout', () => on(null));
+    });
+  });
+</script>

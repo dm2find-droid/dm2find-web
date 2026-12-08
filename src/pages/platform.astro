@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import EuBadges from '../components/EuBadges.astro';
 import SourceMatrix from '../components/SourceMatrix.astro';
+import SourcesMap from '../components/SourcesMap.astro';
 
 const sources = (await getCollection('sources')).map(e => e.data);
 /* De collectie komt alfabetisch op id terug; de tabel volgt de volgorde van
@@ -133,6 +134,7 @@ const chain = [
   </section>
 
   <div class="mx-auto max-w-6xl px-5">
+    <SourcesMap sources={tableRows} dests={dests} />
     <SourceMatrix />
   </div>
 
