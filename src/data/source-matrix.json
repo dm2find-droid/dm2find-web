@@ -401,6 +401,23 @@
       ]
     },
     {
+      "country": "Thailand",
+      "flag": "🇹🇭",
+      "eu": false,
+      "open": [
+        "TAT Data API"
+      ],
+      "guides": [
+        "Michelin"
+      ],
+      "charging": [],
+      "bathing": [],
+      "routes": [],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "Canada — Québec",
       "flag": "🇨🇦",
       "eu": false,
