@@ -370,6 +370,21 @@
       ]
     },
     {
+      "country": "Taiwan",
+      "flag": "🇹🇼",
+      "eu": false,
+      "open": [
+        "Taiwan Tourism Administration"
+      ],
+      "guides": [],
+      "charging": [],
+      "bathing": [],
+      "routes": [],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "Japan",
       "flag": "🇯🇵",
       "eu": false,

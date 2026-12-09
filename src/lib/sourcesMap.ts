@@ -4,21 +4,23 @@
  *   - sources.json     welke bron bestaat en of hij 'connected' is
  *   - source-map.json  welk gebied bij welke bron hoort en in welke kleur
  * Geen enkele bron staat hier hard in. Een bron die niet verbonden is, staat niet op de kaart.
- * De ondergrond (landen en regio's) is europe.json, gemaakt door scripts/build-eu-map.mjs.
+ * De ondergrond (landen en regio's) is europe.json of asia.json, gemaakt door scripts/build-source-maps.mjs.
+ * Elke bron hoort bij één kaart: `map` in source-map.json (standaard 'europe').
  */
 export interface Src { id: string; name: string; geo: string; country: string; status: string }
 export interface Dest { dataSource: string | null; coords?: [number, number]; name: { en: string } }
 interface Geo {
+  id?: string;
   viewBox: [number, number];
   proj: { lon0: number; lat0: number; scale: number; tx: number; ty: number };
   base: { id: string; name: string; d: string }[];
   regions: { id: string; iso: string; d: string }[];
   inset: { id: string; iso: string; d: string; box: [number, number, number, number] } | null;
 }
-interface Entry { color: string; where: string; areas?: string[]; points?: boolean; count?: boolean; noun?: [string, string] }
+interface Entry { map?: string; color: string; where: string; areas?: string[]; points?: boolean; count?: boolean; noun?: [string, string] }
 
 const rad = (d: number) => (d * Math.PI) / 180;
-/** Zelfde formules als scripts/build-eu-map.mjs (Lambert equal-area, 10°O 52°N). */
+/** Zelfde formules als scripts/build-source-maps.mjs (Lambert equal-area, 10°O 52°N). */
 export function project(geo: Geo, lon: number, lat: number): [number, number] {
   const { lon0, lat0, scale, tx, ty } = geo.proj;
   const l = rad(lon - lon0), p = rad(lat), p0 = rad(lat0);
@@ -28,7 +30,7 @@ export function project(geo: Geo, lon: number, lat: number): [number, number] {
   return [x * scale + tx, -y * scale + ty];
 }
 
-export function buildSourcesMap(geo: Geo, sources: Src[], map: Record<string, Entry>, dests: Dest[]) {
+export function buildSourcesMap(geo: Geo, sources: Src[], map: Record<string, Entry>, dests: Dest[], mapId = 'europe') {
   const warnings: string[] = [];
   const baseIds = new Set(geo.base.map((b) => b.id));
   const regionIds = new Set([...geo.regions.map((r) => r.id), ...(geo.inset ? [geo.inset.id] : [])]);
@@ -42,6 +44,7 @@ export function buildSourcesMap(geo: Geo, sources: Src[], map: Record<string, En
 
   for (const s of connected) {
     const e = map[s.id];
+    if (e && (e.map ?? 'europe') !== mapId) continue;        // staat op een andere kaart (bijv. Azië)
     const own = dests.filter((d) => d.dataSource === s.id);
     if (!e) {
       // Niet op de kaart: buiten de uitsnede is normaal (Korea, Japan, ...); in Europa is het een vergeten regel.

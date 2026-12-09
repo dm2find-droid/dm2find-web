@@ -5,23 +5,31 @@
  * source-map.json; er staat niets met de hand in. Zie src/lib/sourcesMap.ts.
  */
 import { buildSourcesMap } from '../lib/sourcesMap';
-import geo from '../data/map/europe.json';
+import europe from '../data/map/europe.json';
+import asia from '../data/map/asia.json';
 import sourceMap from '../data/source-map.json';
 
 interface Props {
   sources: { id: string; name: string; geo: string; country: string; status: string }[];
   dests: { dataSource: string | null; coords?: [number, number]; name: { en: string } }[];
   title?: string;
+  /** Welke kaart: 'europe' (standaard) of 'asia'. Per bron staat in source-map.json bij welke kaart hij hoort. */
+  map?: 'europe' | 'asia';
+  /** Tekstregel met verbonden bronnen die op geen enkele kaart passen (Québec). Alleen op de Europakaart zinvol. */
+  outside?: boolean;
 }
-const { sources, dests, title = 'Open tourism data already connected' } = Astro.props;
+const { sources, dests, map = 'europe', outside = map === 'europe' } = Astro.props;
+const geo = map === 'asia' ? asia : europe;
+const title = Astro.props.title ?? (map === 'asia' ? 'Open tourism data already connected in Asia' : 'Open tourism data already connected in Europe');
+const area = map === 'asia' ? 'Asia' : 'Europe';
 
-const m = buildSourcesMap(geo as any, sources, (sourceMap as any).sources, dests as any);
+const m = buildSourcesMap(geo as any, sources, (sourceMap as any).sources, dests as any, map);
 for (const w of m.warnings) console.warn('[SourcesMap] ' + w);
 
 const [W, H] = m.viewBox;
 const stamp = new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const euCount = m.legend.length;
-const desc = `Map of Europe in which ${euCount} connected open tourism data sources are coloured: ` +
+const desc = `Map of ${area} in which ${euCount} connected open tourism data sources are coloured: ` +
   m.legend.map((l) => `${l.name} (${l.where}${l.extra ? ', ' + l.extra : ''})`).join('; ') + '.';
 const ib = m.inset?.box;
 ---
@@ -32,9 +40,9 @@ const ib = m.inset?.box;
   </div>
 
   <div class="sm-body">
-    <svg class="sm-svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="sm-t sm-d" preserveAspectRatio="xMidYMid meet">
-      <title id="sm-t">{title}</title>
-      <desc id="sm-d">{desc}</desc>
+    <svg class="sm-svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby={`sm-t-${map} sm-d-${map}`} preserveAspectRatio="xMidYMid meet">
+      <title id={`sm-t-${map}`}>{title}</title>
+      <desc id={`sm-d-${map}`}>{desc}</desc>
       <rect class="sm-sea" width={W} height={H} rx="14" />
       <g class="sm-land">
         {m.land.map((l) => (
@@ -72,9 +80,9 @@ const ib = m.inset?.box;
     </ul>
   </div>
 
-  {m.outside.length > 0 && (
+  {outside && m.outside.length > 0 && (
     <p class="sm-out">
-      Also connected outside Europe:
+      Also connected outside Europe and Asia:
       {m.outside.map((o, i) => (<>{i > 0 ? ', ' : ' '}<a href={o.href}>{o.name}</a> ({o.geo})</>))}.
     </p>
   )}
