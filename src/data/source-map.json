@@ -45,7 +45,7 @@
     "visitestonia": { "color": "#b0714a", "where": "Estonia", "areas": ["country:EE"] },
     "kto": { "map": "asia", "color": "#3a7bd5", "where": "South Korea", "areas": ["country:KR"] },
     "taiwan": { "map": "asia", "color": "#e8743b", "where": "Taiwan", "areas": ["country:TW"] },
-    "thailand": { "map": "asia", "color": "#8e44ad", "where": "Thailand", "areas": ["country:TH"] },
+    "tat": { "map": "asia", "color": "#8e44ad", "where": "Thailand", "areas": ["country:TH"] },
     "japan-od": { "map": "asia", "color": "#d6336c", "where": "Tokyo, Osaka and Kyoto", "points": true }
   }
 }
