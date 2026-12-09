@@ -2062,8 +2062,8 @@
     "tenantId": "bangkok",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/bangkok",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "tat",
     "status": "live",
     "channels": [
       "webchat"

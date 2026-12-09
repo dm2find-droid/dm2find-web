@@ -262,6 +262,18 @@
   "attribution": "Taiwan Tourism Administration open data (Open Government Data License v1.0)"
  },
  {
+  "id": "tat",
+  "name": "Tourism Authority of Thailand (TAT) – TAT Data API",
+  "geo": "Thailand",
+  "country": "TH",
+  "url": "https://tatdataapi.io",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "Tourism Authority of Thailand (TAT) – TAT Data API",
+  "coverage": "All of Thailand: attractions, shops and markets, restaurants and accommodation from the national tourism directory, with Thai and English names",
+  "note": "Refreshed daily and matched against our existing Thai records so nothing is added twice. Restaurants and hotels TAT has not updated since 2019 stay switched off unless they match a record we already have."
+ },
+ {
   "id": "japan-od",
   "name": "Japanese local-government open data",
   "geo": "Japan",
