@@ -29,6 +29,13 @@ export const INSTAGRAM = {
   endpoint: `${N8N_WEBHOOK_BASE}/connect-instagram`,
 };
 
+export const X = {
+  // n8n checks the connection code and returns a signed sign-in link of the X service.
+  endpoint: `${N8N_WEBHOOK_BASE}/connect-x`,
+  // The only place the page may send the visitor to (x-chat-sidecar, PUBLIC_BASE_URL).
+  onboardPrefix: 'https://x.dm2find.ai/x/onboard/',
+};
+
 export const TELEGRAM = {
   endpoint: `${N8N_WEBHOOK_BASE}/connect-telegram`,
 };
@@ -193,6 +200,12 @@ export function messengerLink(...candidates: (string | undefined)[]): StatusLink
 export function instagramLink(username?: string): StatusLink | undefined {
   const m = String(username ?? '').trim().match(/^@?([A-Za-z0-9._]{1,30})$/);
   return m ? { href: `https://ig.me/m/${m[1]}`, label: `Open @${m[1]} in Instagram ↗` } : undefined;
+}
+
+/** The sign-in link the connect-x endpoint returns; only a link to DM2find's own X service is followed. */
+export function xOnboardLink(link?: string): string | undefined {
+  const s = String(link ?? '').trim();
+  return s.startsWith(X.onboardPrefix) && /^https:\/\/[^\s]+$/.test(s) ? s : undefined;
 }
 
 /** t.me link for a bot username as the connect endpoint returns it ("@yourbot" or "yourbot").

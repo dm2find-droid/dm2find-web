@@ -1,0 +1,92 @@
+---
+import ConnectLayout from '../../layouts/ConnectLayout.astro';
+import ConnectCodeField from '../../components/ConnectCodeField.astro';
+---
+<ConnectLayout title="Connect X">
+  <h1>Connect X</h1>
+  <p class="lead">Visitors who send your destination's X account a message get instant answers from your AI Travel Concierge, in X Chat (formerly Direct Messages).</p>
+
+  <section class="card">
+    <h2>1. Prepare your X account</h2>
+    <ol>
+      <li><strong>Sign in to X as your destination.</strong> Open <a href="https://x.com" target="_blank" rel="noopener">x.com</a> in this browser and check that you are signed in with the destination's own account, not a personal one. X connects the account that is signed in.</li>
+      <li><strong>Set up Chat.</strong> Open <strong>Chat</strong> in the menu of X. The first time, X asks you to create a <strong>PIN</strong>. Create it and remember it: you need it once in step 2. If you already use Chat, you have a PIN.</li>
+      <li><strong>Let visitors write to you.</strong> In X go to <strong>Settings and privacy → Privacy and safety → Direct Messages</strong> and switch on <strong>Receive messages from anyone</strong> (in the iPhone app: <em>Allow message requests from everyone</em>). Without this, only accounts you follow can start a chat.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>2. Connect it</h2>
+    <ConnectCodeField />
+    <button id="start" type="button">Connect with X</button>
+    <div id="status" class="status" hidden></div>
+    <ol class="after">
+      <li>X opens and asks you to authorise <strong>DM2find</strong>. Check the account name at the top, then choose <strong>Authorize app</strong>. DM2find may then see your profile, read and send messages for this account, and stay connected until you remove it.</li>
+      <li>You return to a DM2find page that says <strong>X is connected</strong>. Enter your Chat <strong>PIN</strong> there within 15 minutes and choose <strong>Turn on</strong>. X allows only a few wrong attempts, so do not guess. If you are not sure of the PIN, stop here and contact DM2find.</li>
+      <li>The page says <strong>Encrypted chats are on</strong>. You are done.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>Why the PIN?</h2>
+    <p>Chats on X are end-to-end encrypted: only the two accounts in a chat can read them. To answer for you, the concierge needs your account's chat keys. Your PIN is used <strong>once</strong> to unlock them and is not stored. DM2find stores the keys encrypted and uses them only to read what visitors send this account and to send the concierge's answers.</p>
+    <p>This means DM2find can read the chats of this X account for as long as it is connected. Use an account that is meant for visitor questions.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. Test it</h2>
+    <ol>
+      <li>From <strong>another</strong> X account, open your destination's profile and send a message, for example <code>hello</code>.</li>
+      <li>The concierge answers within seconds with a welcome. Ask a question, for example <em>museums near the station</em>.</li>
+      <li>Results arrive as a numbered list. X Chat has no buttons, so visitors answer with a <strong>number</strong> to open a result, see more, or change the language.</li>
+    </ol>
+    <p>A first message from someone you do not follow arrives as a message request. The concierge accepts it and answers; you do not have to do anything.</p>
+  </section>
+
+  <section class="card warn" role="note">
+    <h2>⚠ When to connect again</h2>
+    <p>The concierge <strong>stops answering</strong> on X when you <strong>change or reset your Chat PIN</strong>, or when you remove DM2find under <strong>Settings and privacy → Security and account access → Apps and sessions → Connected apps</strong>.</p>
+    <p>To restore it, open this page again with your DM2find connection link and click <strong>Connect with X</strong>. Keep this link. To disconnect for good, remove DM2find under Connected apps and tell us at sales@dm2find.ai.</p>
+  </section>
+</ConnectLayout>
+
+<style>
+  .card p { margin: 6px 0 0; }
+  .after { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); }
+  .after strong { color: var(--text); }
+  .warn { border-color: #f0c36d; background: #fff8e6; }
+  .warn h2 { color: #8a5a00; }
+  @media (prefers-color-scheme: dark) {
+    .warn { border-color: #7a5a1c; background: #2a2210; }
+    .warn h2 { color: #f3c969; }
+  }
+</style>
+
+<script>
+  import { X, getConnectCode, isValidConnectCode, rememberConnectCode, postJson, setStatus, xOnboardLink } from '../../lib/connect';
+
+  const input = document.getElementById('connect-code') as HTMLInputElement;
+  const button = document.getElementById('start') as HTMLButtonElement;
+  const status = document.getElementById('status') as HTMLElement;
+  input.value = getConnectCode();
+
+  button.addEventListener('click', async () => {
+    const code = input.value.trim();
+    if (!isValidConnectCode(code)) {
+      setStatus(status, 'error', 'Please enter the 32-character connection code from DM2find.');
+      return;
+    }
+    rememberConnectCode(code);
+    button.disabled = true;
+    setStatus(status, 'busy', 'Opening X…');
+    const r = await postJson(X.endpoint, { connect_code: code });
+    const link = r.success ? xOnboardLink(r.link) : undefined;
+    if (link) {
+      location.href = link;
+      return;
+    }
+    button.disabled = false;
+    setStatus(status, 'error', 'Could not start the connection.',
+      r.message ?? (r.success ? 'The server did not return a connection link. Please try again or contact DM2find.' : ''));
+  });
+</script>
