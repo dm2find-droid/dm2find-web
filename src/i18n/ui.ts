@@ -177,7 +177,7 @@ const en: Dict = {
   'country.social.wacall': 'WhatsApp · call',
   'country.social.wacall.sub': 'Open the chat, then tap the call button',
   'country.social.wa.text': "Hello! What's on in {country} this weekend?",
-  'country.social.note': 'WhatsApp messages and calls run on ElevenLabs; Messenger, Instagram and Telegram on OpenAI — US AI, not the EU chain. LINE, KakaoTalk and Zalo run on the EU chain (Scaleway and Mistral). The chat button above is the EU edition.',
+  'country.social.note': 'WhatsApp messages and calls run on ElevenLabs; Messenger, Instagram and Telegram on OpenAI — US AI, not the EU chain. LINE, KakaoTalk, Zalo and X run on the EU chain (Scaleway and Mistral). The chat button above is the EU edition.',
 };
 
 const fr: Dict = {
@@ -310,7 +310,7 @@ const fr: Dict = {
   'country.social.wacall': 'WhatsApp · appel',
   'country.social.wacall.sub': 'Ouvrez la conversation, puis touchez le bouton d’appel',
   'country.social.wa.text': 'Bonjour ! Que se passe-t-il en {country} ce week-end ?',
-  'country.social.note': 'Messages et appels WhatsApp via ElevenLabs ; Messenger, Instagram et Telegram via OpenAI — IA américaine, hors chaîne UE. LINE, KakaoTalk et Zalo passent par la chaîne UE (Scaleway et Mistral). Le bouton de chat ci-dessus est l’édition UE.',
+  'country.social.note': 'Messages et appels WhatsApp via ElevenLabs ; Messenger, Instagram et Telegram via OpenAI — IA américaine, hors chaîne UE. LINE, KakaoTalk, Zalo et X passent par la chaîne UE (Scaleway et Mistral). Le bouton de chat ci-dessus est l’édition UE.',
 };
 
 const de: Dict = {
@@ -443,7 +443,7 @@ const de: Dict = {
   'country.social.wacall': 'WhatsApp · Anruf',
   'country.social.wacall.sub': 'Chat öffnen, dann auf den Anruf-Button tippen',
   'country.social.wa.text': 'Hallo! Was ist dieses Wochenende in {country} los?',
-  'country.social.note': 'WhatsApp-Nachrichten und -Anrufe über ElevenLabs; Messenger, Instagram und Telegram über OpenAI — US-KI, nicht die EU-Kette. LINE, KakaoTalk und Zalo laufen über die EU-Kette (Scaleway und Mistral). Der Chat-Button oben ist die EU-Edition.',
+  'country.social.note': 'WhatsApp-Nachrichten und -Anrufe über ElevenLabs; Messenger, Instagram und Telegram über OpenAI — US-KI, nicht die EU-Kette. LINE, KakaoTalk, Zalo und X laufen über die EU-Kette (Scaleway und Mistral). Der Chat-Button oben ist die EU-Edition.',
 };
 
 const nl: Dict = {
@@ -576,7 +576,7 @@ const nl: Dict = {
   'country.social.wacall': 'WhatsApp · bellen',
   'country.social.wacall.sub': 'Open de chat en tik op de belknop',
   'country.social.wa.text': 'Hallo! Wat is er dit weekend te doen in {country}?',
-  'country.social.note': 'WhatsApp-berichten en -gesprekken via ElevenLabs; Messenger, Instagram en Telegram via OpenAI — Amerikaanse AI, niet de EU-keten. LINE, KakaoTalk en Zalo draaien op de EU-keten (Scaleway en Mistral). De chatknop hierboven is de EU-editie.',
+  'country.social.note': 'WhatsApp-berichten en -gesprekken via ElevenLabs; Messenger, Instagram en Telegram via OpenAI — Amerikaanse AI, niet de EU-keten. LINE, KakaoTalk, Zalo en X draaien op de EU-keten (Scaleway en Mistral). De chatknop hierboven is de EU-editie.',
 };
 
 const es: Dict = {
@@ -709,7 +709,7 @@ const es: Dict = {
   'country.social.wacall': 'WhatsApp · llamada',
   'country.social.wacall.sub': 'Abra el chat y toque el botón de llamada',
   'country.social.wa.text': '¡Hola! ¿Qué hay este fin de semana en {country}?',
-  'country.social.note': 'Mensajes y llamadas de WhatsApp con ElevenLabs; Messenger, Instagram y Telegram con OpenAI — IA de EE. UU., fuera de la cadena UE. LINE, KakaoTalk y Zalo funcionan con la cadena UE (Scaleway y Mistral). El botón de chat de arriba es la edición UE.',
+  'country.social.note': 'Mensajes y llamadas de WhatsApp con ElevenLabs; Messenger, Instagram y Telegram con OpenAI — IA de EE. UU., fuera de la cadena UE. LINE, KakaoTalk, Zalo y X funcionan con la cadena UE (Scaleway y Mistral). El botón de chat de arriba es la edición UE.',
 };
 
 
@@ -843,7 +843,7 @@ const it: Dict = {
   'country.social.wacall': 'WhatsApp · chiamata',
   'country.social.wacall.sub': 'Apra la chat, poi tocchi il pulsante di chiamata',
   'country.social.wa.text': 'Ciao! Cosa c’è questo fine settimana in {country}?',
-  'country.social.note': 'Messaggi e chiamate WhatsApp su ElevenLabs; Messenger, Instagram e Telegram su OpenAI — IA statunitense, fuori dalla catena UE. LINE, KakaoTalk e Zalo funzionano sulla catena UE (Scaleway e Mistral). Il pulsante di chat qui sopra è l’edizione UE.',
+  'country.social.note': 'Messaggi e chiamate WhatsApp su ElevenLabs; Messenger, Instagram e Telegram su OpenAI — IA statunitense, fuori dalla catena UE. LINE, KakaoTalk, Zalo e X funzionano sulla catena UE (Scaleway e Mistral). Il pulsante di chat qui sopra è l’edizione UE.',
 };
 
 const zh: Dict = {
@@ -976,7 +976,7 @@ const zh: Dict = {
   'country.social.wacall': 'WhatsApp · 通话',
   'country.social.wacall.sub': '打开对话后点按通话按钮',
   'country.social.wa.text': '你好！{country}这个周末有什么活动？',
-  'country.social.note': 'WhatsApp 消息和通话由 ElevenLabs 处理；Messenger、Instagram 和 Telegram 由 OpenAI 处理，属于美国 AI，不在欧盟链路上。LINE、KakaoTalk 和 Zalo 运行在欧盟链路上（Scaleway 和 Mistral）。上方的聊天按钮是欧盟版。',
+  'country.social.note': 'WhatsApp 消息和通话由 ElevenLabs 处理；Messenger、Instagram 和 Telegram 由 OpenAI 处理，属于美国 AI，不在欧盟链路上。LINE、KakaoTalk、Zalo 和 X 运行在欧盟链路上（Scaleway 和 Mistral）。上方的聊天按钮是欧盟版。',
 };
 
 const ja: Dict = {
@@ -1109,7 +1109,7 @@ const ja: Dict = {
   'country.social.wacall': 'WhatsApp · 通話',
   'country.social.wacall.sub': 'チャットを開いて通話ボタンをタップ',
   'country.social.wa.text': 'こんにちは！今週末の{country}のイベントは？',
-  'country.social.note': 'WhatsAppのメッセージと通話はElevenLabs、Messenger・Instagram・TelegramはOpenAI（米国のAI）で処理され、EUの処理の流れではありません。LINE・KakaoTalk・ZaloはEUの処理の流れ（ScalewayとMistral）で動作します。上のチャットボタンはEU版です。',
+  'country.social.note': 'WhatsAppのメッセージと通話はElevenLabs、Messenger・Instagram・TelegramはOpenAI（米国のAI）で処理され、EUの処理の流れではありません。LINE・KakaoTalk・Zalo・XはEUの処理の流れ（ScalewayとMistral）で動作します。上のチャットボタンはEU版です。',
 };
 
 const ko: Dict = {
@@ -1242,7 +1242,7 @@ const ko: Dict = {
   'country.social.wacall': 'WhatsApp · 통화',
   'country.social.wacall.sub': '채팅을 연 뒤 통화 버튼을 누르세요',
   'country.social.wa.text': '안녕하세요! 이번 주말 {country}에 어떤 행사가 있나요?',
-  'country.social.note': 'WhatsApp 메시지와 통화는 ElevenLabs, Messenger·Instagram·Telegram은 OpenAI(미국 AI)로 처리되며 EU 처리 체계가 아닙니다. LINE·카카오톡·Zalo는 EU 처리 체계(Scaleway, Mistral)로 운영됩니다. 위의 채팅 버튼은 EU 에디션입니다.',
+  'country.social.note': 'WhatsApp 메시지와 통화는 ElevenLabs, Messenger·Instagram·Telegram은 OpenAI(미국 AI)로 처리되며 EU 처리 체계가 아닙니다. LINE·카카오톡·Zalo·X는 EU 처리 체계(Scaleway, Mistral)로 운영됩니다. 위의 채팅 버튼은 EU 에디션입니다.',
 };
 
 

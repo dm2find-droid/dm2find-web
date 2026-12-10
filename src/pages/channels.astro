@@ -32,6 +32,7 @@ const live = frSocial ? [
   ...(frSocial.lineUrl ? [{ n: 'LINE', sub: frSocial.lineUrl.replace(/^https?:\/\//, ''), href: frSocial.lineUrl }] : []),
   ...(frSocial.kakaoUrl ? [{ n: 'KakaoTalk', sub: frSocial.kakaoId ? '@' + frSocial.kakaoId : frSocial.kakaoUrl.replace(/^https?:\/\//, ''), href: frSocial.kakaoUrl }] : []),
   ...(frSocial.zaloUrl ? [{ n: 'Zalo', sub: frSocial.zaloName || frSocial.zaloUrl.replace(/^https?:\/\//, ''), href: frSocial.zaloUrl }] : []),
+  ...(frSocial.x ? [{ n: 'X', sub: '@' + frSocial.x, href: `https://x.com/${frSocial.x}` }] : []),
 ] : [];
 const COUNT = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'];
 const liveCount = COUNT[live.length] ?? String(live.length);
@@ -73,7 +74,7 @@ const tips = (tipsRaw as any).videos.map((v: any) => ({
     </p>
     <p class="mt-4 text-sm text-(--color-ink-2)">
       Already a DM2find destination? <a href="/connect" class="font-semibold text-(--color-pine) underline underline-offset-2">Connect your own accounts →</a>
-      WhatsApp, Messenger, Instagram, Telegram, WeChat, LINE, KakaoTalk and Zalo, each in a few minutes, with the connection code from your onboarding email.
+      WhatsApp, Messenger, Instagram, Telegram, WeChat, LINE, KakaoTalk, Zalo and X, each in a few minutes, with the connection code from your onboarding email.
     </p>
 
     <div class="mt-10 grid gap-8 lg:grid-cols-2">
@@ -176,7 +177,7 @@ const tips = (tipsRaw as any).videos.map((v: any) => ({
           <p class="mt-3 text-xs text-(--color-ink-3)">
             Ask about any place in France; answers come from DATAtourisme. WhatsApp messages and calls run on
             ElevenLabs; Messenger, Instagram and Telegram on OpenAI through our own n8n in Germany — US AI, so not the
-            EU chain. LINE, KakaoTalk and Zalo run on the EU chain: Scaleway and Mistral. The full EU edition is the
+            EU chain. LINE, KakaoTalk, Zalo and X run on the EU chain: Scaleway and Mistral. The full EU edition is the
             <a href="/countries/fr" class="underline underline-offset-2">France web chat</a>.
           </p>
         </div>

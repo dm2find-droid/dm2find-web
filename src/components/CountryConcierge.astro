@@ -40,6 +40,7 @@ interface Props {
       kakaoId?: string;         // zoek-ID van het kanaal, zonder @
       zaloUrl?: string;         // deellink van de Zalo-bot
       zaloName?: string;        // naam van de Zalo-bot zoals bezoekers hem zien
+      x?: string;               // X-handle zonder @, voor x.com/<handle>
       facebookUrl?: string;
       instagramUrl?: string;
     } | null;
@@ -74,6 +75,7 @@ const social = c?.social
       ...(c.social.lineUrl ? [{ k: 'line', label: 'LINE', sub: c.social.lineUrl.replace(/^https?:\/\//, ''), href: c.social.lineUrl }] : []),
       ...(c.social.kakaoUrl ? [{ k: 'kakao', label: 'KakaoTalk', sub: c.social.kakaoId ? '@' + c.social.kakaoId : c.social.kakaoUrl.replace(/^https?:\/\//, ''), href: c.social.kakaoUrl }] : []),
       ...(c.social.zaloUrl ? [{ k: 'zalo', label: 'Zalo', sub: c.social.zaloName || c.social.zaloUrl.replace(/^https?:\/\//, ''), href: c.social.zaloUrl }] : []),
+      ...(c.social.x ? [{ k: 'x', label: 'X', sub: '@' + c.social.x, href: `https://x.com/${c.social.x}` }] : []),
     ]
   : [];
 ---
@@ -142,6 +144,9 @@ const social = c?.social
                   )}
                   {s.k === 'zalo' && (
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c-5 0-9 3.6-9 8 0 2.4 1.2 4.6 3.1 6L5.5 21l3.9-1.9c.8.2 1.7.4 2.6.4 5 0 9-3.6 9-8s-4-8-9-8Z" /><path d="M9 9.5h4.5L9 14h4.5" /></svg>
+                  )}
+                  {s.k === 'x' && (
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
                   )}
                   {s.k === 'instagram' && (
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="3.8" /><circle cx="17.3" cy="6.7" r=".8" fill="currentColor" /></svg>
