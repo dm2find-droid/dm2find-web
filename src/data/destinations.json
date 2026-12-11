@@ -104,7 +104,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 28,
+      "events": 27,
       "trails": 24,
       "swimming": 22,
       "walkNodes": 376,
@@ -190,7 +190,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 45,
+      "events": 44,
       "trails": 146,
       "swimming": 4,
       "attractions": 371,
@@ -276,10 +276,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 60,
+      "events": 63,
       "trails": 62,
       "swimming": 3,
-      "attractions": 100,
+      "attractions": 99,
       "restaurants": 59
     },
     "enrichments": [],
@@ -319,10 +319,10 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 272,
+      "events": 268,
       "trails": 109,
       "swimming": 25,
-      "attractions": 1767,
+      "attractions": 1768,
       "restaurants": 724
     },
     "enrichments": [],
@@ -574,7 +574,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 6,
+      "events": 5,
       "swimming": 26,
       "attractions": 145,
       "restaurants": 23
@@ -662,11 +662,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 101,
+      "events": 99,
       "trails": 105,
       "swimming": 1,
       "attractions": 293,
-      "restaurants": 68
+      "restaurants": 69
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -835,7 +835,7 @@
     "languages": [],
     "inventory": {
       "golf": 7,
-      "events": 101,
+      "events": 100,
       "trails": 31,
       "swimming": 22,
       "walkNodes": 614,
@@ -881,7 +881,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 102,
+      "events": 101,
       "trails": 59,
       "swimming": 5,
       "cycleNodes": 12,
@@ -929,7 +929,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 259,
+      "events": 257,
       "trails": 7,
       "swimming": 60,
       "walkNodes": 471,
@@ -976,7 +976,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 265,
+      "events": 263,
       "trails": 10,
       "swimming": 58,
       "districts": 110,
@@ -1068,7 +1068,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 125,
+      "events": 122,
       "trails": 34,
       "swimming": 16,
       "attractions": 455,
@@ -1115,7 +1115,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 109,
+      "events": 107,
       "trails": 117,
       "swimming": 7,
       "attractions": 490,
@@ -1158,7 +1158,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 2,
+      "events": 1,
       "trails": 41,
       "swimming": 19,
       "attractions": 598,
@@ -1201,11 +1201,11 @@
     "languages": [],
     "inventory": {
       "golf": 15,
-      "events": 23,
+      "events": 22,
       "trails": 20,
       "swimming": 101,
-      "attractions": 788,
-      "restaurants": 902
+      "attractions": 789,
+      "restaurants": 901
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1421,10 +1421,10 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 310,
+      "events": 303,
       "trails": 137,
       "swimming": 18,
-      "attractions": 2261,
+      "attractions": 2260,
       "restaurants": 768
     },
     "enrichments": [],
@@ -1463,7 +1463,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 97,
+      "events": 98,
       "trails": 79,
       "swimming": 6,
       "attractions": 547,
@@ -1590,7 +1590,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 81,
+      "events": 83,
       "trails": 25,
       "swimming": 21,
       "walkNodes": 731,
@@ -1636,7 +1636,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 46,
+      "events": 44,
       "trails": 14,
       "swimming": 11,
       "cycleNodes": 18,
@@ -1725,11 +1725,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 299,
+      "events": 355,
       "trails": 47,
       "swimming": 8,
-      "attractions": 738,
-      "restaurants": 347
+      "attractions": 737,
+      "restaurants": 346
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -1810,7 +1810,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 92,
+      "events": 93,
       "trails": 10,
       "swimming": 8,
       "attractions": 204,
@@ -1853,7 +1853,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 4,
+      "events": 9,
       "trails": 43,
       "swimming": 7,
       "attractions": 211,
@@ -1896,7 +1896,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 12,
+      "events": 11,
       "trails": 46,
       "swimming": 15,
       "attractions": 1000,
@@ -1939,7 +1939,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 116,
+      "events": 114,
       "trails": 30,
       "swimming": 3,
       "attractions": 323,
@@ -1981,10 +1981,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 189,
+      "events": 186,
       "trails": 126,
       "swimming": 12,
-      "attractions": 338,
+      "attractions": 340,
       "restaurants": 252
     },
     "enrichments": [],
@@ -2024,7 +2024,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 128,
+      "events": 127,
       "trails": 75,
       "swimming": 14,
       "attractions": 1516,
@@ -2110,7 +2110,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 450,
+      "events": 324,
       "swimming": 17,
       "districts": 73,
       "attractions": 438,
@@ -2243,7 +2243,7 @@
     "languages": [],
     "inventory": {
       "golf": 10,
-      "events": 683,
+      "events": 669,
       "trails": 95,
       "swimming": 71,
       "attractions": 1331,
@@ -2287,7 +2287,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 162,
+      "events": 160,
       "trails": 66,
       "swimming": 9,
       "attractions": 379,
@@ -2331,10 +2331,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 101,
+      "events": 102,
       "trails": 66,
       "swimming": 8,
-      "attractions": 1035,
+      "attractions": 1029,
       "restaurants": 220
     },
     "enrichments": [],
@@ -2373,7 +2373,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 37,
+      "events": 36,
       "trails": 106,
       "swimming": 4,
       "attractions": 158,
@@ -2646,7 +2646,7 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 639,
+      "events": 625,
       "trails": 100,
       "swimming": 61,
       "attractions": 1148,
@@ -2690,7 +2690,7 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 638,
+      "events": 622,
       "trails": 125,
       "swimming": 62,
       "attractions": 1280,
@@ -3047,10 +3047,10 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 882,
+      "events": 898,
       "trails": 148,
       "swimming": 72,
-      "attractions": 2560,
+      "attractions": 2559,
       "restaurants": 1298
     },
     "enrichments": [],
@@ -3133,7 +3133,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 84,
+      "events": 86,
       "trails": 7,
       "swimming": 1,
       "attractions": 147,
@@ -3176,7 +3176,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 119,
+      "events": 118,
       "trails": 75,
       "swimming": 13,
       "attractions": 571,
@@ -3265,7 +3265,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 326,
+      "events": 324,
       "trails": 103,
       "swimming": 37,
       "attractions": 172,
@@ -3467,10 +3467,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 4261,
+      "events": 4330,
       "swimming": 390,
-      "attractions": 9409,
-      "restaurants": 5919
+      "attractions": 9416,
+      "restaurants": 5922
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3509,7 +3509,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 13,
+      "events": 11,
       "attractions": 68,
       "restaurants": 313
     },
@@ -3646,11 +3646,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 376,
+      "events": 371,
       "trails": 87,
       "swimming": 26,
-      "attractions": 660,
-      "restaurants": 222
+      "attractions": 659,
+      "restaurants": 224
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3688,7 +3688,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 263,
+      "events": 259,
       "trails": 85,
       "swimming": 12,
       "attractions": 513,
@@ -3731,11 +3731,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 376,
+      "events": 371,
       "trails": 87,
       "swimming": 26,
-      "attractions": 660,
-      "restaurants": 222
+      "attractions": 659,
+      "restaurants": 224
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3781,7 +3781,7 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 513,
+      "events": 500,
       "trails": 110,
       "swimming": 48,
       "attractions": 962,
@@ -3826,8 +3826,8 @@
       "golf": 18,
       "trails": 20,
       "swimming": 104,
-      "attractions": 653,
-      "restaurants": 614
+      "attractions": 654,
+      "restaurants": 613
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -3866,7 +3866,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 4,
+      "events": 9,
       "trails": 43,
       "swimming": 7,
       "attractions": 211,
@@ -3952,7 +3952,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 92,
+      "events": 93,
       "trails": 10,
       "swimming": 8,
       "attractions": 204,
@@ -3995,7 +3995,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 11,
+      "events": 10,
       "swimming": 27,
       "attractions": 130,
       "restaurants": 9
@@ -4123,7 +4123,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 48,
+      "events": 47,
       "trails": 16,
       "attractions": 104,
       "restaurants": 48
@@ -4208,7 +4208,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 68,
+      "events": 65,
       "trails": 106,
       "swimming": 8,
       "attractions": 836,
@@ -4251,7 +4251,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 109,
+      "events": 107,
       "trails": 117,
       "swimming": 7,
       "attractions": 490,
@@ -4294,7 +4294,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 134,
+      "events": 131,
       "trails": 12,
       "swimming": 36,
       "attractions": 327,
@@ -4336,7 +4336,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 97,
+      "events": 98,
       "trails": 79,
       "swimming": 6,
       "attractions": 547,
@@ -4422,7 +4422,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 109,
+      "events": 107,
       "trails": 24,
       "swimming": 1,
       "attractions": 88,
@@ -4465,7 +4465,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 118,
+      "events": 114,
       "trails": 18,
       "swimming": 5,
       "attractions": 139,
@@ -4509,10 +4509,10 @@
     "inventory": {
       "golf": 11,
       "events": 25,
-      "trails": 37,
+      "trails": 41,
       "swimming": 4,
-      "attractions": 348,
-      "restaurants": 230
+      "attractions": 349,
+      "restaurants": 231
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -4550,7 +4550,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 54,
+      "events": 53,
       "trails": 58,
       "swimming": 2,
       "attractions": 713,
@@ -4593,7 +4593,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 84,
+      "events": 86,
       "trails": 7,
       "swimming": 1,
       "attractions": 147,
@@ -4713,7 +4713,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 23,
+      "events": 19,
       "trails": 40,
       "swimming": 10,
       "attractions": 491,
@@ -4760,7 +4760,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 194,
+      "events": 193,
       "trails": 192,
       "swimming": 6,
       "attractions": 650,
@@ -4805,7 +4805,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 167,
+      "events": 165,
       "trails": 80,
       "swimming": 10,
       "attractions": 363,
@@ -4991,7 +4991,7 @@
     "languages": [],
     "inventory": {
       "golf": 13,
-      "events": 45,
+      "events": 43,
       "swimming": 6,
       "attractions": 170,
       "restaurants": 110
@@ -5034,7 +5034,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 108,
+      "events": 106,
       "trails": 148,
       "swimming": 15,
       "attractions": 499,
@@ -5157,7 +5157,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 119,
+      "events": 118,
       "trails": 75,
       "swimming": 13,
       "attractions": 573,
@@ -5200,7 +5200,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 362,
+      "events": 361,
       "trails": 243,
       "swimming": 33,
       "attractions": 200,
@@ -5242,7 +5242,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 158,
+      "events": 155,
       "trails": 127,
       "swimming": 9,
       "attractions": 329,
@@ -5367,11 +5367,11 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 686,
+      "events": 680,
       "trails": 44,
       "swimming": 26,
-      "attractions": 741,
-      "restaurants": 392
+      "attractions": 742,
+      "restaurants": 391
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -5461,7 +5461,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 66,
+      "events": 68,
       "trails": 14,
       "swimming": 36,
       "walkNodes": 464,
@@ -5599,7 +5599,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 109,
+      "events": 106,
       "trails": 130,
       "swimming": 10,
       "attractions": 504,
@@ -5642,7 +5642,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 205,
+      "events": 204,
       "trails": 70,
       "swimming": 9,
       "attractions": 188,
@@ -5728,7 +5728,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 119,
+      "events": 118,
       "trails": 75,
       "swimming": 13,
       "attractions": 573,
@@ -5905,7 +5905,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 125,
+      "events": 124,
       "trails": 4,
       "swimming": 25,
       "walkNodes": 437,
@@ -6045,10 +6045,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 256,
+      "events": 250,
       "trails": 54,
       "swimming": 9,
-      "attractions": 1430,
+      "attractions": 1429,
       "restaurants": 497
     },
     "enrichments": [],
@@ -6089,7 +6089,7 @@
     "languages": [],
     "inventory": {
       "golf": 54,
-      "events": 394,
+      "events": 356,
       "swimming": 11,
       "attractions": 738,
       "restaurants": 479
@@ -6307,7 +6307,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 54,
+      "events": 56,
       "trails": 28,
       "swimming": 23,
       "walkNodes": 445,
@@ -6354,7 +6354,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 6,
+      "events": 5,
       "swimming": 21,
       "attractions": 91,
       "restaurants": 7
@@ -6443,7 +6443,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 54,
+      "events": 53,
       "trails": 36,
       "swimming": 1,
       "attractions": 526,
@@ -6486,7 +6486,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 92,
+      "events": 91,
       "trails": 168,
       "swimming": 5,
       "attractions": 226,
@@ -6529,7 +6529,7 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 4,
+      "events": 3,
       "trails": 15,
       "swimming": 24,
       "attractions": 606,
@@ -6615,7 +6615,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 80,
+      "events": 79,
       "trails": 28,
       "swimming": 8,
       "attractions": 142,
@@ -6658,7 +6658,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 109,
+      "events": 107,
       "trails": 24,
       "swimming": 1,
       "attractions": 88,
@@ -6700,11 +6700,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 61,
+      "events": 60,
       "trails": 26,
       "swimming": 2,
-      "attractions": 98,
-      "restaurants": 41
+      "attractions": 99,
+      "restaurants": 42
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6743,7 +6743,7 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 4,
+      "events": 3,
       "trails": 15,
       "swimming": 24,
       "attractions": 606,
@@ -6786,11 +6786,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 23,
+      "events": 22,
       "trails": 21,
       "swimming": 70,
       "attractions": 825,
-      "restaurants": 875
+      "restaurants": 876
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -6827,7 +6827,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 52,
+      "events": 50,
       "trails": 32,
       "swimming": 1,
       "attractions": 132,
@@ -6951,7 +6951,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 20,
+      "events": 10,
       "swimming": 15,
       "attractions": 64,
       "restaurants": 14
@@ -6995,7 +6995,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 161,
+      "events": 157,
       "trails": 199,
       "swimming": 32,
       "attractions": 182,
@@ -7375,7 +7375,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 8,
+      "events": 7,
       "trails": 1,
       "swimming": 13,
       "attractions": 429,
@@ -7605,7 +7605,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 81,
+      "events": 51,
       "swimming": 1,
       "attractions": 80,
       "restaurants": 19
@@ -7692,7 +7692,7 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 108,
+      "events": 107,
       "trails": 27,
       "swimming": 51,
       "walkNodes": 584,
@@ -7739,7 +7739,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 78,
+      "events": 82,
       "swimming": 22,
       "attractions": 1093,
       "restaurants": 830
@@ -7917,7 +7917,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 217,
+      "events": 216,
       "trails": 174,
       "swimming": 16,
       "attractions": 876,
@@ -7963,8 +7963,8 @@
       "events": 20,
       "trails": 27,
       "swimming": 75,
-      "attractions": 716,
-      "restaurants": 664
+      "attractions": 717,
+      "restaurants": 663
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -8243,7 +8243,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 252,
+      "events": 250,
       "trails": 23,
       "swimming": 44,
       "walkNodes": 544,
@@ -8290,7 +8290,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 309,
+      "events": 306,
       "trails": 205,
       "swimming": 12,
       "attractions": 882,
@@ -8522,7 +8522,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 142,
+      "events": 140,
       "trails": 156,
       "swimming": 5,
       "attractions": 397,
@@ -8649,7 +8649,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 471,
+      "events": 466,
       "swimming": 26,
       "attractions": 617,
       "restaurants": 473
@@ -8732,7 +8732,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 54,
+      "events": 53,
       "trails": 58,
       "swimming": 2,
       "attractions": 713,
@@ -8775,7 +8775,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 46,
+      "events": 45,
       "trails": 26,
       "swimming": 5,
       "attractions": 147,
@@ -8817,7 +8817,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 2,
+      "events": 1,
       "trails": 41,
       "swimming": 19,
       "attractions": 598,
@@ -8901,7 +8901,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 167,
+      "events": 163,
       "trails": 4,
       "swimming": 1,
       "cycleNodes": 162,
@@ -8945,7 +8945,7 @@
     "languages": [],
     "inventory": {
       "golf": 16,
-      "events": 15,
+      "events": 14,
       "trails": 34,
       "swimming": 77,
       "attractions": 3427,
@@ -9079,7 +9079,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 207,
+      "events": 203,
       "trails": 75,
       "swimming": 26,
       "attractions": 663,
@@ -9129,7 +9129,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 476,
+      "events": 469,
       "trails": 51,
       "swimming": 40,
       "attractions": 536,
@@ -9172,7 +9172,7 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 85,
+      "events": 84,
       "trails": 32,
       "swimming": 22,
       "walkNodes": 701,
@@ -9226,7 +9226,7 @@
     "languages": [],
     "inventory": {
       "golf": 12,
-      "events": 109,
+      "events": 108,
       "trails": 27,
       "swimming": 51,
       "walkNodes": 594,
@@ -9271,11 +9271,11 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 607,
+      "events": 602,
       "trails": 39,
       "swimming": 22,
-      "attractions": 615,
-      "restaurants": 331
+      "attractions": 616,
+      "restaurants": 330
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -9746,7 +9746,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 118,
+      "events": 114,
       "trails": 18,
       "swimming": 5,
       "attractions": 139,
@@ -9789,7 +9789,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 167,
+      "events": 164,
       "trails": 73,
       "swimming": 8,
       "attractions": 170,
@@ -9832,7 +9832,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 390,
+      "events": 384,
       "swimming": 5,
       "attractions": 667,
       "restaurants": 344
@@ -10213,7 +10213,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 210,
+      "events": 209,
       "trails": 107,
       "swimming": 8,
       "attractions": 363,
@@ -10348,10 +10348,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 3596,
+      "events": 3625,
       "swimming": 575,
-      "attractions": 11517,
-      "restaurants": 5579
+      "attractions": 11522,
+      "restaurants": 5580
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -10475,7 +10475,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 13,
+      "events": 12,
       "swimming": 1,
       "attractions": 100,
       "restaurants": 49
@@ -10730,7 +10730,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 134,
+      "events": 131,
       "trails": 12,
       "swimming": 36,
       "attractions": 327,
@@ -10773,7 +10773,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 95,
+      "events": 93,
       "trails": 12,
       "swimming": 6,
       "attractions": 349,
@@ -10858,10 +10858,10 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 60,
+      "events": 63,
       "trails": 62,
       "swimming": 3,
-      "attractions": 100,
+      "attractions": 99,
       "restaurants": 59
     },
     "enrichments": [],
@@ -10944,7 +10944,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 80,
+      "events": 79,
       "trails": 30,
       "swimming": 1,
       "attractions": 197,
@@ -10987,7 +10987,7 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 573,
+      "events": 570,
       "trails": 12,
       "swimming": 2,
       "attractions": 584,
@@ -11030,7 +11030,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 380,
+      "events": 377,
       "trails": 179,
       "swimming": 8,
       "attractions": 370,
@@ -11298,7 +11298,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 13,
+      "events": 12,
       "attractions": 51,
       "restaurants": 336
     },
@@ -11472,7 +11472,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 167,
+      "events": 163,
       "trails": 4,
       "swimming": 1,
       "cycleNodes": 161,
@@ -11566,7 +11566,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 416,
+      "events": 410,
       "trails": 149,
       "swimming": 12,
       "attractions": 647,
@@ -11695,7 +11695,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 68,
+      "events": 66,
       "trails": 119,
       "swimming": 4,
       "attractions": 337,
@@ -11780,7 +11780,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 210,
+      "events": 209,
       "trails": 107,
       "swimming": 8,
       "attractions": 363,
@@ -11863,7 +11863,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 263,
+      "events": 259,
       "trails": 85,
       "swimming": 12,
       "attractions": 513,
@@ -11906,7 +11906,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 45,
+      "events": 44,
       "trails": 146,
       "swimming": 4,
       "attractions": 371,
@@ -11949,7 +11949,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 299,
+      "events": 296,
       "trails": 51,
       "swimming": 2,
       "attractions": 1376,
@@ -12214,7 +12214,7 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 12,
+      "events": 11,
       "trails": 45,
       "swimming": 14,
       "districts": 21,
@@ -12315,7 +12315,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 183,
+      "events": 182,
       "trails": 143,
       "swimming": 12,
       "attractions": 680,
@@ -12357,7 +12357,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 1132,
+      "events": 1101,
       "swimming": 56,
       "attractions": 2377,
       "restaurants": 175
@@ -12447,7 +12447,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 136,
+      "events": 135,
       "trails": 37,
       "attractions": 153,
       "restaurants": 68
@@ -12531,7 +12531,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 48,
+      "events": 47,
       "trails": 16,
       "attractions": 104,
       "restaurants": 48
@@ -12614,11 +12614,11 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 882,
+      "events": 898,
       "trails": 148,
       "swimming": 72,
       "districts": 30,
-      "attractions": 2560,
+      "attractions": 2559,
       "restaurants": 1298
     },
     "enrichments": [],
@@ -12662,7 +12662,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 80,
+      "events": 79,
       "trails": 30,
       "swimming": 1,
       "attractions": 197,
@@ -12915,7 +12915,7 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 362,
+      "events": 359,
       "trails": 128,
       "swimming": 10,
       "attractions": 751,
@@ -12962,7 +12962,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 313,
+      "events": 308,
       "trails": 84,
       "swimming": 9,
       "attractions": 516,
@@ -13005,7 +13005,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 114,
+      "events": 113,
       "trails": 6,
       "swimming": 3,
       "attractions": 371,
@@ -13220,7 +13220,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 95,
+      "events": 93,
       "trails": 12,
       "swimming": 6,
       "attractions": 349,
@@ -13262,7 +13262,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 128,
+      "events": 127,
       "trails": 48,
       "swimming": 9,
       "attractions": 142,
@@ -13305,7 +13305,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 12,
+      "events": 11,
       "trails": 49,
       "swimming": 8,
       "attractions": 126,
@@ -13348,7 +13348,7 @@
     "languages": [],
     "inventory": {
       "golf": 25,
-      "events": 591,
+      "events": 588,
       "trails": 75,
       "swimming": 7,
       "attractions": 924,
@@ -13391,7 +13391,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 476,
+      "events": 469,
       "trails": 51,
       "swimming": 40,
       "attractions": 536,
@@ -13435,7 +13435,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 581,
+      "events": 578,
       "trails": 21,
       "swimming": 3,
       "districts": 32,
@@ -13479,7 +13479,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 95,
+      "events": 93,
       "trails": 62,
       "swimming": 54,
       "attractions": 147,
@@ -13521,7 +13521,7 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 362,
+      "events": 359,
       "trails": 128,
       "swimming": 10,
       "attractions": 751,
@@ -13564,11 +13564,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 101,
+      "events": 99,
       "trails": 105,
       "swimming": 1,
       "attractions": 293,
-      "restaurants": 68
+      "restaurants": 69
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -13748,7 +13748,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 313,
+      "events": 308,
       "trails": 84,
       "swimming": 9,
       "attractions": 516,
@@ -13808,7 +13808,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 68,
+      "events": 66,
       "trails": 119,
       "swimming": 4,
       "attractions": 337,
@@ -13897,7 +13897,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 93,
+      "events": 91,
       "trails": 47,
       "swimming": 6,
       "attractions": 194,
@@ -13986,11 +13986,11 @@
     "languages": [],
     "inventory": {
       "golf": 8,
-      "events": 24,
+      "events": 23,
       "trails": 19,
       "swimming": 90,
-      "attractions": 819,
-      "restaurants": 863
+      "attractions": 820,
+      "restaurants": 864
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14034,10 +14034,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 5427,
+      "events": 5483,
       "swimming": 460,
-      "attractions": 10378,
-      "restaurants": 5761
+      "attractions": 10387,
+      "restaurants": 5764
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14077,7 +14077,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 93,
+      "events": 91,
       "trails": 47,
       "swimming": 6,
       "attractions": 194,
@@ -14120,7 +14120,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 90,
+      "events": 92,
       "trails": 17,
       "swimming": 27,
       "walkNodes": 956,
@@ -14167,7 +14167,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 8,
+      "events": 7,
       "trails": 1,
       "swimming": 13,
       "attractions": 429,
@@ -14214,7 +14214,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 109,
+      "events": 106,
       "trails": 130,
       "swimming": 10,
       "attractions": 504,
@@ -14304,7 +14304,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 167,
+      "events": 163,
       "trails": 4,
       "swimming": 1,
       "cycleNodes": 161,
@@ -14348,7 +14348,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 211,
+      "events": 206,
       "trails": 44,
       "swimming": 8,
       "attractions": 290,
@@ -14481,7 +14481,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 307,
+      "events": 304,
       "trails": 611,
       "swimming": 11,
       "attractions": 1880,
@@ -14524,10 +14524,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 9565,
+      "events": 9644,
       "swimming": 947,
-      "attractions": 22980,
-      "restaurants": 10913
+      "attractions": 22997,
+      "restaurants": 10917
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -14568,7 +14568,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 471,
+      "events": 466,
       "swimming": 26,
       "attractions": 617,
       "restaurants": 473
@@ -14961,7 +14961,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 15,
+      "events": 14,
       "attractions": 52,
       "restaurants": 112
     },
@@ -15180,7 +15180,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 46,
+      "events": 44,
       "trails": 14,
       "swimming": 11,
       "cycleNodes": 18,
@@ -15225,7 +15225,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 504,
+      "events": 497,
       "trails": 201,
       "swimming": 10,
       "attractions": 608,
@@ -15277,7 +15277,7 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 691,
+      "events": 677,
       "trails": 126,
       "swimming": 70,
       "attractions": 1368,
@@ -15364,7 +15364,7 @@
     "languages": [],
     "inventory": {
       "golf": 6,
-      "events": 68,
+      "events": 66,
       "trails": 119,
       "swimming": 4,
       "attractions": 337,
@@ -15493,7 +15493,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 341,
+      "events": 332,
       "swimming": 51,
       "attractions": 337,
       "restaurants": 283
@@ -15871,10 +15871,10 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 882,
+      "events": 898,
       "trails": 148,
       "swimming": 72,
-      "attractions": 2560,
+      "attractions": 2559,
       "restaurants": 1298
     },
     "enrichments": [],
@@ -15914,7 +15914,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 23,
+      "events": 19,
       "trails": 40,
       "swimming": 10,
       "attractions": 491,
@@ -15956,7 +15956,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 96,
+      "events": 95,
       "swimming": 3,
       "attractions": 409,
       "restaurants": 110
@@ -15999,7 +15999,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 504,
+      "events": 497,
       "trails": 201,
       "swimming": 10,
       "attractions": 608,
@@ -16042,7 +16042,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 341,
+      "events": 332,
       "swimming": 51,
       "attractions": 337,
       "restaurants": 283
@@ -16127,10 +16127,10 @@
     "inventory": {
       "golf": 5,
       "events": 22,
-      "trails": 23,
+      "trails": 27,
       "swimming": 3,
       "attractions": 249,
-      "restaurants": 213
+      "restaurants": 214
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -16169,7 +16169,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 161,
+      "events": 157,
       "trails": 199,
       "swimming": 32,
       "attractions": 182,
@@ -16294,7 +16294,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 188,
+      "events": 186,
       "trails": 42,
       "attractions": 347,
       "restaurants": 192
@@ -16462,10 +16462,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 189,
+      "events": 186,
       "trails": 126,
       "swimming": 12,
-      "attractions": 338,
+      "attractions": 340,
       "restaurants": 252
     },
     "enrichments": [],
@@ -16593,7 +16593,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 143,
+      "events": 142,
       "trails": 12,
       "swimming": 36,
       "districts": 14,
@@ -16655,7 +16655,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 212,
+      "events": 207,
       "trails": 44,
       "swimming": 8,
       "attractions": 291,
@@ -16786,7 +16786,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 362,
+      "events": 361,
       "trails": 243,
       "swimming": 33,
       "attractions": 200,
@@ -16828,7 +16828,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 34,
+      "events": 30,
       "trails": 26,
       "swimming": 14,
       "attractions": 565,
@@ -16874,7 +16874,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 136,
+      "events": 135,
       "trails": 37,
       "attractions": 153,
       "restaurants": 68
@@ -16916,7 +16916,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 266,
+      "events": 262,
       "trails": 153,
       "swimming": 75,
       "attractions": 281,
@@ -17002,10 +17002,10 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 5317,
+      "events": 5353,
       "swimming": 466,
-      "attractions": 13951,
-      "restaurants": 5815
+      "attractions": 13957,
+      "restaurants": 5818
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17217,7 +17217,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 380,
+      "events": 377,
       "trails": 179,
       "swimming": 8,
       "attractions": 370,
@@ -17427,7 +17427,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 212,
+      "events": 207,
       "trails": 44,
       "swimming": 8,
       "attractions": 291,
@@ -17654,7 +17654,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 17,
+      "events": 13,
       "swimming": 24,
       "attractions": 91,
       "restaurants": 7
@@ -17697,7 +17697,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 3,
+      "events": 2,
       "swimming": 6,
       "attractions": 100,
       "restaurants": 48
@@ -17740,7 +17740,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 102,
+      "events": 101,
       "trails": 59,
       "swimming": 5,
       "cycleNodes": 12,
@@ -17828,10 +17828,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 5733,
+      "events": 5778,
       "swimming": 826,
-      "attractions": 17337,
-      "restaurants": 9533
+      "attractions": 17348,
+      "restaurants": 9536
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -17910,7 +17910,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 222,
+      "events": 221,
       "trails": 202,
       "swimming": 16,
       "districts": 15,
@@ -18228,7 +18228,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 195,
+      "events": 192,
       "trails": 18,
       "swimming": 1,
       "attractions": 1332,
@@ -18312,7 +18312,7 @@
     "languages": [],
     "inventory": {
       "golf": 4,
-      "events": 12,
+      "events": 11,
       "trails": 49,
       "swimming": 8,
       "attractions": 126,
@@ -18354,7 +18354,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 30,
+      "events": 18,
       "swimming": 24,
       "attractions": 119,
       "restaurants": 20
@@ -18666,7 +18666,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 44,
+      "events": 45,
       "trails": 16,
       "swimming": 26,
       "walkNodes": 480,
@@ -18710,11 +18710,11 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 3781,
+      "events": 3785,
       "trails": 108,
       "swimming": 189,
-      "attractions": 7027,
-      "restaurants": 3967
+      "attractions": 7030,
+      "restaurants": 3970
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18798,7 +18798,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 471,
+      "events": 466,
       "swimming": 26,
       "attractions": 617,
       "restaurants": 473
@@ -18844,7 +18844,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 167,
+      "events": 164,
       "trails": 73,
       "swimming": 8,
       "attractions": 170,
@@ -18940,11 +18940,11 @@
     "languages": [],
     "inventory": {
       "golf": 7,
-      "events": 687,
+      "events": 681,
       "trails": 45,
       "swimming": 27,
-      "attractions": 746,
-      "restaurants": 393
+      "attractions": 747,
+      "restaurants": 392
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -18983,11 +18983,11 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 299,
+      "events": 355,
       "trails": 47,
       "swimming": 8,
-      "attractions": 738,
-      "restaurants": 347
+      "attractions": 737,
+      "restaurants": 346
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -19068,7 +19068,7 @@
     "languages": [],
     "inventory": {
       "golf": 2,
-      "events": 108,
+      "events": 106,
       "trails": 148,
       "swimming": 15,
       "attractions": 499,
@@ -19248,7 +19248,7 @@
     "languages": [],
     "inventory": {
       "golf": 10,
-      "events": 94,
+      "events": 93,
       "trails": 28,
       "swimming": 31,
       "districts": 27,
@@ -19429,7 +19429,7 @@
     "languages": [],
     "inventory": {
       "golf": 11,
-      "events": 10,
+      "events": 9,
       "trails": 21,
       "swimming": 71,
       "attractions": 2950,
@@ -19472,7 +19472,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 141,
+      "events": 136,
       "trails": 107,
       "swimming": 8,
       "attractions": 408,
@@ -19554,10 +19554,10 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 256,
+      "events": 250,
       "trails": 54,
       "swimming": 9,
-      "attractions": 1430,
+      "attractions": 1429,
       "restaurants": 497
     },
     "enrichments": [],
@@ -19688,7 +19688,7 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 446,
+      "events": 439,
       "trails": 235,
       "swimming": 7,
       "attractions": 673,
@@ -19731,7 +19731,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 95,
+      "events": 93,
       "trails": 62,
       "swimming": 52,
       "attractions": 148,
@@ -19987,7 +19987,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 101,
+      "events": 96,
       "trails": 113,
       "swimming": 3,
       "attractions": 843,
@@ -20245,7 +20245,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 203,
+      "events": 201,
       "trails": 5,
       "swimming": 34,
       "walkNodes": 198,
@@ -20289,7 +20289,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 2418,
+      "events": 2448,
       "trails": 333,
       "swimming": 26,
       "attractions": 513,
@@ -20331,7 +20331,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 92,
+      "events": 91,
       "trails": 168,
       "swimming": 5,
       "attractions": 226,
@@ -20413,7 +20413,7 @@
     "languages": [],
     "inventory": {
       "golf": 9,
-      "events": 46,
+      "events": 44,
       "swimming": 11,
       "attractions": 110,
       "restaurants": 50
@@ -20499,11 +20499,11 @@
     "languages": [],
     "inventory": {
       "golf": 3,
-      "events": 1675,
+      "events": 1692,
       "swimming": 119,
       "districts": 23,
       "attractions": 3229,
-      "restaurants": 2297
+      "restaurants": 2298
     },
     "enrichments": [],
     "sampleQuestions": {},
@@ -20675,7 +20675,7 @@
     "languages": [],
     "inventory": {
       "golf": 1,
-      "events": 116,
+      "events": 114,
       "trails": 30,
       "swimming": 3,
       "attractions": 323,
@@ -20807,7 +20807,7 @@
     "languages": [],
     "inventory": {
       "golf": 5,
-      "events": 262,
+      "events": 260,
       "trails": 10,
       "swimming": 51,
       "walkNodes": 521,
@@ -20900,7 +20900,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 6,
+      "events": 5,
       "swimming": 1,
       "attractions": 53,
       "restaurants": 116
@@ -20988,7 +20988,7 @@
     ],
     "languages": [],
     "inventory": {
-      "events": 688,
+      "events": 618,
       "attractions": 203,
       "restaurants": 1135
     },
