@@ -1,6 +1,6 @@
 {
  "_comment": "Export from tenants (data_residency = eu_sovereign, voice_provider = livekit, web_voice_enabled). Regenerate with the query in README; the site derives every voice count from this file.",
- "updated": "2026-10-21",
+ "updated": "2026-12-11",
  "stt": {
   "who": "Mistral Voxtral 3",
   "what": "Realtime transcription with automatic language detection",
@@ -2546,6 +2546,34 @@
    "level": "city",
    "main": "nl",
    "langs": "nl|fr|en|de|es|pt|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "ayutthaya-eu",
+   "iso": "TH",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "chiangmai-eu",
+   "iso": "TH",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "kohsamui-eu",
+   "iso": "TH",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "phuket-eu",
+   "iso": "TH",
+   "level": "city",
+   "main": "en",
+   "langs": "en|fr|de|es|pt|nl|it|pl|no|ar|zh|ja|ko"
   }
  ]
 }

@@ -2052,6 +2052,44 @@
     "euTenantId": "avignon-eu"
   },
   {
+    "slug": "ayutthaya",
+    "name": {
+      "en": "Ayutthaya"
+    },
+    "country": "TH",
+    "countryName": "Thailand",
+    "region": "Phra Nakhon Si Ayutthaya",
+    "tenantId": "ayutthaya-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/ayutthaya-eu",
+    "provenance": "official",
+    "dataSource": "tat",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.tourismthailand.org/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      14.3532,
+      100.5689
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/ayutthaya-eu-persona-512.png",
+    "brandColor": "#1F4E9A",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "ayutthaya-eu"
+  },
+  {
     "slug": "bangkok",
     "name": {
       "en": "Bangkok"
@@ -4615,6 +4653,44 @@
     "calendarUrl": "https://www.berryprovince.com/evenements-agenda/",
     "website": "https://www.berryprovince.com/",
     "euTenantId": "18-eu"
+  },
+  {
+    "slug": "chiangmai",
+    "name": {
+      "en": "Chiang Mai"
+    },
+    "country": "TH",
+    "countryName": "Thailand",
+    "region": "Chiang Mai",
+    "tenantId": "chiangmai-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/chiangmai-eu",
+    "provenance": "official",
+    "dataSource": "tat",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.tourismthailand.org/Destinations/Provinces/Chiang-Mai/101",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      18.7883,
+      98.9853
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/chiangmai-eu-persona-512.png",
+    "brandColor": "#1F4E9A",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "chiangmai-eu"
   },
   {
     "slug": "chicago",
@@ -10543,6 +10619,44 @@
     "euTenantId": "killarney-eu"
   },
   {
+    "slug": "kohsamui",
+    "name": {
+      "en": "Koh Samui"
+    },
+    "country": "TH",
+    "countryName": "Thailand",
+    "region": "Surat Thani",
+    "tenantId": "kohsamui-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/kohsamui-eu",
+    "provenance": "official",
+    "dataSource": "tat",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitsamui.org/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      9.512,
+      100.0136
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitsamui.png",
+    "brandColor": "#294023",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "kohsamui-eu"
+  },
+  {
     "slug": "kortrijk",
     "name": {
       "en": "Kortrijk"
@@ -15513,6 +15627,44 @@
     "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/perpignan.jpg",
     "brandColor": "#E94868",
     "euTenantId": "perpignan-eu"
+  },
+  {
+    "slug": "phuket",
+    "name": {
+      "en": "Phuket"
+    },
+    "country": "TH",
+    "countryName": "Thailand",
+    "region": "Phuket",
+    "tenantId": "phuket-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/phuket-eu",
+    "provenance": "official",
+    "dataSource": "tat",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.tourismthailand.org/Destinations/Provinces/Phuket/350",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      7.9519,
+      98.3381
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/phuket-eu-persona-512.png",
+    "brandColor": "#1F4E9A",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "phuket-eu"
   },
   {
     "slug": "piacenza",
