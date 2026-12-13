@@ -1,0 +1,343 @@
+---
+/**
+ * Retail support voice demo on the European stack (LiveKit, Voxtral / Gradium speech, Mistral on Scaleway).
+ * Place this file at  src/pages/demo/retail-voice.astro  ->  https://dm2find.ai/demo/retail-voice
+ *
+ * Self-contained on purpose: no layout, no Tailwind classes, its own styles. It needs only
+ *   /vendor/livekit-client-2.23.0.esm.mjs   (already on the site for /channels/voice and /platform)
+ *   https://chat.dm2find.ai/api/voice-token (accepts this site's origin; the tenant must have web voice on)
+ *
+ * Another brand: copy the file and change the four constants below.
+ * The page is not indexed (robots meta). It is an independent demo: keep the notice at the top.
+ */
+const TENANT = 'mrmarvis-demo';
+const BRAND = 'MR MARVIS';
+const CHECKED = '13 December 2026';
+const RETENTION_DAYS = '30';
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Retail support by voice, on European infrastructure · DM2find demo</title>
+  <style is:inline>
+    :root { --ink:#1c2a30; --ink2:#44565e; --ink3:#6b7a80; --paper:#f5f3ee; --card:#ffffff; --line:#e3ded3; --accent:#c8553d; --accent-d:#a94430; --ok:#2f7d5b; --warn-bg:#fff4d6; --warn-line:#f0d58a; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+    main { max-width:760px; margin:0 auto; padding:28px 20px 56px; }
+    a { color:var(--accent-d); }
+    .brandbar { display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:14px; color:var(--ink3); margin-bottom:22px; }
+    .brandbar a { font-weight:700; color:var(--ink); text-decoration:none; letter-spacing:.02em; }
+    h1 { font-size:clamp(26px,4.6vw,36px); line-height:1.15; margin:0 0 10px; letter-spacing:-.01em; }
+    .lede { color:var(--ink2); margin:0 0 20px; }
+    .notice { background:var(--warn-bg); border:1px solid var(--warn-line); border-radius:12px; padding:12px 16px; font-size:15px; margin:0 0 22px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; }
+    fieldset { border:0; padding:0; margin:0 0 18px; }
+    legend { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink3); padding:0; margin-bottom:8px; }
+    .langs { display:flex; gap:8px; flex-wrap:wrap; }
+    .langs label { cursor:pointer; }
+    .langs input { position:absolute; opacity:0; pointer-events:none; }
+    .langs span { display:inline-block; border:1.5px solid var(--line); border-radius:999px; padding:8px 18px; font-weight:600; background:#fff; }
+    .langs input:checked + span { border-color:var(--ink); background:var(--ink); color:#fff; }
+    .langs input:focus-visible + span { outline:3px solid var(--accent); outline-offset:2px; }
+    .row { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+    button { font:inherit; cursor:pointer; }
+    #rv-start { display:inline-flex; align-items:center; gap:10px; border:0; border-radius:999px; background:var(--accent); color:#fff; font-weight:700; padding:14px 26px; }
+    #rv-start:hover { background:var(--accent-d); }
+    #rv-start:disabled { opacity:.6; cursor:default; }
+    #rv-end { border:1.5px solid var(--ink2); background:#fff; color:var(--ink); border-radius:999px; padding:12px 22px; font-weight:600; }
+    button:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+    #rv-status { font-weight:600; min-height:1.6em; margin:0; }
+    #rv-status[data-state="listening"] { color:var(--ok); }
+    #rv-status[data-state="speaking"] { color:var(--accent-d); }
+    .dot { width:10px; height:10px; border-radius:50%; background:currentColor; display:inline-block; margin-right:8px; vertical-align:baseline; }
+    #rv-status[data-state="listening"] .dot, #rv-status[data-state="speaking"] .dot { animation:pulse 1.2s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity:.25; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation:none !important; } }
+    #rv-log { margin:18px 0 0; padding:0; list-style:none; max-height:340px; overflow-y:auto; border-top:1px solid var(--line); }
+    #rv-log:empty { display:none; }
+    #rv-log li { padding:10px 0; border-bottom:1px solid var(--line); font-size:16px; }
+    #rv-log li b { display:block; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink3); font-weight:700; }
+    #rv-log li.me { color:var(--ink2); }
+    .try { margin:22px 0 0; }
+    .try h2, .how h2 { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--ink3); margin:0 0 8px; }
+    .try ul { margin:0; padding-left:20px; color:var(--ink2); }
+    .try li { margin:4px 0; }
+    .how { margin-top:28px; font-size:15px; color:var(--ink2); }
+    .how ul { margin:0; padding-left:20px; }
+    .how li { margin:6px 0; }
+    footer { margin-top:28px; font-size:13px; color:var(--ink3); }
+    [hidden] { display:none !important; }
+  </style>
+</head>
+<body>
+<main id="rv" data-tenant={TENANT}>
+  <div class="brandbar"><a href="/">DM2find</a><span>Voice demo · retail support</span></div>
+
+  <h1>Customer support by voice, after office hours</h1>
+  <p class="lede">Ask about delivery, returns, sizes or shops, in Dutch, French or English. When a question needs the team, the assistant takes a message. Everything runs on European infrastructure.</p>
+
+  <p class="notice"><strong>Independent demo by DM2find.</strong> Not made with, for or on behalf of {BRAND}, and not its customer service. The assistant knows a small set of facts taken from the brand's public website on {CHECKED}; they may be out of date. It cannot see orders. A message you leave goes to DM2find only.</p>
+
+  <section class="card" aria-label="Voice demo">
+    <fieldset>
+      <legend>Start in</legend>
+      <div class="langs">
+        <label><input type="radio" name="rv-lang" value="nl" checked /><span lang="nl">Nederlands</span></label>
+        <label><input type="radio" name="rv-lang" value="fr" /><span lang="fr">Français</span></label>
+        <label><input type="radio" name="rv-lang" value="en" /><span lang="en">English</span></label>
+      </div>
+    </fieldset>
+
+    <div class="row">
+      <button id="rv-start" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" stroke="currentColor" stroke-width="1.8"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+        Start the conversation
+      </button>
+      <button id="rv-end" type="button" hidden>End</button>
+      <p id="rv-status" role="status" aria-live="polite" data-state="idle"></p>
+    </div>
+
+    <ul id="rv-log" aria-label="Transcript" aria-live="off"></ul>
+
+    <div class="try">
+      <h2>Things to try</h2>
+      <ul data-lang="nl" lang="nl">
+        <li>Hoe lang duurt de levering naar België?</li>
+        <li>Is er een winkel in Gent?</li>
+        <li>Mijn broek is te klein. Hoe ruil ik hem?</li>
+        <li>Mijn pakket is nog niet aangekomen.</li>
+      </ul>
+      <ul data-lang="fr" lang="fr" hidden>
+        <li>Quel est le délai de livraison pour la France ?</li>
+        <li>Avez-vous une boutique à Bruxelles ?</li>
+        <li>Combien de temps ai-je pour retourner un article ?</li>
+        <li>Mon colis n'est pas arrivé.</li>
+      </ul>
+      <ul data-lang="en" lang="en" hidden>
+        <li>What does shipping to Ireland cost?</li>
+        <li>Where are your shops in Germany?</li>
+        <li>Which sizes do the trousers come in?</li>
+        <li>My parcel has not arrived.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>What you are talking to</h2>
+    <ul>
+      <li>An AI assistant. It answers only from its knowledge base and says so when it does not know.</li>
+      <li>The chain is European: real-time audio on LiveKit on DM2find's own servers in Germany, speech recognition and voices by Mistral Voxtral and Gradium, and a Mistral language model hosted by Scaleway in Paris.</li>
+      <li>DM2find does not store the audio. A message you leave is kept in the EU for {RETENTION_DAYS} days and then removed.</li>
+      <li>The page loads nothing external until you press start, and then asks for your microphone.</li>
+    </ul>
+  </section>
+
+  <footer>Demo by <a href="/">DM2find</a>. {BRAND} is a trademark of its owner and is named here only to show what the assistant was configured with. Questions: <a href="mailto:sales@dm2find.ai">sales@dm2find.ai</a></footer>
+</main>
+
+<script is:inline type="module">
+  /* Same mechanics as the Strasbourg demo on /channels/voice and the platform assistant:
+     the LiveKit client is served from this site, the token comes from the chat app, nothing external loads before the first tap. */
+  const LK_SDK = '/vendor/livekit-client-2.23.0.esm.mjs';
+  const TOKEN_API = 'https://chat.dm2find.ai/api/voice-token';
+  const MAX_MS = 8 * 60 * 1000;      // safety net against forgotten sessions (cost)
+  const JOIN_MS = 20 * 1000;         // the agent must join within 20 s
+  const TOPIC = 'lk.transcription';
+  const MAX_LINES = 60;
+
+  const root = document.getElementById('rv');
+  const startBtn = document.getElementById('rv-start');
+  const endBtn = document.getElementById('rv-end');
+  const statusEl = document.getElementById('rv-status');
+  const logEl = document.getElementById('rv-log');
+  if (root && startBtn && endBtn && statusEl && logEl) {
+    const TENANT = root.dataset.tenant;
+    const LANGS = ['nl', 'fr', 'en'];
+    let room = null, gen = 0, busy = false, joinTimer = null, maxTimer = null, agentId = null;
+    const audioEls = new Set();
+    const seen = new Set();
+    const TEXT = { connecting: 'Connecting…', listening: 'Listening…', speaking: 'Speaking…' };
+
+    const currentLang = () => {
+      const el = root.querySelector('input[name="rv-lang"]:checked');
+      return el && LANGS.includes(el.value) ? el.value : 'nl';
+    };
+    function showExamples() {
+      const l = currentLang();
+      root.querySelectorAll('.try ul').forEach((u) => { u.hidden = u.dataset.lang !== l; });
+    }
+    // Start in the browser language when it is one of the three.
+    const nav = (navigator.language || '').slice(0, 2).toLowerCase();
+    if (LANGS.includes(nav)) {
+      const el = root.querySelector('input[name="rv-lang"][value="' + nav + '"]');
+      if (el) el.checked = true;
+    }
+    showExamples();
+
+    function setState(state, text) {
+      const inCall = state === 'connecting' || state === 'listening' || state === 'speaking';
+      statusEl.dataset.state = state;
+      statusEl.textContent = '';
+      const label = text ?? TEXT[state] ?? '';
+      if (label) {
+        if (inCall) { const d = document.createElement('span'); d.className = 'dot'; statusEl.appendChild(d); }
+        statusEl.appendChild(document.createTextNode(label));
+      }
+      endBtn.hidden = !inCall;
+      startBtn.hidden = inCall;
+    }
+
+    function addLine(who, text) {          // text only, never HTML
+      const li = document.createElement('li');
+      if (who === 'me') li.className = 'me';
+      const b = document.createElement('b');
+      b.textContent = who === 'me' ? 'You' : 'Assistant';
+      li.appendChild(b);
+      li.appendChild(document.createTextNode(text));
+      logEl.appendChild(li);
+      while (logEl.children.length > MAX_LINES) logEl.removeChild(logEl.firstChild);
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    function teardown() {
+      clearTimeout(joinTimer); clearTimeout(maxTimer);
+      joinTimer = null; maxTimer = null; agentId = null;
+      audioEls.forEach((a) => a.remove());
+      audioEls.clear();
+      seen.clear();
+      const r = room; room = null;
+      if (r) {
+        try { r.unregisterTextStreamHandler(TOPIC); } catch {}
+        r.removeAllListeners();
+        try { r.disconnect(); } catch {}
+      }
+    }
+
+    function end(text) {
+      gen++;
+      teardown();
+      setState('idle', text);
+    }
+
+    async function getToken(language) {
+      const r = await fetch(TOKEN_API, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ tenant: TENANT, ui: 'voice', language, page_url: location.origin + location.pathname }),
+        cache: 'no-store',
+      });
+      if (!r.ok) throw new Error('token_' + r.status);
+      const d = await r.json();
+      if (!d?.token || !d?.url) throw new Error('no_token');
+      return d;
+    }
+
+    async function start() {
+      if (room || busy) return;
+      const my = ++gen;
+      busy = true;
+      logEl.textContent = '';
+      setState('connecting');
+      try {
+        const mic = await navigator.mediaDevices.getUserMedia({ audio: true });
+        mic.getTracks().forEach((t) => t.stop());   // permission only; the SDK opens its own stream
+      } catch {
+        busy = false;
+        if (my === gen) setState('idle', 'Microphone blocked. Allow it in your browser, then press start again.');
+        return;
+      }
+      try {
+        const [lk, tok] = await Promise.all([import(LK_SDK), getToken(currentLang())]);
+        if (my !== gen) return;
+        const { Room, RoomEvent, Track, ParticipantKind } = lk;
+        const r = new Room({ audioCaptureDefaults: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+        room = r;
+        const live = (p) => {
+          agentId = p.identity;
+          clearTimeout(joinTimer); joinTimer = null;
+          if (my === gen) setState('listening');
+        };
+        r.on(RoomEvent.TrackSubscribed, (track) => {
+          if (track.kind !== Track.Kind.Audio) return;
+          const a = track.attach();
+          a.style.display = 'none';
+          document.body.appendChild(a);
+          audioEls.add(a);
+        });
+        r.on(RoomEvent.TrackUnsubscribed, (track) => {
+          track.detach().forEach((a) => { audioEls.delete(a); a.remove(); });
+        });
+        r.on(RoomEvent.ParticipantConnected, (p) => { if (p.kind === ParticipantKind.AGENT) live(p); });
+        r.on(RoomEvent.ActiveSpeakersChanged, (speakers) => {
+          if (my !== gen || !agentId) return;
+          setState(speakers.some((s) => s.identity !== r.localParticipant.identity) ? 'speaking' : 'listening');
+        });
+        r.on(RoomEvent.Disconnected, () => {
+          if (my !== gen) return;
+          gen++; teardown();
+          setState('idle', 'The conversation has ended.');
+        });
+
+        // Transcript: what the assistant said and what it heard.
+        r.registerTextStreamHandler(TOPIC, async (reader, participant) => {
+          try {
+            const text = (await reader.readAll()).trim();
+            if (!text || my !== gen) return;
+            const attrs = reader.info.attributes ?? {};
+            const mine = participant.identity === r.localParticipant.identity;
+            if (mine && attrs['lk.transcription_final'] !== 'true') return;
+            const k = (mine ? 'u:' : 'a:') + (attrs['lk.segment_id'] || reader.info.id) + (mine ? text : '');
+            if (seen.has(k)) return;
+            seen.add(k);
+            addLine(mine ? 'me' : 'agent', text);
+          } catch { /* a broken caption must never break the call */ }
+        });
+
+        await r.connect(tok.url, tok.token);
+        if (my !== gen) return;
+        await r.startAudio().catch(() => {});
+        await r.localParticipant.setMicrophoneEnabled(true);
+        if (my !== gen) return;
+
+        const agent = [...r.remoteParticipants.values()].find((p) => p.kind === ParticipantKind.AGENT);
+        if (agent) {
+          live(agent);
+        } else {
+          joinTimer = setTimeout(() => {
+            if (my !== gen || agentId) return;
+            end('The voice assistant is not available right now. Please try again later.');
+          }, JOIN_MS);
+        }
+        maxTimer = setTimeout(() => {
+          if (my === gen) end('The demo ends after 8 minutes. Press start to try again.');
+        }, MAX_MS);
+      } catch (e) {
+        console.error(e);
+        if (my !== gen) return;
+        end(String(e?.message || '').startsWith('token_429')
+          ? 'Too many tries from this network. Please wait ten minutes.'
+          : 'Could not connect. Press start to try again.');
+      } finally {
+        busy = false;
+      }
+    }
+
+    // Language buttons: before the call they choose the greeting; during the call they switch the assistant.
+    root.querySelectorAll('input[name="rv-lang"]').forEach((el) => el.addEventListener('change', () => {
+      showExamples();
+      const r = room;
+      if (!r || !agentId) return;
+      r.localParticipant.performRpc({ destinationIdentity: agentId, method: 'set_language',
+                                      payload: JSON.stringify({ language: currentLang() }), responseTimeout: 5000 })
+        .catch(() => { /* the assistant also follows the language it hears */ });
+    }));
+    startBtn.addEventListener('click', () => { if (!room) start(); });
+    endBtn.addEventListener('click', () => end('The conversation has ended.'));
+    window.addEventListener('pagehide', () => { try { room?.disconnect(); } catch {} });
+  }
+</script>
+</body>
+</html>
