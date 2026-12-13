@@ -9343,8 +9343,8 @@
     "tenantId": "hiroshima",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/hiroshima",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "japan-od",
     "status": "live",
     "channels": [
       "webchat",
@@ -17415,8 +17415,8 @@
     "tenantId": "sapporo",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/sapporo",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "japan-od",
     "status": "live",
     "channels": [
       "webchat",
