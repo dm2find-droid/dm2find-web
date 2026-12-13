@@ -281,7 +281,7 @@
   "status": "connected",
   "attributionRequired": true,
   "attribution": "Japanese local government open data (CC BY 4.0 / CC BY 2.1 JP), adapted by DM2find. Every record names its prefecture or city and dataset, e.g. Source: Kyoto Prefecture, 観光施設一覧 (CC BY 4.0), adapted by DM2find — in Japanese 出典：京都府「観光施設一覧」（CC BY 4.0）を加工して作成",
-  "coverage": "Kyoto Prefecture, Osaka City (Map Navi Osaka) and 14 wards and cities of Tokyo — other Japanese destinations run on public sources",
+  "coverage": "Kyoto Prefecture, Osaka City (Map Navi Osaka), 14 wards and cities of Tokyo, Hiroshima and Sapporo — other Japanese destinations run on public sources",
   "note": "21 local-government lists, matched against our existing Japanese records so nothing is added twice, and translated for visitors."
  },
  {
