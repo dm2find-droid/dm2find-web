@@ -72,6 +72,19 @@ speaking and Mistral for the answers, all hosted by Scaleway in France
 and the Netherlands, with the destination data search on our own servers
 in Germany. No US provider is involved.
 
+**Video concierge (demo).** At video.dm2find.ai we show a demo in which
+you talk to an on-screen AI character. It is a DM2find demo, not a
+destination's assistant, and it is for adults only. Your microphone
+audio is streamed to Nuance Labs in the United States, which turns your
+speech into text and generates the character's voice and moving image.
+Your camera is not used. Nuance Labs may record the conversation, keep a
+transcript and use them to improve and train its AI models, under its
+own terms and privacy policy; we do not control that. The page tells you
+this before you start, and nothing is sent until you press Start. The
+questions the character sends to our destination data search are handled
+on our servers in Germany. The video concierge is not part of the
+"EU-only option" setup.
+
 DM2find does not store dictation audio. The workflow that handles it is
 set not to keep the audio or the resulting text after a successful
 request. Transcripts of voice conversations are anonymous and are kept
@@ -178,6 +191,7 @@ ones that normally apply.
 |--------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | Answer your questions and run the assistant            | Legitimate interests in providing the service you asked for, or performance of a contract |
 | Use of the microphone for voice and dictation          | Your consent, given when you tap the button and allow microphone access in your browser   |
+| Video concierge demo, including sending your voice to Nuance Labs in the United States | Your explicit consent, given when you press Start on that page |
 | Keeping a travel profile and using it to tailor answers | Your consent, given on the profile page                                                   |
 | Security, abuse prevention and fixing errors           | Legitimate interests in keeping the service safe and working                              |
 | Improving answer quality and the service               | Legitimate interests, using as little personal data as possible                           |
@@ -201,6 +215,7 @@ needed to run the service. We do not sell personal data.
 | Hetzner             | Hosts our servers, database and chat application                                                                                          | Germany                    |
 | Scaleway            | Speech-to-text, Mistral language model and text-to-speech for the EU-only option, in chat and voice                                       | France and the Netherlands |
 | ElevenLabs          | Live voice conversations for destinations that use the standard voice assistant                                                           | United States              |
+| Nuance Labs | Voice and on-screen character in the video concierge demo at video.dm2find.ai. May keep a recording and a transcript and use them to train its models, under its own privacy policy | United States |
 | OpenAI              | Language models that write answers in the standard chat setup. We use several models and pick the smallest one that can do the task       | United States              |
 | Your browser vendor | Built-in dictation, if you use it (for example Google in Chrome)                                                                          | Depends on the vendor      |
 | The destination     | Receives the conversation as the data controller, and may receive anonymised statistics                                                   | Set by the destination     |
@@ -231,6 +246,13 @@ described in the provider's terms. You can ask us for a copy of the
 safeguards that apply. Messaging platforms, Cal.com and Google process
 data under their own terms and may do so outside the EU.
 
+The video concierge demo is a separate case. Nuance Labs processes the
+conversation in the United States, and we cannot guarantee the same
+level of protection there as in the EU. Your voice is sent there only
+with your explicit consent, which you give by pressing Start after
+reading the notice on that page. If you do not want this, do not use the
+video concierge; the chat and voice assistants work without it.
+
 ## How long we keep data
 
 We keep personal data no longer than needed for the purpose it was
@@ -240,6 +262,7 @@ collected for. The periods below are the ones we apply.
 |-------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 | Dictation audio                                                                     | Not stored by DM2find                                                                                          |
 | Live voice audio                                                                    | Not stored by DM2find. Audio recording is switched off at ElevenLabs.                                          |
+| Video concierge demo (audio and transcript) | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. Nuance Labs keeps recordings and transcripts under its own policy; you can ask us to request deletion, or write to privacy@nuancelabs.ai |
 | WhatsApp voice messages (audio)                                                     | Not stored by DM2find after transcription                                                                      |
 | WhatsApp voice message transcripts                                                  | No longer than 30 days, then deleted                                                                           |
 | Chat conversations and voice transcripts, except WhatsApp voice message transcripts | As long as they are useful to improve answer quality, and no longer than 12 months, then deleted or anonymised |
@@ -287,13 +310,14 @@ is completely secure, so please do not share sensitive details in the
 chat.
 
 **Children.** The assistant is not aimed at children under 16, and we do
-not knowingly collect their data.
+not knowingly collect their data. The video concierge demo is for adults
+aged 18 and over.
 
 **Complaints.** You can complain to the Dutch Data Protection Authority
 (Autoriteit Persoonsgegevens) or to the authority in your own country.
 
 **Changes.** We will update this policy when our service or the law
-changes, and change the date below. Last updated: 30 November 2026.
+changes, and change the date below. Last updated: 14 December 2026.
 
 **Contact.** DM2find BV, Hilversum, the Netherlands. Chamber of Commerce
 89552407. Email: sales@dm2find.ai.
