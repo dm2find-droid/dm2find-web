@@ -62,6 +62,8 @@ tudo alojado pela Scaleway em França e nos Países Baixos, com a pesquisa
 nos dados do destino nos nossos próprios servidores na Alemanha. Nenhum
 fornecedor dos EUA está envolvido.
 
+**Concierge em vídeo (demonstração).** Em video.dm2find.ai mostramos uma demonstração em que fala com uma personagem de IA no ecrã. É uma demonstração da DM2find, não o assistente de um destino, e destina-se apenas a adultos. O áudio do seu microfone é transmitido para a Nuance Labs, nos Estados Unidos, que converte a sua fala em texto e gera a voz e a imagem em movimento da personagem. A sua câmara não é utilizada. A Nuance Labs pode gravar a conversa, guardar uma transcrição e utilizá-las para melhorar e treinar os seus modelos de IA, ao abrigo dos seus próprios termos e da sua própria política de privacidade; não controlamos esse tratamento. A página informa-o disto antes de começar, e nada é enviado até carregar em Start. As perguntas que a personagem envia à nossa pesquisa de dados do destino são tratadas nos nossos servidores na Alemanha. O concierge em vídeo não faz parte de «Opção só UE».
+
 A DM2find não guarda o áudio do ditado. O processo que o trata está
 configurado para não guardar o áudio nem o texto resultante depois de um
 pedido bem-sucedido. As transcrições das conversas por voz são anónimas e
@@ -131,6 +133,7 @@ aplicam.
 |---|---|
 | Responder às suas perguntas e fazer funcionar o assistente | Interesse legítimo em prestar o serviço que pediu, ou execução de um contrato |
 | Uso do microfone para voz e ditado | O seu consentimento, dado quando toca no botão e permite o acesso ao microfone no navegador |
+| Demonstração do concierge em vídeo, incluindo o envio da sua voz para a Nuance Labs nos Estados Unidos | O seu consentimento explícito, dado quando carrega em Start nessa página |
 | Manter um perfil de viagem e usá-lo para adaptar as respostas | O seu consentimento, dado na página do perfil |
 | Segurança, prevenção de abusos e correção de erros | Interesse legítimo em manter o serviço seguro e a funcionar |
 | Melhorar a qualidade das respostas e do serviço | Interesse legítimo, usando o mínimo possível de dados pessoais |
@@ -149,6 +152,7 @@ medida necessária para prestar o serviço. Não vendemos dados pessoais.
 | Hetzner | Aloja os nossos servidores, a base de dados e a aplicação de chat | Alemanha |
 | Scaleway | Voz para texto, o modelo de linguagem da Mistral e texto para voz na opção só UE, no chat e na voz | França e Países Baixos |
 | ElevenLabs | Conversas por voz em direto para os destinos que usam o assistente de voz padrão | Estados Unidos |
+| Nuance Labs | Voz e personagem no ecrã na demonstração do concierge em vídeo em video.dm2find.ai. Pode guardar uma gravação e uma transcrição e utilizá-las para treinar os seus modelos, ao abrigo da sua própria política de privacidade | Estados Unidos |
 | OpenAI | Modelos de linguagem que escrevem as respostas na configuração de chat padrão. Usamos vários modelos e escolhemos o mais pequeno capaz de fazer a tarefa | Estados Unidos |
 | O fabricante do seu navegador | Ditado integrado, se o usar (por exemplo, a Google no Chrome) | Depende do fabricante |
 | O destino | Recebe a conversa como responsável pelo tratamento e pode receber estatísticas anonimizadas | Definido pelo destino |
@@ -180,6 +184,8 @@ Pode pedir-nos uma cópia das garantias aplicáveis. As plataformas de
 mensagens, a Cal.com e a Google tratam os dados segundo os seus próprios
 termos e podem fazê-lo fora da UE.
 
+A demonstração do concierge em vídeo é um caso à parte. A Nuance Labs trata a conversa nos Estados Unidos, e não podemos garantir aí o mesmo nível de proteção que na UE. A sua voz só é enviada para lá com o seu consentimento explícito, que dá ao carregar em Start depois de ler o aviso nessa página. Se não o desejar, não utilize o concierge em vídeo; os assistentes de chat e de voz funcionam sem ele.
+
 ## Durante quanto tempo guardamos os dados
 
 Não guardamos dados pessoais mais tempo do que o necessário para a
@@ -189,6 +195,7 @@ finalidade para que foram recolhidos. Estes são os prazos que aplicamos.
 |---|---|
 | Áudio do ditado | Não guardado pela DM2find |
 | Áudio das conversas por voz em direto | Não guardado pela DM2find. A gravação de áudio está desativada na ElevenLabs. |
+| Demonstração do concierge em vídeo (áudio e transcrição) | Não são guardados pela DM2find. As perguntas de pesquisa que a personagem envia aos nossos servidores são guardadas como as outras transcrições de voz. A Nuance Labs guarda gravações e transcrições ao abrigo da sua própria política; pode pedir-nos que solicitemos a eliminação, ou escrever para privacy@nuancelabs.ai |
 | Mensagens de voz do WhatsApp (áudio) | Não guardadas pela DM2find depois da transcrição |
 | Transcrições de mensagens de voz do WhatsApp | No máximo 30 dias; depois são eliminadas |
 | Conversas de chat e transcrições de voz, exceto transcrições de mensagens de voz do WhatsApp | Enquanto forem úteis para melhorar a qualidade das respostas, e no máximo 12 meses; depois são eliminadas ou anonimizadas |
@@ -234,14 +241,14 @@ serviço online é totalmente seguro, por isso não partilhe dados sensíveis
 no chat.
 
 **Crianças.** O assistente não se destina a crianças com menos de 16
-anos, e não recolhemos os seus dados de forma consciente.
+anos, e não recolhemos os seus dados de forma consciente. A demonstração do concierge em vídeo destina-se a adultos com 18 anos ou mais.
 
 **Reclamações.** Pode apresentar uma reclamação à autoridade neerlandesa
 de proteção de dados (Autoriteit Persoonsgegevens) ou à autoridade do seu
 próprio país.
 
 **Alterações.** Atualizaremos esta política quando o nosso serviço ou a
-lei mudarem, e alteraremos a data abaixo. Última atualização: 30 de novembro de 2026.
+lei mudarem, e alteraremos a data abaixo. Última atualização: 14 de dezembro de 2026.
 
 **Contacto.** DM2find BV, Hilversum, Países Baixos. Câmara de Comércio
 89552407. E-mail: sales@dm2find.ai.

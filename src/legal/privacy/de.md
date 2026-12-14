@@ -64,6 +64,8 @@ Antworten, alles gehostet von Scaleway in Frankreich und den
 Niederlanden; die Suche in den Daten der Destination läuft auf unseren
 eigenen Servern in Deutschland. Kein US-Anbieter ist beteiligt.
 
+**Video-Concierge (Demo).** Auf video.dm2find.ai zeigen wir eine Demo, in der Sie mit einer KI-Figur auf dem Bildschirm sprechen. Es handelt sich um eine Demo von DM2find, nicht um den Assistenten einer Destination, und sie ist nur für Erwachsene bestimmt. Der Ton Ihres Mikrofons wird an Nuance Labs in den Vereinigten Staaten gestreamt; dort wird Ihre Sprache in Text umgewandelt und die Stimme und das bewegte Bild der Figur erzeugt. Ihre Kamera wird nicht verwendet. Nuance Labs kann das Gespräch aufzeichnen, ein Transkript speichern und beides nutzen, um seine KI-Modelle zu verbessern und zu trainieren, gemäß seinen eigenen Bedingungen und seiner eigenen Datenschutzerklärung; darauf haben wir keinen Einfluss. Die Seite informiert Sie darüber, bevor Sie beginnen, und es wird nichts gesendet, bis Sie auf Start drücken. Die Fragen, die die Figur an unsere Suche in den Destinationsdaten richtet, werden auf unseren Servern in Deutschland verarbeitet. Der Video-Concierge ist nicht Teil von „Nur-EU-Option“.
+
 DM2find speichert keinen Diktier-Ton. Der Ablauf, der ihn verarbeitet,
 ist so eingestellt, dass er den Ton und den daraus erzeugten Text nach
 einer erfolgreichen Anfrage nicht aufbewahrt. Transkripte von
@@ -134,6 +136,7 @@ die genannten Grundlagen sind die, die üblicherweise gelten.
 |---|---|
 | Ihre Fragen beantworten und den Assistenten betreiben | Berechtigtes Interesse an der Erbringung des von Ihnen gewünschten Dienstes oder Erfüllung eines Vertrags |
 | Nutzung des Mikrofons für Sprache und Diktieren | Ihre Einwilligung, die Sie geben, wenn Sie auf die Schaltfläche tippen und den Mikrofonzugriff im Browser erlauben |
+| Demo des Video-Concierge, einschließlich der Übermittlung Ihrer Stimme an Nuance Labs in den Vereinigten Staaten | Ihre ausdrückliche Einwilligung, die Sie erteilen, wenn Sie auf dieser Seite auf Start drücken |
 | Ein Reiseprofil führen und damit Antworten anpassen | Ihre Einwilligung, erteilt auf der Profilseite |
 | Sicherheit, Missbrauchsvermeidung und Fehlerbehebung | Berechtigtes Interesse an einem sicheren und funktionierenden Dienst |
 | Verbesserung der Antwortqualität und des Dienstes | Berechtigtes Interesse, mit möglichst wenigen personenbezogenen Daten |
@@ -153,6 +156,7 @@ keine personenbezogenen Daten.
 | Hetzner | Hostet unsere Server, unsere Datenbank und die Chat-Anwendung | Deutschland |
 | Scaleway | Spracherkennung, das Sprachmodell von Mistral und Sprachausgabe für die Nur-EU-Option, im Chat und bei Sprache | Frankreich und Niederlande |
 | ElevenLabs | Live-Sprachgespräche für Destinationen, die den Standard-Sprachassistenten nutzen | Vereinigte Staaten |
+| Nuance Labs | Stimme und Bildschirmfigur in der Demo des Video-Concierge auf video.dm2find.ai. Kann eine Aufzeichnung und ein Transkript speichern und zum Training seiner Modelle nutzen, gemäß seiner eigenen Datenschutzerklärung | Vereinigte Staaten |
 | OpenAI | Sprachmodelle, die in der Standard-Chatlösung die Antworten schreiben. Wir nutzen mehrere Modelle und wählen das kleinste, das die Aufgabe erfüllt | Vereinigte Staaten |
 | Der Hersteller Ihres Browsers | Eingebautes Diktieren, falls Sie es nutzen (zum Beispiel Google in Chrome) | Je nach Hersteller |
 | Die Destination | Erhält das Gespräch als Verantwortliche und kann anonymisierte Statistiken erhalten | Von der Destination festgelegt |
@@ -186,6 +190,8 @@ eine Kopie der geltenden Garantien anfordern. Messaging-Plattformen,
 Cal.com und Google verarbeiten Daten nach ihren eigenen Bedingungen und
 können dies außerhalb der EU tun.
 
+Die Demo des Video-Concierge ist ein Sonderfall. Nuance Labs verarbeitet das Gespräch in den Vereinigten Staaten, und wir können dort nicht dasselbe Schutzniveau wie in der EU garantieren. Ihre Stimme wird nur mit Ihrer ausdrücklichen Einwilligung dorthin übermittelt, die Sie erteilen, indem Sie nach dem Lesen des Hinweises auf dieser Seite auf Start drücken. Wenn Sie das nicht möchten, nutzen Sie den Video-Concierge nicht; die Chat- und Sprachassistenten funktionieren ohne ihn.
+
 ## Wie lange wir Daten aufbewahren
 
 Wir bewahren personenbezogene Daten nicht länger auf, als es für den
@@ -195,6 +201,7 @@ Zweck nötig ist, zu dem sie erhoben wurden. Diese Fristen wenden wir an.
 |---|---|
 | Diktier-Ton | Wird von DM2find nicht gespeichert |
 | Ton von Live-Sprachgesprächen | Wird von DM2find nicht gespeichert. Die Tonaufnahme ist bei ElevenLabs abgeschaltet. |
+| Demo des Video-Concierge (Audio und Transkript) | Wird von DM2find nicht gespeichert. Die Suchanfragen, die die Figur an unsere Server sendet, werden wie andere Sprachtranskripte aufbewahrt. Nuance Labs bewahrt Aufzeichnungen und Transkripte gemäß seinen eigenen Richtlinien auf; Sie können uns bitten, die Löschung zu beantragen, oder an privacy@nuancelabs.ai schreiben |
 | Sprachnachrichten über WhatsApp (Ton) | Wird von DM2find nach der Transkription nicht gespeichert |
 | Transkripte von WhatsApp-Sprachnachrichten | Höchstens 30 Tage, dann gelöscht |
 | Chatgespräche und Transkripte von Sprachgesprächen, außer Transkripte von WhatsApp-Sprachnachrichten | So lange sie helfen, die Antwortqualität zu verbessern, höchstens 12 Monate, dann gelöscht oder anonymisiert |
@@ -242,7 +249,7 @@ Onlinedienst ist vollkommen sicher; geben Sie daher im Chat keine
 sensiblen Angaben weiter.
 
 **Kinder.** Der Assistent richtet sich nicht an Kinder unter 16 Jahren,
-und wir erheben ihre Daten nicht wissentlich.
+und wir erheben ihre Daten nicht wissentlich. Die Demo des Video-Concierge ist für Erwachsene ab 18 Jahren bestimmt.
 
 **Beschwerden.** Sie können sich bei der niederländischen
 Datenschutzbehörde (Autoriteit Persoonsgegevens) oder bei der Behörde in
@@ -250,7 +257,7 @@ Ihrem eigenen Land beschweren.
 
 **Änderungen.** Wir aktualisieren diese Erklärung, wenn sich unser Dienst
 oder das Recht ändert, und passen das Datum unten an. Zuletzt
-aktualisiert: 30. November 2026.
+aktualisiert: 14. Dezember 2026.
 
 **Kontakt.** DM2find BV, Hilversum, Niederlande. Handelskammer 89552407.
 E-Mail: sales@dm2find.ai.
