@@ -1008,6 +1008,44 @@
     "euTenantId": "amsterdam-eu"
   },
   {
+    "slug": "andalucia",
+    "name": {
+      "en": "Andalucía"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Andalusia",
+    "tenantId": "andalucia-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/andalucia-eu",
+    "provenance": "official",
+    "dataSource": "andalucia",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.andalucia.org/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      37.3891,
+      -5.9845
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/viveandalucia.jpg",
+    "brandColor": "#4DBD69",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "andalucia-eu"
+  },
+  {
     "slug": "andorra-la-vella",
     "name": {
       "en": "Andorra la Vella"
@@ -1358,6 +1396,44 @@
     "calendarUrl": "https://uit.inapeldoorn.nl/english/",
     "website": "https://uit.inapeldoorn.nl/en/home/",
     "euTenantId": "apeldoorn-eu"
+  },
+  {
+    "slug": "aragon",
+    "name": {
+      "en": "Aragón"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Aragon",
+    "tenantId": "aragon-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/aragon-eu",
+    "provenance": "official",
+    "dataSource": "aragon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismodearagon.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.6488,
+      -0.8891
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/aragonturismo.jpg",
+    "brandColor": "#C82553",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "aragon-eu"
   },
   {
     "slug": "ardeche",
@@ -3846,6 +3922,44 @@
     "euTenantId": "cambolesbains-eu"
   },
   {
+    "slug": "canarias",
+    "name": {
+      "en": "Canarias"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Canary Islands",
+    "tenantId": "canarias-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/canarias-eu",
+    "provenance": "official",
+    "dataSource": "canarias",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.holaislascanarias.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      28.4636,
+      -16.2518
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/islascanarias.jpg",
+    "brandColor": "#1EBABF",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "canarias-eu"
+  },
+  {
     "slug": "cannes",
     "name": {
       "en": "Cannes"
@@ -4058,6 +4172,82 @@
     "calendarUrl": null,
     "voiceAgentId": null,
     "euTenantId": "castellon-eu"
+  },
+  {
+    "slug": "castillayleon",
+    "name": {
+      "en": "Castilla y León"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "castillayleon-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/castillayleon-eu",
+    "provenance": "official",
+    "dataSource": "castillayleon",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismocastillayleon.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.6523,
+      -4.7245
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/castillayleon.jpg",
+    "brandColor": "#8A0923",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "castillayleon-eu"
+  },
+  {
+    "slug": "catalunya",
+    "name": {
+      "en": "Catalunya"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Catalonia",
+    "tenantId": "catalunya-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/catalunya-eu",
+    "provenance": "official",
+    "dataSource": "catalunya",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.catalunya.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.3874,
+      2.1686
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/catalunya.jpg",
+    "brandColor": "#FFE100",
+    "calendarUrl": "https://www.catalunya.com/en/things-to-do/agenda",
+    "voiceAgentId": null,
+    "euTenantId": "catalunya-eu"
   },
   {
     "slug": "caux-vexin",
@@ -5010,6 +5200,44 @@
       "name": "KölnCard"
     },
     "euTenantId": "cologne-eu"
+  },
+  {
+    "slug": "comunitatvalenciana",
+    "name": {
+      "en": "Comunitat Valenciana"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "comunitatvalenciana-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/comunitatvalenciana-eu",
+    "provenance": "official",
+    "dataSource": "comunitatvalenciana",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.comunitatvalenciana.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      39.4699,
+      -0.3763
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/comunitatvalenciana.png",
+    "brandColor": "#0078BF",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "comunitatvalenciana-eu"
   },
   {
     "slug": "cordoba",
@@ -6762,6 +6990,44 @@
     "euTenantId": "28-eu"
   },
   {
+    "slug": "euskadi",
+    "name": {
+      "en": "Euskadi"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Basque Country",
+    "tenantId": "euskadi-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/euskadi-eu",
+    "provenance": "official",
+    "dataSource": "euskadi",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://tourism.euskadi.eus/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.8467,
+      -2.6727
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/euskadi.jpg",
+    "brandColor": "#006FF0",
+    "calendarUrl": "https://tourism.euskadi.eus/en/whats-on/",
+    "voiceAgentId": null,
+    "euTenantId": "euskadi-eu"
+  },
+  {
     "slug": "evreux",
     "name": {
       "en": "Évreux"
@@ -7350,6 +7616,44 @@
     "calendarUrl": null,
     "voiceAgentId": null,
     "euTenantId": "fuerteventura-eu"
+  },
+  {
+    "slug": "galicia",
+    "name": {
+      "en": "Galicia"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Galicia",
+    "tenantId": "galicia-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/galicia-eu",
+    "provenance": "official",
+    "dataSource": "galicia",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismo.gal/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.8782,
+      -8.5448
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/turgalicia.jpg",
+    "brandColor": "#0672B0",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "galicia-eu"
   },
   {
     "slug": "gandia",
@@ -14041,6 +14345,44 @@
     "calendarUrl": null,
     "voiceAgentId": null,
     "euTenantId": null
+  },
+  {
+    "slug": "navarra",
+    "name": {
+      "en": "Navarra"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Navarre",
+    "tenantId": "navarra-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/navarra-eu",
+    "provenance": "official",
+    "dataSource": "navarra",
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitnavarra.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.818,
+      -1.6432
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/navarra.jpg",
+    "brandColor": "#D5232C",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "navarra-eu"
   },
   {
     "slug": "nevers",

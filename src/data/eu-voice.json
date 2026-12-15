@@ -1,6 +1,6 @@
 {
  "_comment": "Export from tenants (data_residency = eu_sovereign, voice_provider = livekit, web_voice_enabled). Regenerate with the query in README; the site derives every voice count from this file.",
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "stt": {
   "who": "Mistral Voxtral 3",
   "what": "Realtime transcription with automatic language detection",
@@ -322,6 +322,20 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "andalucia-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "aragon-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "barcelona-eu",
    "iso": "ES",
    "level": "city",
@@ -350,6 +364,34 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "canarias-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "castillayleon-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "catalunya-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "comunitatvalenciana-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "cordoba-eu",
    "iso": "ES",
    "level": "city",
@@ -371,9 +413,23 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "euskadi-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "figueres-eu",
    "iso": "ES",
    "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "galicia-eu",
+   "iso": "ES",
+   "level": "region",
    "main": "es",
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
@@ -430,6 +486,13 @@
    "t": "malaga-eu",
    "iso": "ES",
    "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "navarra-eu",
+   "iso": "ES",
+   "level": "region",
    "main": "es",
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
