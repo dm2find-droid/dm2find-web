@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Chat from '../components/Chat.astro';
 import EuBadges from '../components/EuBadges.astro';
+import WorldMap from '../components/WorldMap.astro';
 
 const all = (await getCollection('destinations')).map(e => e.data);
 const countries = new Set(all.map(d => d.countryName)).size;
@@ -61,6 +62,8 @@ const first = all.find(d => d.slug === 'bordeaux') ?? all[0];
       </a>
     </div>
   </section>
+
+  <WorldMap dests={all} />
 
   <section class="border-y border-(--color-line-2) bg-(--color-paper-2) py-12">
     <div class="mx-auto max-w-6xl px-5">

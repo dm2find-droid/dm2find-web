@@ -1,0 +1,113 @@
+---
+/**
+ * "Live in N countries" — wereldkaart voor de homepage, getekend bij elke build uit destinations.json.
+ * Eén stip per bestemming, één label per land. Niets staat met de hand in: komt er een bestemming of land bij,
+ * dan beweegt de kaart mee. Zie src/lib/worldMap.ts. Bewust een donkere pine-kaart met terracotta labels,
+ * zodat hij bij de site past en niet op een standaard kaartenstijl lijkt.
+ */
+import { buildWorldMap } from '../lib/worldMap';
+import world from '../data/map/world.json';
+
+interface Props {
+  dests: { country: string; countryName: string; coords?: [number, number] }[];
+}
+const { dests } = Astro.props;
+const m = buildWorldMap(world as any, dests);
+for (const c of m.missing) console.warn(`[WorldMap] land ${c} staat niet in world.json: geen kleur, wel een stip en een label`);
+
+const [X0, Y0, W, H] = m.viewBox;
+const sorted = m.chips;
+const top = sorted.slice(0, 6).map((c) => `${c.name} ${c.n}`).join(', ');
+const desc = `World map with ${m.total} live destinations in ${m.countries} countries. Most: ${top}.`;
+---
+<section class="wm" aria-labelledby="wm-title">
+  <div class="wm-wrap">
+    <p class="wm-kicker">Live demos</p>
+    <h2 id="wm-title" class="wm-title">{m.total} destinations live in {m.countries} countries</h2>
+    <p class="wm-sub">
+      Every dot is a concierge you can open and use right now. A destination that runs both an EU and an international edition is one dot, not two.
+    </p>
+
+    <div class="wm-scroll" data-focus={m.focus.toFixed(3)}>
+      <svg class="wm-svg" viewBox={`${X0} ${Y0} ${W} ${H}`} role="img" aria-labelledby="wm-t wm-d" preserveAspectRatio="xMidYMid meet">
+        <title id="wm-t">{m.total} live destinations in {m.countries} countries</title>
+        <desc id="wm-d">{desc}</desc>
+        <rect class="wm-sea" x={X0} y={Y0} width={W} height={H} />
+        <g class="wm-land" aria-hidden="true">
+          {m.land.map((l) => <path d={l.d} class:list={['c', l.cov && 'cov']} />)}
+        </g>
+        <g class="wm-dots" aria-hidden="true">
+          {m.dots.map(([x, y]) => <circle cx={x} cy={y} r="1.7" />)}
+        </g>
+        <g class="wm-lead" aria-hidden="true">
+          {m.pills.filter((p) => p.leader).map((p) => (
+            <>
+              <line x1={p.leader![0]} y1={p.leader![1]} x2={p.leader![2]} y2={p.leader![3]} />
+              <circle cx={p.leader![0]} cy={p.leader![1]} r="2.8" class="anchor" />
+            </>
+          ))}
+        </g>
+        <g class="wm-pills">
+          {m.pills.map((p) => (
+            <a href={`/countries/${p.iso.toLowerCase()}`} class="pill" aria-label={`${p.name}: ${p.n} live ${p.n === 1 ? 'destination' : 'destinations'}`}>
+              <rect x={p.x} y={p.y} width={p.w} height={p.h} rx={p.h / 2} class="pb" />
+              <rect x={p.x + 3} y={p.y + 3} width={p.badgeW} height={p.h - 6} rx={(p.h - 6) / 2} class="bd" />
+              <text x={p.x + 3 + p.badgeW / 2} y={p.y + p.h / 2 + 4} class="bn" text-anchor="middle">{p.n}</text>
+              <text x={p.x + 3 + p.badgeW + 7} y={p.y + p.h / 2 + 4.3} class="nm">{p.name}</text>
+            </a>
+          ))}
+        </g>
+      </svg>
+    </div>
+
+    <p class="wm-swipe">Swipe the map sideways to explore.</p>
+
+    <ul class="wm-chips" aria-label="All countries">
+      {sorted.map((c) => (
+        <li><a href={`/countries/${c.iso.toLowerCase()}`}><b>{c.n}</b> {c.name}</a></li>
+      ))}
+    </ul>
+    <p class="wm-foot">Borders: <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a>. Dots mark where each destination is.</p>
+  </div>
+</section>
+
+<style>
+  .wm { background: #0f2a24; color: #fcfaf7; padding: 3.5rem 0 3rem; }
+  .wm-wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+  .wm-kicker { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #f0b49a; }
+  .wm-title { margin-top: .6rem; font-family: var(--font-serif); font-size: clamp(1.6rem, 3.6vw, 2.4rem); font-weight: 600; line-height: 1.15; color: #fcfaf7; }
+  .wm-sub { margin-top: .8rem; max-width: 62ch; color: #b9cfc8; line-height: 1.6; }
+  .wm-scroll { margin-top: 1.75rem; overflow-x: auto; border-radius: 18px; background: #123830; -webkit-overflow-scrolling: touch; }
+  .wm-svg { display: block; width: 100%; min-width: 900px; height: auto; }
+  .wm-sea { fill: #123830; }
+  .wm-land .c { fill: #1d4a40; stroke: #123830; stroke-width: .6; stroke-linejoin: round; }
+  .wm-land .c.cov { fill: #2f7a66; }
+  .wm-dots circle { fill: #ffd7bf; opacity: .92; }
+  .wm-lead line { stroke: #fcfaf7; stroke-opacity: .55; stroke-width: 1; }
+  .wm-lead .anchor { fill: #c0562f; stroke: #fcfaf7; stroke-width: 1.2; }
+  .pill { cursor: pointer; text-decoration: none; }
+  .pill .pb { fill: #fcfaf7; stroke: rgba(15, 42, 36, .25); stroke-width: 1; transition: fill .12s; }
+  .pill .bd { fill: #c0562f; }
+  .pill .bn { font: 700 11.5px/1 var(--font-sans); fill: #fff; }
+  .pill .nm { font: 600 12.5px/1 var(--font-sans); fill: #1f2724; }
+  .pill:hover .pb, .pill:focus-visible .pb { fill: #fbede6; stroke: #c0562f; }
+  .pill:focus-visible { outline: none; }
+  .pill:focus-visible .pb { stroke-width: 2; }
+  .wm-chips { list-style: none; margin: 1.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem .5rem; }
+  .wm-chips a { display: inline-block; padding: .28rem .7rem; border-radius: 999px; background: rgba(252, 250, 247, .08); color: #dff2ec; font-size: .8rem; text-decoration: none; transition: background .12s; }
+  .wm-chips a b { color: #f0b49a; margin-right: .15rem; }
+  .wm-chips a:hover, .wm-chips a:focus-visible { background: rgba(252, 250, 247, .18); }
+  .wm-foot { margin-top: 1rem; font-size: .75rem; color: #7f9a92; }
+  .wm-foot a { color: #b9cfc8; text-decoration: underline; }
+  .wm-swipe { display: none; margin-top: .5rem; font-size: .75rem; color: #7f9a92; }
+  @media (max-width: 920px) { .wm-swipe { display: block; } }
+  @media (prefers-reduced-motion: reduce) { .pill .pb, .wm-chips a { transition: none; } }
+</style>
+
+<script>
+  /* Op een smal scherm begint de kaart bij Europa in plaats van bij Alaska. Zonder JS blijft hij gewoon scrollbaar. */
+  document.querySelectorAll<HTMLElement>('.wm-scroll[data-focus]').forEach((el) => {
+    const f = parseFloat(el.dataset.focus ?? '0.5');
+    if (el.scrollWidth > el.clientWidth) el.scrollLeft = f * el.scrollWidth - el.clientWidth / 2;
+  });
+</script>
