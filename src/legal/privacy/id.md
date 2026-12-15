@@ -34,6 +34,8 @@ Mikrofon hanya digunakan setelah Anda mengetuk tombol, dan peramban Anda akan me
 
 **Opsi khusus UE.** Destinasi dapat memilih konfigurasi yang sepenuhnya berada di Eropa. Dalam hal ini, audio dikte direkam di peramban Anda, diubah menjadi berkas audio singkat, dan dikirim melalui server kami sendiri di Jerman ke layanan ucapan-ke-teks yang dihosting oleh Scaleway di UE. Asisten suara Eropa dan obrolan Eropa menggunakan model terbuka untuk mendengar dan berbicara, serta Mistral untuk jawaban, semuanya dihosting oleh Scaleway di Prancis dan Belanda. Pencarian data destinasi dilakukan di server kami sendiri di Jerman. Tidak ada penyedia dari Amerika Serikat yang terlibat.
 
+**Concierge video (demo).** Di video.dm2find.ai kami menampilkan demo tempat Anda berbicara dengan karakter AI di layar. Ini adalah demo DM2find, bukan asisten suatu destinasi, dan hanya untuk orang dewasa. Audio mikrofon Anda dialirkan ke Nuance Labs di Amerika Serikat, yang mengubah ucapan Anda menjadi teks serta menghasilkan suara dan gambar bergerak karakter tersebut. Kamera Anda tidak digunakan. Nuance Labs dapat merekam percakapan, menyimpan transkrip, dan menggunakannya untuk meningkatkan dan melatih model AI-nya, berdasarkan ketentuan dan kebijakan privasinya sendiri; kami tidak mengendalikan hal itu. Halaman tersebut memberi tahu Anda tentang hal ini sebelum Anda mulai, dan tidak ada yang dikirim sampai Anda menekan Start. Pertanyaan yang dikirim karakter ke pencarian data destinasi kami diproses di server kami di Jerman. Concierge video tidak termasuk dalam "Opsi khusus UE".
+
 DM2find tidak menyimpan audio dikte. Alur kerja yang memprosesnya diatur untuk tidak menyimpan audio maupun teks yang dihasilkan setelah permintaan berhasil. Transkrip percakapan suara bersifat anonim dan hanya disimpan selama masih membantu meningkatkan kualitas jawaban, paling lama 12 bulan. Pengecualiannya adalah transkrip pesan suara yang dikirim melalui WhatsApp: disimpan paling lama 30 hari (lihat "Saluran perpesanan").
 
 ## Saluran perpesanan
@@ -76,6 +78,7 @@ Kami hanya menggunakan data pribadi untuk tujuan di bawah ini. Jika destinasi ad
 |---|---|
 | Menjawab pertanyaan Anda dan menjalankan asisten | Kepentingan sah dalam menyediakan layanan yang Anda minta, atau pelaksanaan kontrak |
 | Menggunakan mikrofon untuk suara dan dikte | Persetujuan Anda, yang diberikan saat Anda mengetuk tombol dan mengizinkan akses mikrofon di peramban |
+| Demo concierge video, termasuk pengiriman suara Anda ke Nuance Labs di Amerika Serikat | Persetujuan eksplisit Anda, yang diberikan saat Anda menekan Start di halaman tersebut |
 | Menyimpan profil perjalanan dan menggunakannya untuk menyesuaikan jawaban | Persetujuan Anda, yang diberikan di halaman profil |
 | Keamanan, pencegahan penyalahgunaan, dan perbaikan kesalahan | Kepentingan sah dalam menjaga layanan tetap aman dan berfungsi |
 | Meningkatkan kualitas jawaban dan layanan | Kepentingan sah, dengan penggunaan data pribadi seminimal mungkin |
@@ -93,6 +96,7 @@ Kami hanya membagikan data pribadi kepada pihak di bawah ini, dan hanya sejauh d
 | Hetzner | Menghosting server, basis data, dan aplikasi obrolan kami | Jerman |
 | Scaleway | Ucapan-ke-teks, model bahasa Mistral, dan teks-ke-ucapan untuk opsi khusus UE, di obrolan dan suara | Prancis dan Belanda |
 | ElevenLabs | Percakapan suara langsung untuk destinasi yang menggunakan asisten suara standar | Amerika Serikat |
+| Nuance Labs | Suara dan karakter di layar dalam demo concierge video di video.dm2find.ai. Dapat menyimpan rekaman dan transkrip serta menggunakannya untuk melatih modelnya, berdasarkan kebijakan privasinya sendiri | Amerika Serikat |
 | OpenAI | Model bahasa yang menyusun jawaban dalam konfigurasi obrolan standar. Kami menggunakan beberapa model dan memilih model terkecil yang mampu menangani tugasnya | Amerika Serikat |
 | Pembuat peramban Anda | Dikte bawaan, jika Anda menggunakannya (misalnya Google di Chrome) | Bergantung pada pembuatnya |
 | Destinasi | Menerima percakapan sebagai pengendali data dan dapat menerima statistik anonim | Ditentukan oleh destinasi |
@@ -108,6 +112,8 @@ Server kami berada di Jerman. Destinasi yang memilih opsi khusus UE memproses su
 
 Dalam konfigurasi standar, beberapa penyedia memproses data di Amerika Serikat: ElevenLabs untuk suara, OpenAI untuk jawaban obrolan, dan pembuat peramban Anda jika Anda menggunakan dikte peramban. Kami mengandalkan Kerangka Privasi Data UE-AS (EU-US Data Privacy Framework) jika penyedia telah tersertifikasi, dan jika tidak, pada klausul kontrak standar Komisi Eropa beserta perlindungan yang dijelaskan dalam ketentuan penyedia. Anda dapat meminta salinan perlindungan yang berlaku kepada kami. Platform perpesanan, Cal.com, dan Google memproses data berdasarkan ketentuan mereka sendiri dan dapat melakukannya di luar UE.
 
+Demo concierge video adalah kasus tersendiri. Nuance Labs memproses percakapan di Amerika Serikat, dan kami tidak dapat menjamin tingkat perlindungan di sana sama seperti di UE. Suara Anda hanya dikirim ke sana dengan persetujuan eksplisit Anda, yang Anda berikan dengan menekan Start setelah membaca pemberitahuan di halaman tersebut. Jika Anda tidak menginginkannya, jangan gunakan concierge video; asisten obrolan dan suara tetap berfungsi tanpanya.
+
 ## Berapa lama kami menyimpan data
 
 Kami tidak menyimpan data pribadi lebih lama dari yang diperlukan untuk tujuan pengumpulannya. Berikut jangka waktu yang kami terapkan.
@@ -116,6 +122,7 @@ Kami tidak menyimpan data pribadi lebih lama dari yang diperlukan untuk tujuan p
 |---|---|
 | Audio dikte | Tidak disimpan oleh DM2find |
 | Audio percakapan suara langsung | Tidak disimpan oleh DM2find. Perekaman di ElevenLabs dinonaktifkan. |
+| Demo concierge video (audio dan transkrip) | Tidak disimpan oleh DM2find. Pertanyaan pencarian yang dikirim karakter ke server kami disimpan seperti transkrip suara lainnya. Nuance Labs menyimpan rekaman dan transkrip berdasarkan kebijakannya sendiri; Anda dapat meminta kami mengajukan penghapusan, atau menulis ke privacy@nuancelabs.ai |
 | Pesan suara WhatsApp (audio) | Tidak disimpan oleh DM2find setelah ditranskripsi |
 | Transkrip pesan suara WhatsApp | Paling lama 30 hari, lalu dihapus |
 | Percakapan obrolan dan transkrip suara, kecuali transkrip pesan suara WhatsApp | Selama masih membantu meningkatkan kualitas jawaban, paling lama 12 bulan, lalu dihapus atau dianonimkan |
@@ -141,10 +148,10 @@ Situs web dm2find.ai saat ini tidak menggunakan alat analitik. Jika kami menamba
 
 **Keamanan.** Kami menggunakan koneksi terenkripsi, kontrol akses, hosting di Eropa, dan pemisahan logis antar destinasi. Kami membatasi akses ke data pribadi hanya untuk orang dan sistem yang memerlukannya. Tidak ada layanan daring yang sepenuhnya aman, jadi jangan bagikan informasi sensitif di obrolan.
 
-**Anak-anak.** Asisten tidak ditujukan untuk anak di bawah 16 tahun, dan kami tidak dengan sengaja mengumpulkan data mereka.
+**Anak-anak.** Asisten tidak ditujukan untuk anak di bawah 16 tahun, dan kami tidak dengan sengaja mengumpulkan data mereka. Demo concierge video ditujukan bagi orang dewasa berusia 18 tahun ke atas.
 
 **Pengaduan.** Anda dapat mengajukan pengaduan kepada Otoritas Perlindungan Data Belanda (Autoriteit Persoonsgegevens) atau otoritas pengawas di negara Anda.
 
-**Perubahan.** Kami memperbarui kebijakan ini apabila layanan kami atau hukum berubah, dan menyesuaikan tanggal di bawah ini. Terakhir diperbarui: 30 November 2026.
+**Perubahan.** Kami memperbarui kebijakan ini apabila layanan kami atau hukum berubah, dan menyesuaikan tanggal di bawah ini. Terakhir diperbarui: 14 Desember 2026.
 
 **Kontak.** DM2find BV, Hilversum, Belanda. Kamar Dagang 89552407. Email: sales@dm2find.ai.
