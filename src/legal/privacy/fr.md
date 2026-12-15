@@ -66,6 +66,8 @@ impliqué.
 
 **Concierge vidéo (démo).** Sur video.dm2find.ai, nous présentons une démo dans laquelle vous parlez à un personnage IA à l'écran. Il s'agit d'une démo de DM2find, et non de l'assistant d'une destination ; elle est réservée aux adultes. Le son de votre microphone est transmis en continu à Nuance Labs, aux États-Unis, qui convertit votre parole en texte et génère la voix et l'image animée du personnage. Votre caméra n'est pas utilisée. Nuance Labs peut enregistrer la conversation, en conserver une transcription et les utiliser pour améliorer et entraîner ses modèles d'IA, selon ses propres conditions et sa propre politique de confidentialité ; nous n'avons pas de contrôle sur ce point. La page vous en informe avant de commencer, et rien n'est envoyé tant que vous n'avez pas appuyé sur Start. Les questions que le personnage adresse à notre recherche de données de destination sont traitées sur nos serveurs en Allemagne. Le concierge vidéo ne fait pas partie de « Option 100 % UE ».
 
+**Concierge vidéo sur l'assistant vocal européen (démo).** Sur videobey.dm2find.ai, nous présentons une seconde démo dans laquelle vous parlez à un personnage IA à l'écran. Il s'agit d'une démo de DM2find, et non de l'assistant d'une destination ; elle est réservée aux adultes. Votre voix est traitée par l'assistant vocal européen décrit sous « Option 100 % UE » ; la page ne transmet pas le son de votre microphone à l'entreprise qui génère le visage. Cette entreprise, Beyond Presence, reçoit la voix de synthèse du personnage, qui contient les réponses et peut reprendre ce que vous avez demandé, et renvoie l'image animée. Votre caméra n'est pas utilisée. La page vous en informe avant de commencer, et rien n'est envoyé tant que vous n'avez pas appuyé sur Start.
+
 DM2find ne conserve pas le son de la dictée. Le processus qui le traite
 est configuré pour ne conserver ni le son ni le texte obtenu après une
 requête réussie. Les transcriptions des conversations vocales sont
@@ -159,6 +161,7 @@ service. Nous ne vendons pas de données personnelles.
 | Scaleway | Reconnaissance vocale, modèle de langage Mistral et synthèse vocale pour l'option 100 % UE, dans le chat et la voix | France et Pays-Bas |
 | ElevenLabs | Conversations vocales en direct pour les destinations qui utilisent l'assistant vocal standard | États-Unis |
 | Nuance Labs | Voix et personnage à l'écran dans la démo du concierge vidéo sur video.dm2find.ai. Peut conserver un enregistrement et une transcription et les utiliser pour entraîner ses modèles, selon sa propre politique de confidentialité | États-Unis |
+| Beyond Presence | Génère le personnage à l'écran dans la démo du concierge vidéo sur videobey.dm2find.ai, à partir de la voix de synthèse du personnage. Ne reçoit pas le son de votre microphone | Conserve les données en Europe ; une conversation en direct peut être traitée dans une autre région |
 | OpenAI | Modèles de langage qui rédigent les réponses dans la configuration de chat standard. Nous utilisons plusieurs modèles et choisissons le plus petit capable de la tâche | États-Unis |
 | L'éditeur de votre navigateur | Dictée intégrée, si vous l'utilisez (par exemple Google dans Chrome) | Selon l'éditeur |
 | La destination | Reçoit la conversation en tant que responsable du traitement, et peut recevoir des statistiques anonymisées | Fixé par la destination |
@@ -194,6 +197,8 @@ conditions et peuvent le faire hors de l'UE.
 
 La démo du concierge vidéo est un cas à part. Nuance Labs traite la conversation aux États-Unis, et nous ne pouvons pas y garantir le même niveau de protection que dans l'UE. Votre voix n'y est envoyée qu'avec votre consentement explicite, que vous donnez en appuyant sur Start après avoir lu l'avis affiché sur cette page. Si vous ne le souhaitez pas, n'utilisez pas le concierge vidéo ; les assistants de chat et vocaux fonctionnent sans lui.
 
+La démo du concierge vidéo sur videobey.dm2find.ai fait appel à Beyond Presence pour le visage. Selon sa documentation, Beyond Presence conserve les données de ses clients en Europe, mais traite une conversation en direct dans la région la plus proche au sein d'un réseau mondial, sans garantie que ce soit dans l'UE. Ce qu'elle reçoit est la voix de synthèse du personnage, et non la vôtre. Si vous ne le souhaitez pas, n'utilisez pas cette démo ; les assistants de chat et vocaux fonctionnent sans elle.
+
 ## Durée de conservation
 
 Nous conservons les données personnelles pas plus longtemps que
@@ -205,6 +210,7 @@ les durées que nous appliquons.
 | Son de la dictée | Non conservé par DM2find |
 | Son des conversations vocales en direct | Non conservé par DM2find. L'enregistrement audio est désactivé chez ElevenLabs. |
 | Démo du concierge vidéo (audio et transcription) | Non conservés par DM2find. Les questions de recherche que le personnage envoie à nos serveurs sont conservées comme les autres transcriptions vocales. Nuance Labs conserve les enregistrements et les transcriptions selon sa propre politique ; vous pouvez nous demander d'en solliciter la suppression, ou écrire à privacy@nuancelabs.ai |
+| Démo du concierge vidéo sur videobey.dm2find.ai | Non conservés par DM2find. Les questions de recherche que le personnage envoie à nos serveurs sont conservées comme les autres transcriptions vocales. Ce que Beyond Presence conserve relève de sa propre politique |
 | Messages vocaux WhatsApp (son) | Non conservés par DM2find après transcription |
 | Transcriptions des messages vocaux WhatsApp | 30 jours au maximum, puis supprimées |
 | Conversations de chat et transcriptions vocales, hors transcriptions des messages vocaux WhatsApp | Tant qu'elles servent à améliorer la qualité des réponses, et au maximum 12 mois, puis supprimées ou anonymisées |
@@ -261,7 +267,7 @@ Persoonsgegevens) ou de l'autorité de votre propre pays.
 
 **Modifications.** Nous mettrons à jour cette politique lorsque notre
 service ou la loi évoluent, et modifierons la date ci-dessous. Dernière
-mise à jour : 14 décembre 2026.
+mise à jour : 15 décembre 2026.
 
 **Contact.** DM2find BV, Hilversum, Pays-Bas. Chambre de commerce
 89552407. E-mail : sales@dm2find.ai.

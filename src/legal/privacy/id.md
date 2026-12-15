@@ -36,6 +36,8 @@ Mikrofon hanya digunakan setelah Anda mengetuk tombol, dan peramban Anda akan me
 
 **Concierge video (demo).** Di video.dm2find.ai kami menampilkan demo tempat Anda berbicara dengan karakter AI di layar. Ini adalah demo DM2find, bukan asisten suatu destinasi, dan hanya untuk orang dewasa. Audio mikrofon Anda dialirkan ke Nuance Labs di Amerika Serikat, yang mengubah ucapan Anda menjadi teks serta menghasilkan suara dan gambar bergerak karakter tersebut. Kamera Anda tidak digunakan. Nuance Labs dapat merekam percakapan, menyimpan transkrip, dan menggunakannya untuk meningkatkan dan melatih model AI-nya, berdasarkan ketentuan dan kebijakan privasinya sendiri; kami tidak mengendalikan hal itu. Halaman tersebut memberi tahu Anda tentang hal ini sebelum Anda mulai, dan tidak ada yang dikirim sampai Anda menekan Start. Pertanyaan yang dikirim karakter ke pencarian data destinasi kami diproses di server kami di Jerman. Concierge video tidak termasuk dalam "Opsi khusus UE".
 
+**Concierge video pada asisten suara Eropa (demo).** Di videobey.dm2find.ai kami menampilkan demo kedua tempat Anda berbicara dengan karakter AI di layar. Ini adalah demo DM2find, bukan asisten suatu destinasi, dan hanya untuk orang dewasa. Suara Anda diproses oleh asisten suara Eropa yang dijelaskan pada "Opsi khusus UE"; halaman tersebut tidak mengirimkan audio mikrofon Anda kepada perusahaan yang membuat wajah itu. Perusahaan tersebut, Beyond Presence, menerima suara karakter yang dihasilkan komputer, yang berisi jawaban dan dapat mengulang apa yang Anda tanyakan, lalu mengirimkan kembali gambar bergerak. Kamera Anda tidak digunakan. Halaman tersebut memberi tahu Anda tentang hal ini sebelum Anda mulai, dan tidak ada yang dikirim sampai Anda menekan Start.
+
 DM2find tidak menyimpan audio dikte. Alur kerja yang memprosesnya diatur untuk tidak menyimpan audio maupun teks yang dihasilkan setelah permintaan berhasil. Transkrip percakapan suara bersifat anonim dan hanya disimpan selama masih membantu meningkatkan kualitas jawaban, paling lama 12 bulan. Pengecualiannya adalah transkrip pesan suara yang dikirim melalui WhatsApp: disimpan paling lama 30 hari (lihat "Saluran perpesanan").
 
 ## Saluran perpesanan
@@ -97,6 +99,7 @@ Kami hanya membagikan data pribadi kepada pihak di bawah ini, dan hanya sejauh d
 | Scaleway | Ucapan-ke-teks, model bahasa Mistral, dan teks-ke-ucapan untuk opsi khusus UE, di obrolan dan suara | Prancis dan Belanda |
 | ElevenLabs | Percakapan suara langsung untuk destinasi yang menggunakan asisten suara standar | Amerika Serikat |
 | Nuance Labs | Suara dan karakter di layar dalam demo concierge video di video.dm2find.ai. Dapat menyimpan rekaman dan transkrip serta menggunakannya untuk melatih modelnya, berdasarkan kebijakan privasinya sendiri | Amerika Serikat |
+| Beyond Presence | Membuat karakter di layar dalam demo concierge video di videobey.dm2find.ai, dari suara karakter yang dihasilkan komputer. Tidak menerima audio mikrofon Anda | Menyimpan data di Eropa; percakapan langsung dapat diproses di wilayah lain |
 | OpenAI | Model bahasa yang menyusun jawaban dalam konfigurasi obrolan standar. Kami menggunakan beberapa model dan memilih model terkecil yang mampu menangani tugasnya | Amerika Serikat |
 | Pembuat peramban Anda | Dikte bawaan, jika Anda menggunakannya (misalnya Google di Chrome) | Bergantung pada pembuatnya |
 | Destinasi | Menerima percakapan sebagai pengendali data dan dapat menerima statistik anonim | Ditentukan oleh destinasi |
@@ -114,6 +117,8 @@ Dalam konfigurasi standar, beberapa penyedia memproses data di Amerika Serikat: 
 
 Demo concierge video adalah kasus tersendiri. Nuance Labs memproses percakapan di Amerika Serikat, dan kami tidak dapat menjamin tingkat perlindungan di sana sama seperti di UE. Suara Anda hanya dikirim ke sana dengan persetujuan eksplisit Anda, yang Anda berikan dengan menekan Start setelah membaca pemberitahuan di halaman tersebut. Jika Anda tidak menginginkannya, jangan gunakan concierge video; asisten obrolan dan suara tetap berfungsi tanpanya.
 
+Demo concierge video di videobey.dm2find.ai menggunakan Beyond Presence untuk wajahnya. Menurut dokumentasinya, Beyond Presence menyimpan data pelanggan di Eropa, tetapi memproses percakapan langsung di wilayah terdekat dalam jaringan global, yang tidak dijamin berada di UE. Yang diterimanya adalah suara karakter yang dihasilkan komputer, bukan suara Anda. Jika Anda tidak menginginkannya, jangan gunakan demo tersebut; asisten obrolan dan suara tetap berfungsi tanpanya.
+
 ## Berapa lama kami menyimpan data
 
 Kami tidak menyimpan data pribadi lebih lama dari yang diperlukan untuk tujuan pengumpulannya. Berikut jangka waktu yang kami terapkan.
@@ -123,6 +128,7 @@ Kami tidak menyimpan data pribadi lebih lama dari yang diperlukan untuk tujuan p
 | Audio dikte | Tidak disimpan oleh DM2find |
 | Audio percakapan suara langsung | Tidak disimpan oleh DM2find. Perekaman di ElevenLabs dinonaktifkan. |
 | Demo concierge video (audio dan transkrip) | Tidak disimpan oleh DM2find. Pertanyaan pencarian yang dikirim karakter ke server kami disimpan seperti transkrip suara lainnya. Nuance Labs menyimpan rekaman dan transkrip berdasarkan kebijakannya sendiri; Anda dapat meminta kami mengajukan penghapusan, atau menulis ke privacy@nuancelabs.ai |
+| Demo concierge video di videobey.dm2find.ai | Tidak disimpan oleh DM2find. Pertanyaan pencarian yang dikirim karakter ke server kami disimpan seperti transkrip suara lainnya. Apa yang disimpan Beyond Presence ditentukan oleh kebijakannya sendiri |
 | Pesan suara WhatsApp (audio) | Tidak disimpan oleh DM2find setelah ditranskripsi |
 | Transkrip pesan suara WhatsApp | Paling lama 30 hari, lalu dihapus |
 | Percakapan obrolan dan transkrip suara, kecuali transkrip pesan suara WhatsApp | Selama masih membantu meningkatkan kualitas jawaban, paling lama 12 bulan, lalu dihapus atau dianonimkan |
@@ -152,6 +158,6 @@ Situs web dm2find.ai saat ini tidak menggunakan alat analitik. Jika kami menamba
 
 **Pengaduan.** Anda dapat mengajukan pengaduan kepada Otoritas Perlindungan Data Belanda (Autoriteit Persoonsgegevens) atau otoritas pengawas di negara Anda.
 
-**Perubahan.** Kami memperbarui kebijakan ini apabila layanan kami atau hukum berubah, dan menyesuaikan tanggal di bawah ini. Terakhir diperbarui: 14 Desember 2026.
+**Perubahan.** Kami memperbarui kebijakan ini apabila layanan kami atau hukum berubah, dan menyesuaikan tanggal di bawah ini. Terakhir diperbarui: 15 Desember 2026.
 
 **Kontak.** DM2find BV, Hilversum, Belanda. Kamar Dagang 89552407. Email: sales@dm2find.ai.

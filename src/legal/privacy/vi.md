@@ -36,6 +36,8 @@ Micrô chỉ được sử dụng sau khi bạn chạm vào nút, và trình duy
 
 **Trợ lý video (bản demo).** Tại video.dm2find.ai, chúng tôi giới thiệu một bản demo trong đó bạn trò chuyện với một nhân vật AI trên màn hình. Đây là bản demo của DM2find, không phải trợ lý của một điểm đến, và chỉ dành cho người lớn. Âm thanh từ micrô của bạn được truyền trực tiếp tới Nuance Labs tại Hoa Kỳ, nơi chuyển giọng nói của bạn thành văn bản và tạo ra giọng nói cùng hình ảnh chuyển động của nhân vật. Máy ảnh của bạn không được sử dụng. Nuance Labs có thể ghi lại cuộc trò chuyện, lưu bản chép lời và dùng chúng để cải thiện và huấn luyện các mô hình AI của mình, theo điều khoản và chính sách quyền riêng tư riêng của họ; chúng tôi không kiểm soát việc đó. Trang sẽ thông báo điều này trước khi bạn bắt đầu, và không có gì được gửi đi cho đến khi bạn nhấn Start. Các câu hỏi mà nhân vật gửi tới công cụ tìm kiếm dữ liệu điểm đến của chúng tôi được xử lý trên máy chủ của chúng tôi tại Đức. Trợ lý video không thuộc "Tùy chọn chỉ trong EU".
 
+**Trợ lý video trên trợ lý giọng nói châu Âu (demo).** Tại videobey.dm2find.ai, chúng tôi giới thiệu bản demo thứ hai, trong đó bạn trò chuyện với một nhân vật AI trên màn hình. Đây là bản demo của DM2find, không phải trợ lý của một điểm đến, và chỉ dành cho người lớn. Giọng nói của bạn được xử lý bởi trợ lý giọng nói châu Âu được mô tả tại "Tùy chọn chỉ trong EU"; trang không gửi âm thanh từ micrô của bạn tới công ty tạo ra khuôn mặt. Công ty đó, Beyond Presence, nhận giọng nói do máy tính tạo ra của nhân vật, trong đó có các câu trả lời và có thể nhắc lại điều bạn đã hỏi, rồi gửi lại hình ảnh chuyển động. Máy ảnh của bạn không được sử dụng. Trang sẽ thông báo điều này trước khi bạn bắt đầu, và không có gì được gửi đi cho đến khi bạn nhấn Start.
+
 DM2find không lưu trữ âm thanh đọc chính tả. Quy trình xử lý được thiết lập để không giữ lại cả âm thanh lẫn văn bản thu được sau khi yêu cầu thành công. Bản ghi văn bản của các cuộc trò chuyện bằng giọng nói là ẩn danh và chỉ được lưu giữ trong thời gian chúng còn giúp cải thiện chất lượng câu trả lời, tối đa 12 tháng. Ngoại lệ là bản ghi văn bản của tin nhắn thoại gửi qua WhatsApp: được lưu giữ tối đa 30 ngày (xem "Kênh nhắn tin").
 
 ## Kênh nhắn tin
@@ -97,6 +99,7 @@ Chúng tôi chỉ chia sẻ dữ liệu cá nhân với các bên dưới đây,
 | Scaleway | Chuyển giọng nói thành văn bản, mô hình ngôn ngữ Mistral và chuyển văn bản thành giọng nói cho tùy chọn chỉ trong EU, trong trò chuyện và giọng nói | Pháp và Hà Lan |
 | ElevenLabs | Trò chuyện trực tiếp bằng giọng nói cho các điểm đến sử dụng trợ lý giọng nói tiêu chuẩn | Hoa Kỳ |
 | Nuance Labs | Giọng nói và nhân vật trên màn hình trong bản demo trợ lý video tại video.dm2find.ai. Có thể lưu bản ghi và bản chép lời và dùng chúng để huấn luyện mô hình của mình, theo chính sách quyền riêng tư riêng của họ | Hoa Kỳ |
+| Beyond Presence | Tạo nhân vật trên màn hình trong bản demo trợ lý video tại videobey.dm2find.ai, từ giọng nói do máy tính tạo ra của nhân vật. Không nhận âm thanh từ micrô của bạn | Lưu dữ liệu tại châu Âu; cuộc trò chuyện trực tiếp có thể được xử lý ở khu vực khác |
 | OpenAI | Mô hình ngôn ngữ soạn câu trả lời trong cấu hình trò chuyện tiêu chuẩn. Chúng tôi sử dụng nhiều mô hình và chọn mô hình nhỏ nhất có thể xử lý tác vụ | Hoa Kỳ |
 | Nhà cung cấp trình duyệt của bạn | Đọc chính tả tích hợp, nếu bạn sử dụng (ví dụ Google trong Chrome) | Tùy theo nhà cung cấp |
 | Điểm đến | Nhận cuộc trò chuyện với tư cách bên kiểm soát dữ liệu và có thể nhận số liệu thống kê ẩn danh | Do điểm đến quyết định |
@@ -114,6 +117,8 @@ Trong cấu hình tiêu chuẩn, một số nhà cung cấp xử lý dữ liệu
 
 Bản demo trợ lý video là một trường hợp riêng. Nuance Labs xử lý cuộc trò chuyện tại Hoa Kỳ, và chúng tôi không thể bảo đảm ở đó mức độ bảo vệ như tại EU. Giọng nói của bạn chỉ được gửi tới đó khi có sự đồng ý rõ ràng của bạn, mà bạn đưa ra bằng cách nhấn Start sau khi đọc thông báo trên trang đó. Nếu bạn không muốn, xin đừng dùng trợ lý video; trợ lý trò chuyện và trợ lý giọng nói vẫn hoạt động mà không cần nó.
 
+Bản demo trợ lý video tại videobey.dm2find.ai dùng Beyond Presence để tạo khuôn mặt. Theo tài liệu của họ, Beyond Presence lưu dữ liệu khách hàng tại châu Âu, nhưng xử lý cuộc trò chuyện trực tiếp ở khu vực gần nhất trong một mạng lưới toàn cầu, và không bảo đảm đó là trong EU. Thứ họ nhận được là giọng nói do máy tính tạo ra của nhân vật, không phải giọng của bạn. Nếu bạn không muốn, xin đừng dùng bản demo đó; trợ lý trò chuyện và trợ lý giọng nói vẫn hoạt động mà không cần nó.
+
 ## Chúng tôi lưu giữ dữ liệu trong bao lâu
 
 Chúng tôi không lưu giữ dữ liệu cá nhân lâu hơn mức cần thiết cho mục đích thu thập. Đây là các thời hạn chúng tôi áp dụng.
@@ -123,6 +128,7 @@ Chúng tôi không lưu giữ dữ liệu cá nhân lâu hơn mức cần thiế
 | Âm thanh đọc chính tả | DM2find không lưu trữ |
 | Âm thanh trò chuyện trực tiếp bằng giọng nói | DM2find không lưu trữ. Tính năng ghi âm tại ElevenLabs đã được tắt. |
 | Bản demo trợ lý video (âm thanh và bản chép lời) | DM2find không lưu trữ. Các câu hỏi tìm kiếm mà nhân vật gửi tới máy chủ của chúng tôi được lưu giống như các bản chép lời giọng nói khác. Nuance Labs lưu bản ghi và bản chép lời theo chính sách riêng của họ; bạn có thể đề nghị chúng tôi yêu cầu xóa, hoặc viết thư tới privacy@nuancelabs.ai |
+| Bản demo trợ lý video tại videobey.dm2find.ai | DM2find không lưu trữ. Các câu hỏi tìm kiếm mà nhân vật gửi tới máy chủ của chúng tôi được lưu giống như các bản chép lời giọng nói khác. Những gì Beyond Presence lưu giữ do chính sách riêng của họ quy định |
 | Tin nhắn thoại WhatsApp (âm thanh) | DM2find không lưu trữ sau khi chuyển thành văn bản |
 | Bản ghi văn bản tin nhắn thoại WhatsApp | Tối đa 30 ngày, sau đó xóa |
 | Cuộc trò chuyện và bản ghi văn bản giọng nói, trừ bản ghi văn bản tin nhắn thoại WhatsApp | Trong thời gian còn giúp cải thiện chất lượng câu trả lời, tối đa 12 tháng, sau đó xóa hoặc ẩn danh hóa |
@@ -152,6 +158,6 @@ Trang web dm2find.ai hiện không sử dụng công cụ phân tích. Nếu ch�
 
 **Khiếu nại.** Bạn có thể khiếu nại với Cơ quan Bảo vệ Dữ liệu Hà Lan (Autoriteit Persoonsgegevens) hoặc cơ quan giám sát tại quốc gia của bạn.
 
-**Thay đổi.** Chúng tôi cập nhật chính sách này khi dịch vụ của chúng tôi hoặc pháp luật thay đổi, và điều chỉnh ngày bên dưới. Cập nhật lần cuối: 14 tháng 12 năm 2026.
+**Thay đổi.** Chúng tôi cập nhật chính sách này khi dịch vụ của chúng tôi hoặc pháp luật thay đổi, và điều chỉnh ngày bên dưới. Cập nhật lần cuối: 15 tháng 12 năm 2026.
 
 **Liên hệ.** DM2find BV, Hilversum, Hà Lan. Phòng Thương mại 89552407. Email: sales@dm2find.ai.

@@ -63,6 +63,8 @@ geen Amerikaanse aanbieder bij betrokken.
 
 **Videoconciërge (demo).** Op video.dm2find.ai tonen we een demo waarin je praat met een AI-personage op het scherm. Het is een demo van DM2find, geen assistent van een bestemming, en hij is alleen bedoeld voor volwassenen. Het geluid van je microfoon wordt gestreamd naar Nuance Labs in de Verenigde Staten, dat je spraak omzet in tekst en de stem en het bewegende beeld van het personage maakt. Je camera wordt niet gebruikt. Nuance Labs kan het gesprek opnemen, een transcript bewaren en beide gebruiken om zijn AI-modellen te verbeteren en te trainen, volgens zijn eigen voorwaarden en privacybeleid; daar hebben wij geen zeggenschap over. De pagina vertelt je dit voordat je begint, en er wordt niets verzonden tot je op Start drukt. De vragen die het personage aan onze zoekfunctie voor bestemmingsgegevens stelt, worden verwerkt op onze servers in Duitsland. De videoconciërge valt niet onder "Alleen-EU-optie".
 
+**Videoconciërge op de Europese spraakassistent (demo).** Op videobey.dm2find.ai tonen we een tweede demo waarin je praat met een AI-personage op het scherm. Het is een demo van DM2find, geen assistent van een bestemming, en hij is alleen bedoeld voor volwassenen. Je stem wordt verwerkt door de Europese spraakassistent die staat beschreven onder "Alleen-EU-optie"; de pagina stuurt het geluid van je microfoon niet naar het bedrijf dat het gezicht maakt. Dat bedrijf, Beyond Presence, ontvangt de door de computer gemaakte stem van het personage, die de antwoorden bevat en kan herhalen wat je vroeg, en stuurt het bewegende beeld terug. Je camera wordt niet gebruikt. De pagina vertelt je dit voordat je begint, en er wordt niets verzonden tot je op Start drukt.
+
 DM2find bewaart geen geluid van dicteren. De workflow die het verwerkt,
 is zo ingesteld dat hij het geluid en de tekst na een geslaagd verzoek
 niet bewaart. Uitgeschreven spraakgesprekken zijn anoniem en worden
@@ -152,6 +154,7 @@ zover nodig om de dienst te leveren. We verkopen geen persoonsgegevens.
 | Scaleway | Spraak-naar-tekst, het taalmodel van Mistral en tekst-naar-spraak voor de alleen-EU-optie, in chat en spraak | Frankrijk en Nederland |
 | ElevenLabs | Live spraakgesprekken voor bestemmingen die de standaard spraakassistent gebruiken | Verenigde Staten |
 | Nuance Labs | Stem en personage op het scherm in de demo van de videoconciërge op video.dm2find.ai. Kan een opname en een transcript bewaren en gebruiken om zijn modellen te trainen, volgens zijn eigen privacybeleid | Verenigde Staten |
+| Beyond Presence | Maakt het personage op het scherm in de demo van de videoconciërge op videobey.dm2find.ai, op basis van de door de computer gemaakte stem van het personage. Ontvangt het geluid van je microfoon niet | Slaat gegevens op in Europa; een live gesprek kan in een andere regio worden verwerkt |
 | OpenAI | Taalmodellen die de antwoorden schrijven in de standaard chatopzet. We gebruiken meerdere modellen en kiezen het kleinste dat de taak aankan | Verenigde Staten |
 | De maker van je browser | Ingebouwd dicteren, als je dat gebruikt (bijvoorbeeld Google in Chrome) | Hangt af van de maker |
 | De bestemming | Ontvangt het gesprek als verwerkingsverantwoordelijke en kan geanonimiseerde statistieken ontvangen | Bepaald door de bestemming |
@@ -186,6 +189,8 @@ voorwaarden en kunnen dat buiten de EU doen.
 
 De demo van de videoconciërge is een apart geval. Nuance Labs verwerkt het gesprek in de Verenigde Staten, en we kunnen daar niet hetzelfde beschermingsniveau garanderen als in de EU. Je stem wordt daar alleen naartoe gestuurd met je uitdrukkelijke toestemming, die je geeft door op Start te drukken nadat je de mededeling op die pagina hebt gelezen. Wil je dit niet, gebruik de videoconciërge dan niet; de chat- en spraakassistenten werken zonder.
 
+De demo van de videoconciërge op videobey.dm2find.ai gebruikt Beyond Presence voor het gezicht. Volgens de eigen documentatie slaat Beyond Presence klantgegevens op in Europa, maar verwerkt het een live gesprek in de dichtstbijzijnde regio van een wereldwijd netwerk, en dat is niet gegarandeerd binnen de EU. Wat het ontvangt, is de door de computer gemaakte stem van het personage, niet die van jou. Wil je dit niet, gebruik die demo dan niet; de chat- en spraakassistenten werken zonder.
+
 ## Hoe lang we gegevens bewaren
 
 We bewaren persoonsgegevens niet langer dan nodig voor het doel waarvoor
@@ -196,6 +201,7 @@ ze zijn verzameld. Dit zijn de termijnen die we hanteren.
 | Geluid van dicteren | Niet bewaard door DM2find |
 | Geluid van live spraakgesprekken | Niet bewaard door DM2find. Geluidsopname staat bij ElevenLabs uit. |
 | Demo van de videoconciërge (audio en transcript) | Niet opgeslagen door DM2find. De zoekvragen die het personage naar onze servers stuurt, worden bewaard zoals andere spraaktranscripten. Nuance Labs bewaart opnamen en transcripten volgens zijn eigen beleid; je kunt ons vragen om verwijdering aan te vragen, of schrijven naar privacy@nuancelabs.ai |
+| Demo van de videoconciërge op videobey.dm2find.ai | Niet opgeslagen door DM2find. De zoekvragen die het personage naar onze servers stuurt, worden bewaard zoals andere spraaktranscripten. Wat Beyond Presence bewaart, bepaalt het eigen beleid van Beyond Presence |
 | Spraakberichten via WhatsApp (geluid) | Niet bewaard door DM2find na het uitschrijven |
 | Uitgeschreven spraakberichten via WhatsApp | Maximaal 30 dagen, daarna verwijderd |
 | Chatgesprekken en uitgeschreven spraakgesprekken, behalve uitgeschreven WhatsApp-spraakberichten | Zolang ze helpen de kwaliteit van de antwoorden te verbeteren, en maximaal 12 maanden; daarna verwijderd of geanonimiseerd |
@@ -248,7 +254,7 @@ Persoonsgegevens of bij de toezichthouder in je eigen land.
 
 **Wijzigingen.** We passen deze verklaring aan als onze dienst of de wet
 verandert, en wijzigen dan de datum hieronder. Laatst bijgewerkt:
-14 december 2026.
+15 december 2026.
 
 **Contact.** DM2find BV, Hilversum, Nederland. KvK 89552407. E-mail:
 sales@dm2find.ai.
