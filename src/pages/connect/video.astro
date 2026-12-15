@@ -1,0 +1,212 @@
+---
+import ConnectLayout from '../../layouts/ConnectLayout.astro';
+import ConnectCodeField from '../../components/ConnectCodeField.astro';
+---
+<ConnectLayout title="Connect the video concierge" description="Give the DM2find AI Travel Concierge a face with your own Beyond Presence account.">
+  <h1>Connect the video concierge</h1>
+  <p class="lead">Visitors talk to your concierge face to face. The face is drawn by Beyond Presence, on your own account: your plan, your minutes and the faces you chose or trained there.</p>
+
+  <section class="card">
+    <h2>1. Create an API key in Beyond Presence</h2>
+    <ol>
+      <li>Sign in to <a href="https://bey.studio/settings/api-keys" target="_blank" rel="noopener">Beyond Presence → Settings → API keys</a> (or create an account first).</li>
+      <li>Create a new API key, for example with the name <em>DM2find</em>, and copy it. Beyond Presence shows it only once.</li>
+      <li>Treat the key like a password: do not email it. Paste it only in the form below.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>2. Connect it</h2>
+    <form id="form" autocomplete="off">
+      <ConnectCodeField />
+      <label for="bey-key">Beyond Presence API key</label>
+      <input id="bey-key" type="password" autocomplete="off" spellcheck="false" maxlength="300" placeholder="Paste the whole key" />
+      <button id="submit" type="submit">Check and connect</button>
+    </form>
+    <div id="status" class="status" hidden></div>
+  </section>
+
+  <section class="card" id="connected" hidden>
+    <h2>3. Your connection</h2>
+    <p id="summary"></p>
+    <p id="warning" class="warn" hidden></p>
+    <div id="face-row" hidden>
+      <label for="face">The face of your concierge</label>
+      <select id="face"></select>
+      <button id="face-save" type="button">Use this face</button>
+    </div>
+    <p id="open-row" hidden><a id="open" class="button" target="_blank" rel="noopener">Open your video concierge ↗</a></p>
+    <p class="small">A new key replaces the one you connected: paste it in step 2. <button id="remove" type="button" class="link">Remove my key</button></p>
+    <div id="status2" class="status" hidden></div>
+  </section>
+
+  <section class="card">
+    <h2>What happens with your key</h2>
+    <ul>
+      <li>It goes from this page straight to DM2find's video service, which asks Beyond Presence whether the key works and which faces it may use. A key that does not work is not stored.</li>
+      <li>It is stored in DM2find's database and used for one thing: starting the face when a visitor starts a video conversation with your concierge.</li>
+      <li>Nobody can read it back from this page, including you. You see only the last four characters. You can replace or remove it here at any time, and you can delete the key in Beyond Presence, which stops it everywhere at once.</li>
+      <li>If your key stops working or your Beyond Presence minutes run out, your concierge keeps answering, with voice only, until the key works again.</li>
+    </ul>
+  </section>
+</ConnectLayout>
+
+<style>
+  input[type=password], select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+           background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
+  input[type=password] { font-family: ui-monospace, monospace; }
+  .warn { background: var(--errbg); color: var(--err); border-radius: 10px; padding: 12px 14px; }
+  .small { color: var(--muted); font-size: .9rem; margin: 16px 0 0; }
+  button.link { margin: 0; padding: 0; background: none; color: var(--accent); font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
+  #summary { margin: 0; }
+</style>
+
+<script>
+  import { VIDEO, getConnectCode, isValidConnectCode, rememberConnectCode, setStatus } from '../../lib/connect';
+
+  interface Face { id: string; name: string }
+  interface VideoResult {
+    success: boolean; message?: string; slug?: string; name?: string;
+    connected?: boolean; hint?: string | null; key_status?: 'ok' | 'refused' | 'no_minutes' | null; checked_at?: string | null;
+    avatar_id?: string | null; faces?: Face[]; voice_ready?: boolean; page?: string; saved?: boolean; removed?: boolean;
+  }
+
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const form = $<HTMLFormElement>('form');
+  const codeInput = $<HTMLInputElement>('connect-code');
+  const keyInput = $<HTMLInputElement>('bey-key');
+  const button = $<HTMLButtonElement>('submit');
+  const status = $('status');
+  const status2 = $('status2');
+  const connected = $('connected');
+  const summary = $('summary');
+  const warning = $('warning');
+  const faceRow = $('face-row');
+  const faceSelect = $<HTMLSelectElement>('face');
+  const faceSave = $<HTMLButtonElement>('face-save');
+  const openRow = $('open-row');
+  const openLink = $<HTMLAnchorElement>('open');
+  const removeBtn = $<HTMLButtonElement>('remove');
+  codeInput.value = getConnectCode();
+
+  async function call(data: Record<string, unknown>): Promise<VideoResult> {
+    try {
+      const res = await fetch(VIDEO.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      const text = await res.text();
+      try { return JSON.parse(text) as VideoResult; }
+      catch { return { success: false, message: `Unexpected server response (HTTP ${res.status}).` }; }
+    } catch {
+      return { success: false, message: 'Could not reach the DM2find video service. Check your connection and try again.' };
+    }
+  }
+
+  const day = (iso?: string | null) => {
+    const d = iso ? new Date(iso) : null;
+    return d && !Number.isNaN(d.getTime()) ? d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+  };
+
+  /** Show what is connected. Only text and option elements are built, all with textContent. */
+  function show(r: VideoResult): void {
+    if (!r.success || !r.connected) { connected.hidden = true; return; }
+    connected.hidden = false;
+    summary.textContent = `${r.name ?? 'Your destination'} is connected to Beyond Presence with the key that ends in ${r.hint ?? '····'}.`;
+    const when = day(r.checked_at);
+    const problems: string[] = [];
+    if (r.key_status === 'refused') problems.push(`Beyond Presence refused this key${when ? ' on ' + when : ''}. Create a new key there and paste it in step 2. Until then your concierge answers with voice only.`);
+    if (r.key_status === 'no_minutes') problems.push(`Your Beyond Presence account had no minutes left${when ? ' on ' + when : ''}. Your concierge answers with voice only until the account has minutes again.`);
+    if (r.voice_ready === false) problems.push('Your key is saved. Video starts once DM2find has set up the voice of your concierge: we will let you know.');
+    warning.hidden = problems.length === 0;
+    warning.textContent = problems.join(' ');
+    const faces = Array.isArray(r.faces) ? r.faces : [];
+    faceRow.hidden = faces.length === 0;
+    faceSelect.replaceChildren();
+    if (!r.avatar_id) {
+      const o = document.createElement('option');
+      o.value = ''; o.textContent = 'Choose a face…';
+      faceSelect.append(o);
+    }
+    for (const f of faces) {
+      const o = document.createElement('option');
+      o.value = f.id; o.textContent = f.name;
+      if (f.id === r.avatar_id) o.selected = true;
+      faceSelect.append(o);
+    }
+    const ready = r.voice_ready !== false && typeof r.page === 'string' && /^https:\/\/[^\s]+$/.test(r.page);
+    openRow.hidden = !ready;
+    if (ready) openLink.href = r.page as string;
+  }
+
+  async function refresh(): Promise<void> {
+    const code = codeInput.value.trim();
+    if (!isValidConnectCode(code)) return;
+    show(await call({ code, action: 'status' }));
+  }
+  void refresh();
+  codeInput.addEventListener('change', () => void refresh());
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const code = codeInput.value.trim();
+    const key = keyInput.value.trim();
+    if (!isValidConnectCode(code)) {
+      setStatus(status, 'error', 'Please enter the 32-character connection code from DM2find.');
+      return;
+    }
+    if (key.length < 16 || /\s/.test(key)) {
+      setStatus(status, 'error', 'That does not look like a Beyond Presence API key.', 'Copy the whole key from Beyond Presence → Settings → API keys, without spaces.');
+      return;
+    }
+    rememberConnectCode(code);
+    button.disabled = true;
+    setStatus(status, 'busy', 'Checking your key with Beyond Presence…');
+    const r = await call({ code, action: 'save', key });
+    button.disabled = false;
+    if (r.success) {
+      keyInput.value = '';
+      const n = Array.isArray(r.faces) ? r.faces.length : 0;
+      setStatus(status, 'ok', `Connected: ${r.name ?? 'your destination'}`,
+        n > 0 ? `Beyond Presence accepted the key. Choose the face of your concierge below (${n} available).`
+              : 'Beyond Presence accepted the key. Your concierge uses the standard face of Beyond Presence.');
+      status2.hidden = true;
+      show(r);
+    } else {
+      setStatus(status, 'error', 'Not connected.', r.message ?? '');
+    }
+  });
+
+  faceSave.addEventListener('click', async () => {
+    const code = codeInput.value.trim();
+    if (!faceSelect.value) { setStatus(status2, 'error', 'Choose a face first.'); return; }
+    faceSave.disabled = true;
+    setStatus(status2, 'busy', 'Saving…');
+    const r = await call({ code, action: 'face', avatar_id: faceSelect.value });
+    faceSave.disabled = false;
+    if (r.success) {
+      show(r);
+      setStatus(status2, 'ok', 'Saved.', 'New video conversations use this face.');
+    } else {
+      setStatus(status2, 'error', 'Not saved.', r.message ?? '');
+    }
+  });
+
+  let armed = false;
+  removeBtn.addEventListener('click', async () => {
+    if (!armed) {           // first click asks, second click removes
+      armed = true;
+      removeBtn.textContent = 'Click again to remove the key';
+      setTimeout(() => { armed = false; removeBtn.textContent = 'Remove my key'; }, 6000);
+      return;
+    }
+    armed = false;
+    removeBtn.textContent = 'Remove my key';
+    removeBtn.disabled = true;
+    const r = await call({ code: codeInput.value.trim(), action: 'remove' });
+    removeBtn.disabled = false;
+    if (r.success) {
+      show(r);
+      setStatus(status, 'ok', 'Your key is removed from DM2find.', 'Your concierge answers with voice only. To stop the key everywhere, also delete it in Beyond Presence.');
+    } else {
+      setStatus(status2, 'error', 'Not removed.', r.message ?? '');
+    }
+  });
+</script>
