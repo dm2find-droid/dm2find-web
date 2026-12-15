@@ -18355,6 +18355,43 @@
     "euTenantId": "80-eu"
   },
   {
+    "slug": "sonderjylland",
+    "name": {
+      "en": "Sønderjylland"
+    },
+    "country": "DK",
+    "countryName": "Denmark",
+    "region": "Jutland",
+    "tenantId": "sonderjylland-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/sonderjylland-eu",
+    "provenance": "official",
+    "dataSource": "geofa",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitsonderjylland.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      54.91287,
+      9.792987
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/sonderjylland.jpg",
+    "brandColor": "#2B2B2B",
+    "calendarUrl": "https://www.visitsonderjylland.com/tourist/whats-on",
+    "voiceAgentId": null,
+    "euTenantId": "sonderjylland-eu"
+  },
+  {
     "slug": "steenwijk",
     "name": {
       "en": "Steenwijk Vestingstad"
