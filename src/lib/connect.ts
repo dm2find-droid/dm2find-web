@@ -48,6 +48,11 @@ export const WHATSAPP = {
   endpoint: `${N8N_WEBHOOK_BASE}/connect-whatsapp`,
 };
 
+export const VIDEO = {
+  // The video service itself, not n8n: an API key of a destination's own account never passes through a workflow.
+  endpoint: 'https://videobey.dm2find.ai/api/connect',
+};
+
 const STORE_KEY = 'dm2find_connect_code';
 const CODE_RE = /^[a-f0-9]{32}$/i;
 
