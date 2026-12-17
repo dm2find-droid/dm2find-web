@@ -12059,6 +12059,43 @@
     "euTenantId": "limoges-eu"
   },
   {
+    "slug": "lisboa",
+    "name": {
+      "en": "Lisboa"
+    },
+    "country": "PT",
+    "countryName": "Portugal",
+    "region": null,
+    "tenantId": "lisboa-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/lisboa-eu",
+    "provenance": "official",
+    "dataSource": "portugal",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitlisboa.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      38.7139,
+      -9.1394
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitlisboa.jpg",
+    "brandColor": "#003426",
+    "calendarUrl": "https://www.visitlisboa.com/en/p/whats-on",
+    "voiceAgentId": null,
+    "euTenantId": "lisboa-eu"
+  },
+  {
     "slug": "ljubljana",
     "name": {
       "en": "Ljubljana"
@@ -16314,6 +16351,43 @@
     "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/pontoise.png",
     "brandColor": "#009AA6",
     "euTenantId": "pontoise-eu"
+  },
+  {
+    "slug": "porto",
+    "name": {
+      "en": "Porto"
+    },
+    "country": "PT",
+    "countryName": "Portugal",
+    "region": null,
+    "tenantId": "porto-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/porto-eu",
+    "provenance": "official",
+    "dataSource": "portugal",
+    "status": "live",
+    "channels": [
+      "webchat"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://visitporto.travel/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      41.1496,
+      -8.611
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitporto.jpg",
+    "brandColor": "#003681",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "porto-eu"
   },
   {
     "slug": "prague",
