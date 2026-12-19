@@ -65,6 +65,21 @@ const providers = [
           <button class="face-save" type="button">Use this one</button>
         </div>
         <p class="open-row" hidden><a class="open button" target="_blank" rel="noopener">Open your video concierge ↗</a></p>
+        {p.id === 'nuance' && (
+          <fieldset class="camera-row" hidden>
+            <legend>Camera (optional)</legend>
+            <p class="small first">By default the character cannot see your visitors. You can let each visitor choose to switch on their camera, so the character can see them and anything they show it, such as a menu, a sign or a building. Their camera image then goes to Nuance Labs in the United States, which also uses it to check whether someone looks under 18. Your organisation is responsible for this: assess it first, for example with a data protection impact assessment, and explain it in your own privacy notice.</p>
+            <label class="check"><input type="radio" name="camera-nuance" value="off" class="cam-choice" /> <span>Off: the character never sees your visitors</span></label>
+            <label class="check"><input type="radio" name="camera-nuance" value="visitor" class="cam-choice" /> <span>Each visitor may choose to switch on their camera (off unless they tick a box)</span></label>
+            <div class="cam-details" hidden>
+              <label class="check"><input type="checkbox" class="cam-dpia" /> <span>We have assessed this use of the camera and take responsibility for it under our own privacy notice.</span></label>
+              <label for="cam-url-nuance">Address of your privacy notice</label>
+              <input id="cam-url-nuance" class="cam-url" type="url" maxlength="300" placeholder="https://www.your-destination.com/privacy" />
+            </div>
+            <button class="cam-save" type="button">Save camera setting</button>
+            <div class="status result3" hidden></div>
+          </fieldset>
+        )}
         <p class="small">A new key replaces the one you connected: paste it above. <button type="button" class="remove link">Remove my key</button></p>
         <div class="status result2" hidden></div>
       </div>
@@ -78,12 +93,13 @@ const providers = [
       <li>It is stored in DM2find's database and used for one thing: starting the face when a visitor starts a video conversation with your concierge.</li>
       <li>Nobody can read it back from this page, including you. You see only the last four characters. You can replace or remove it here at any time, and you can delete the key at the provider, which stops it everywhere at once.</li>
       <li>If your key stops working or your minutes or credits run out, video stops for your visitors until the key works again. With Beyond Presence your concierge then keeps answering with voice only.</li>
+      <li>The camera (Nuance Labs only) is off unless you switch it on below your key. Even then each visitor decides, and it works only on your own account: if a conversation runs on DM2find's account instead, the character does not see the visitor.</li>
     </ul>
   </section>
 </ConnectLayout>
 
 <style>
-  input[type=password], select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  input[type=password], input[type=url], select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
            background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
   input[type=password] { font-family: ui-monospace, monospace; }
   .warn { background: var(--errbg); color: var(--err); border-radius: 10px; padding: 12px 14px; }
@@ -91,6 +107,14 @@ const providers = [
   .note { margin: 0 0 12px; }
   .intro { margin: 0 0 8px; }
   .summary { margin: 16px 0 0; }
+  fieldset.camera-row { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 14px; margin: 16px 0 0; }
+  fieldset.camera-row legend { font-weight: 600; padding: 0 6px; }
+  .small.first { margin-top: 0; }
+  label.check { display: flex; gap: 10px; align-items: flex-start; margin: 10px 0 0; font-weight: 400; cursor: pointer; }
+  label.check input { width: 18px; height: 18px; margin: 3px 0 0; flex: none; accent-color: var(--accent); }
+  .cam-details { margin: 6px 0 0 28px; }
+  .cam-details > label[for] { display: block; margin: 12px 0 4px; }
+  .cam-save { margin-top: 14px; }
   button.link { margin: 0; padding: 0; background: none; color: var(--accent); font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
 </style>
 
@@ -101,6 +125,7 @@ const providers = [
   interface ProviderState {
     connected?: boolean; hint?: string | null; key_status?: 'ok' | 'refused' | 'no_minutes' | null; checked_at?: string | null;
     avatar_id?: string | null; faces?: Face[]; lent?: boolean; not_ready?: '' | 'voice' | 'eu'; page?: string;
+    camera?: 'off' | 'visitor'; camera_privacy_url?: string | null; camera_confirmed_at?: string | null;
   }
   interface VideoResult { success: boolean; message?: string; slug?: string; name?: string; providers?: Record<string, ProviderState> }
 
@@ -162,6 +187,15 @@ const providers = [
       o.value = f.id; o.textContent = f.name;
       if (f.id === s.avatar_id) o.selected = true;
       select.append(o);
+    }
+    const camRow = card.querySelector<HTMLFieldSetElement>('.camera-row');
+    if (camRow) {
+      camRow.hidden = false;
+      const on = s.camera === 'visitor';
+      for (const r of Array.from(camRow.querySelectorAll<HTMLInputElement>('.cam-choice'))) r.checked = r.value === (on ? 'visitor' : 'off');
+      q<HTMLInputElement>(camRow, '.cam-dpia').checked = on;
+      q<HTMLInputElement>(camRow, '.cam-url').value = s.camera_privacy_url ?? '';
+      q(camRow, '.cam-details').hidden = !on;
     }
     const ready = typeof s.page === 'string' && /^https:\/\/[^\s]+$/.test(s.page);
     q(card, '.open-row').hidden = !ready;
@@ -232,6 +266,35 @@ const providers = [
         setStatus(result2, 'error', 'Not saved.', r.message ?? '');
       }
     });
+
+    const camRow = card.querySelector<HTMLFieldSetElement>('.camera-row');
+    if (camRow) {
+      const result3 = q(camRow, '.result3');
+      const choice = () => (camRow.querySelector<HTMLInputElement>('.cam-choice:checked')?.value ?? 'off');
+      for (const r of Array.from(camRow.querySelectorAll<HTMLInputElement>('.cam-choice'))) {
+        r.addEventListener('change', () => { q(camRow, '.cam-details').hidden = choice() !== 'visitor'; result3.hidden = true; });
+      }
+      const camSave = q<HTMLButtonElement>(camRow, '.cam-save');
+      camSave.addEventListener('click', async () => {
+        const camera = choice();
+        const dpia = q<HTMLInputElement>(camRow, '.cam-dpia').checked;
+        const privacy_url = q<HTMLInputElement>(camRow, '.cam-url').value.trim();
+        if (camera === 'visitor' && !dpia) { setStatus(result3, 'error', 'Not saved.', 'Confirm first that your organisation has assessed this use of the camera.'); return; }
+        if (camera === 'visitor' && !/^https:\/\/[^\s<>"]{4,}$/.test(privacy_url)) { setStatus(result3, 'error', 'Not saved.', 'Enter the address of your own privacy notice. It starts with https://.'); return; }
+        camSave.disabled = true;
+        setStatus(result3, 'busy', 'Saving…');
+        const r = await call({ code: codeInput.value.trim(), action: 'camera', provider, camera, dpia, privacy_url });
+        camSave.disabled = false;
+        if (r.success) {
+          showAll(r);
+          setStatus(result3, 'ok', 'Saved.', camera === 'visitor'
+            ? 'Your video page now shows visitors a box to switch on their camera. It is off unless they tick it.'
+            : 'The character no longer sees your visitors.');
+        } else {
+          setStatus(result3, 'error', 'Not saved.', r.message ?? '');
+        }
+      });
+    }
 
     let armed = false;
     removeBtn.addEventListener('click', async () => {

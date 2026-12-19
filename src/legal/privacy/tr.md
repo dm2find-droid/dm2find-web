@@ -59,7 +59,11 @@ Scaleway tarafından Fransa ve Hollanda'da barındırılır, destinasyon
 verilerinde arama ise Almanya'daki kendi sunucularımızda yapılır. Hiçbir
 ABD'li sağlayıcı yer almaz.
 
-**Görüntülü konsiyerj (demo).** video.dm2find.ai adresinde, ekrandaki bir yapay zekâ karakteriyle konuştuğunuz bir demo sunuyoruz. Bu bir DM2find demosudur, bir destinasyonun asistanı değildir ve yalnızca yetişkinler içindir. Mikrofonunuzun sesi Amerika Birleşik Devletleri'ndeki Nuance Labs'e aktarılır; Nuance Labs konuşmanızı metne dönüştürür ve karakterin sesini ve hareketli görüntüsünü üretir. Kameranız kullanılmaz. Nuance Labs, kendi koşulları ve gizlilik politikası kapsamında görüşmeyi kaydedebilir, bir döküm saklayabilir ve bunları yapay zekâ modellerini geliştirmek ve eğitmek için kullanabilir; bu bizim kontrolümüzde değildir. Sayfa başlamadan önce sizi bu konuda bilgilendirir ve Start düğmesine basana kadar hiçbir şey gönderilmez. Karakterin destinasyon verisi aramamıza gönderdiği sorular Almanya'daki sunucularımızda işlenir. Görüntülü konsiyerj "Yalnızca AB seçeneği" kapsamında değildir.
+**Görüntülü konsiyerj (demo).** video.dm2find.ai adresinde, ekrandaki bir yapay zekâ karakteriyle konuştuğunuz bir demo sunuyoruz. Bu bir DM2find demosudur, bir destinasyonun asistanı değildir ve yalnızca yetişkinler içindir. Mikrofonunuzun sesi Amerika Birleşik Devletleri'ndeki Nuance Labs'e aktarılır; Nuance Labs konuşmanızı metne dönüştürür ve karakterin sesini ve hareketli görüntüsünü üretir. Kameranız kullanılmaz: Nuance Labs karakterleri normalde sizi kamera aracılığıyla görebilir, ancak sayfamız kamerayı açmaz ve Nuance Labs'e karakterin kamerayı kullanmaması gerektiğini bildirdik. Nuance Labs görüşmeyi bir veri işleme sözleşmesi kapsamında veri işleyen olarak bizim adımıza işler ve yapay zekâ modellerini eğitmek için kullanmaz. Kaydı ve dökümü güvenlik kontrolleri için en fazla 30 gün saklar ve 60 gün içinde her yerden silinmesini sağlar; güvenlik sistemlerinin işaretlediği bir görüşme en fazla iki yıl saklanabilir. Koşulları, bir kullanıcının 18 yaşından küçük olup olmadığını otomatik olarak tahmin etmesine ve bu tahmini kayıtlarında en fazla 30 gün saklamasına izin verir; belgelerine göre bu kontrol kamera görüntüsüyle çalışır ve burada kamera kapalıdır. Ayrıca tüm kişisel verileri çıkarılmış dökümleri hizmetini geliştirmek için kullanabilir. Sayfa başlamadan önce sizi bu konuda bilgilendirir ve Start düğmesine basana kadar hiçbir şey gönderilmez. Karakterin destinasyon verisi aramamıza gönderdiği sorular Almanya'daki sunucularımızda işlenir. Görüntülü konsiyerj "Yalnızca AB seçeneği" kapsamında değildir.
+
+**Kendi Nuance Labs hesabı olan destinasyonlar.** Bir destinasyon kendi Nuance Labs hesabını görüntülü konsiyerjine bağlayabilir. Bu durumda o sayfadaki görüşmeler, destinasyonun kendi sözleşmesi kapsamında Nuance Labs ile birlikte destinasyonun sorumluluğundadır; DM2find sayfayı ve aramayı destinasyon için yürütür. Böyle bir destinasyon kameraya da izin verebilir. Sayfa bu durumda işaretlenmemiş bir kutu gösterir; başlamadan önce bu kutuyu işaretleyebilirsiniz. Yalnızca işaretlerseniz kamera görüntünüz görüşme sırasında Nuance Labs'e gönderilir: karakter sizi ve ona gösterdiğiniz her şeyi görebilir ve Nuance Labs görüntüden 18 yaşından küçük görünüp görünmediğinizi kontrol eder (öyleyse görüşme sona erer). Nuance Labs görüntüyü kayıt gibi, güvenlik kontrolleri için en fazla 30 gün saklar ve yapay zekâsını eğitmek için kullanmaz. Sayfa destinasyonun adını belirtir ve gizlilik politikasına bağlantı verir; kamerayı istediğiniz zaman kapatabilirsiniz. DM2find'in kendi demolarında kamera hiçbir zaman kullanılmaz.
+
+**Avrupa sesli asistanı üzerinde görüntülü konsiyerj (demo).** videobey.dm2find.ai adresinde, ekrandaki bir yapay zekâ karakteriyle konuştuğunuz ikinci bir demo sunuyoruz. Bu bir DM2find demosudur, bir destinasyonun asistanı değildir ve yalnızca yetişkinlere yöneliktir. Sesiniz, "Yalnızca AB seçeneği" başlığında açıklanan Avrupa sesli asistanı tarafından işlenir; sayfa mikrofon sesinizi yüzü oluşturan şirkete göndermez. Bu şirket, Beyond Presence, karakterin bilgisayarda üretilen sesini alır; bu ses yanıtları içerir ve sorduğunuz şeyi tekrar edebilir. Şirket hareketli görüntüyü geri gönderir. Kameranız kullanılmaz. Sayfa başlamadan önce sizi bu konuda bilgilendirir ve Start düğmesine basana kadar hiçbir şey gönderilmez.
 
 DM2find dikte sesini saklamaz. Bunu işleyen iş akışı, başarılı bir
 istekten sonra ne sesi ne de ortaya çıkan metni saklayacak şekilde
@@ -129,6 +133,7 @@ dayanaklar normalde geçerli olanlardır.
 | Sorularınızı yanıtlamak ve asistanı çalıştırmak | İstediğiniz hizmeti sunmaya yönelik meşru menfaat veya bir sözleşmenin ifası |
 | Ses ve dikte için mikrofonun kullanılması | Düğmeye dokunduğunuzda ve tarayıcınızda mikrofon erişimine izin verdiğinizde verdiğiniz açık rıza |
 | Sesinizin Amerika Birleşik Devletleri'ndeki Nuance Labs'e gönderilmesi dahil, görüntülü konsiyerj demosu | O sayfada Start düğmesine bastığınızda verdiğiniz açık rızanız |
+| Buna izin veren bir destinasyonun görüntülü konsiyerjinde kamera görüntüsü | O sayfada kutuyu işaretlediğinizde verdiğiniz açık rızanız; bu işlemeden destinasyon sorumludur |
 | Seyahat profili tutmak ve yanıtları size göre uyarlamak için kullanmak | Profil sayfasında verdiğiniz rıza |
 | Güvenlik, kötüye kullanımın önlenmesi ve hataların giderilmesi | Hizmeti güvenli ve çalışır durumda tutmaya yönelik meşru menfaat |
 | Yanıt kalitesini ve hizmeti iyileştirmek | Mümkün olduğunca az kişisel veri kullanarak meşru menfaat |
@@ -147,7 +152,8 @@ yürütmek için gerektiği ölçüde paylaşırız. Kişisel veri satmayız.
 | Hetzner | Sunucularımızı, veritabanımızı ve sohbet uygulamamızı barındırır | Almanya |
 | Scaleway | Yalnızca AB seçeneği için, sohbette ve seste konuşmadan metne dönüştürme, Mistral dil modeli ve metinden konuşmaya dönüştürme | Fransa ve Hollanda |
 | ElevenLabs | Standart sesli asistanı kullanan destinasyonlar için canlı sesli görüşmeler | Amerika Birleşik Devletleri |
-| Nuance Labs | video.dm2find.ai adresindeki görüntülü konsiyerj demosunda ses ve ekrandaki karakter. Kendi gizlilik politikası kapsamında bir kayıt ve döküm saklayabilir ve bunları modellerini eğitmek için kullanabilir | Amerika Birleşik Devletleri |
+| Nuance Labs | video.dm2find.ai adresindeki görüntülü konsiyerj demosunda ses ve ekrandaki karakter; veri işleyenimiz olarak. Görüşmeyi modellerini eğitmek için kullanmaz | Amerika Birleşik Devletleri; bazı tedarikçileri başka yerlerde de işler |
+| Beyond Presence | videobey.dm2find.ai adresindeki görüntülü konsiyerj demosunda ekrandaki karakteri, karakterin bilgisayarda üretilen sesinden oluşturur. Mikrofon sesinizi almaz | Verileri Avrupa'da saklar; canlı bir görüşme başka bir bölgede işlenebilir |
 | OpenAI | Standart sohbet yapısında yanıtları yazan dil modelleri. Birkaç model kullanır ve işi yapabilecek en küçüğünü seçeriz | Amerika Birleşik Devletleri |
 | Tarayıcınızın üreticisi | Kullanırsanız yerleşik dikte (örneğin Chrome'da Google) | Üreticiye bağlı |
 | Destinasyon | Sohbeti veri sorumlusu olarak alır ve anonimleştirilmiş istatistikler alabilir | Destinasyon belirler |
@@ -178,7 +184,9 @@ açıklanan güvencelere dayanırız. Geçerli güvencelerin bir kopyasını
 bizden isteyebilirsiniz. Mesajlaşma platformları, Cal.com ve Google
 verileri kendi şartları kapsamında işler ve bunu AB dışında yapabilir.
 
-Görüntülü konsiyerj demosu ayrı bir durumdur. Nuance Labs görüşmeyi Amerika Birleşik Devletleri'nde işler ve orada AB'dekiyle aynı koruma düzeyini garanti edemeyiz. Sesiniz oraya yalnızca açık rızanızla gönderilir; bu rızayı, o sayfadaki bildirimi okuduktan sonra Start düğmesine basarak verirsiniz. Bunu istemiyorsanız görüntülü konsiyerji kullanmayın; sohbet ve sesli asistanlar onsuz da çalışır.
+Görüntülü konsiyerj demosu ayrı bir durumdur. Nuance Labs görüşmeyi Amerika Birleşik Devletleri'nde, bazı tedarikçileri ise başka yerlerde işler. Bu aktarım, Nuance Labs ile yaptığımız veri işleme sözleşmesindeki AB standart sözleşme maddeleri kapsamındadır, ancak orada AB'dekiyle aynı koruma düzeyini garanti edemeyiz. Sesiniz oraya yalnızca açık rızanızla gönderilir; bu rızayı, o sayfadaki bildirimi okuduktan sonra Start düğmesine basarak verirsiniz. Bunu istemiyorsanız görüntülü konsiyerji kullanmayın; sohbet ve sesli asistanlar onsuz da çalışır.
+
+videobey.dm2find.ai adresindeki görüntülü konsiyerj demosu yüz için Beyond Presence'ı kullanır. Kendi belgelerine göre Beyond Presence müşteri verilerini Avrupa'da saklar, ancak canlı bir görüşmeyi dünya çapındaki bir ağ içinde en yakın bölgede işler ve bunun AB içinde olacağı garanti edilmez. Aldığı şey sizin sesiniz değil, karakterin bilgisayarda üretilen sesidir. Bunu istemiyorsanız o demoyu kullanmayın; sohbet ve sesli asistanlar onsuz da çalışır.
 
 ## Verileri ne kadar süre saklıyoruz
 
@@ -189,7 +197,8 @@ saklamayız. Uyguladığımız süreler aşağıdadır.
 |---|---|
 | Dikte sesi | DM2find tarafından saklanmaz |
 | Canlı sesli görüşme sesi | DM2find tarafından saklanmaz. ElevenLabs'te ses kaydı kapalıdır. |
-| Görüntülü konsiyerj demosu (ses ve döküm) | DM2find tarafından saklanmaz. Karakterin sunucularımıza gönderdiği arama soruları diğer sesli görüşme dökümleri gibi saklanır. Nuance Labs kayıtları ve dökümleri kendi politikasına göre saklar; silinmesini talep etmemizi bizden isteyebilir veya privacy@nuancelabs.ai adresine yazabilirsiniz |
+| Görüntülü konsiyerj demosu (ses ve döküm) | DM2find tarafından saklanmaz. Karakterin sunucularımıza gönderdiği arama soruları diğer sesli görüşme dökümleri gibi saklanır. Nuance Labs kayıtları ve dökümleri güvenlik kontrolleri için en fazla 30 gün saklar ve 60 gün içinde siler; güvenlik sistemlerinin işaretlediği bir görüşmeyi en fazla iki yıl. Daha erken silinmesini talep etmemizi bizden isteyebilir veya privacy@nuancelabs.ai adresine yazabilirsiniz |
+| videobey.dm2find.ai adresindeki görüntülü konsiyerj demosu | DM2find tarafından saklanmaz. Karakterin sunucularımıza gönderdiği arama soruları diğer ses dökümleri gibi saklanır. Beyond Presence'ın neyi sakladığını kendi politikası belirler |
 | WhatsApp sesli mesajları (ses) | Döküm alındıktan sonra DM2find tarafından saklanmaz |
 | WhatsApp sesli mesaj dökümleri | En fazla 30 gün, ardından silinir |
 | Sohbetler ve sesli görüşme dökümleri (WhatsApp sesli mesaj dökümleri hariç) | Yanıt kalitesini iyileştirmeye yaradıkları sürece, en fazla 12 ay; ardından silinir veya anonimleştirilir |
@@ -240,7 +249,7 @@ Persoonsgegevens) veya kendi ülkenizdeki yetkili kuruma şikâyette
 bulunabilirsiniz.
 
 **Değişiklikler.** Hizmetimiz veya mevzuat değiştiğinde bu politikayı
-güncelleyecek ve aşağıdaki tarihi değiştireceğiz. Son güncelleme: 14 Aralık 2026.
+güncelleyecek ve aşağıdaki tarihi değiştireceğiz. Son güncelleme: 19 Aralık 2026.
 
 **İletişim.** DM2find BV, Hilversum, Hollanda. Ticaret Odası 89552407.
 E-posta: sales@dm2find.ai.
