@@ -77,9 +77,7 @@ you talk to an on-screen AI character. It is a DM2find demo, not a
 destination's assistant, and it is for adults only. Your microphone
 audio is streamed to Nuance Labs in the United States, which turns your
 speech into text and generates the character's voice and moving image.
-Your camera is not used. Nuance Labs may record the conversation, keep a
-transcript and use them to improve and train its AI models, under its
-own terms and privacy policy; we do not control that. The page tells you
+Your camera is not used. Nuance Labs processes the conversation for us, as our processor under a data processing agreement, and does not use it to train its AI models. It keeps the recording and transcript for up to 30 days for safety checks and has them deleted everywhere within 60 days; a conversation that its safety systems flag may be kept for up to two years. It may automatically estimate whether you are under 18, which can involve analysing your voice, and keeps that estimate in its logs for up to 30 days. It may also use transcripts from which all personal details have been removed to improve its service. The page tells you
 this before you start, and nothing is sent until you press Start. The
 questions the character sends to our destination data search are handled
 on our servers in Germany. The video concierge is not part of the
@@ -217,7 +215,7 @@ needed to run the service. We do not sell personal data.
 | Hetzner             | Hosts our servers, database and chat application                                                                                          | Germany                    |
 | Scaleway            | Speech-to-text, Mistral language model and text-to-speech for the EU-only option, in chat and voice                                       | France and the Netherlands |
 | ElevenLabs          | Live voice conversations for destinations that use the standard voice assistant                                                           | United States              |
-| Nuance Labs | Voice and on-screen character in the video concierge demo at video.dm2find.ai. May keep a recording and a transcript and use them to train its models, under its own privacy policy | United States |
+| Nuance Labs | Voice and on-screen character in the video concierge demo at video.dm2find.ai, as our processor. Does not use the conversation to train its models | United States; some of its suppliers also process elsewhere |
 | Beyond Presence | Draws the on-screen character in the video concierge demo at videobey.dm2find.ai, from the character's computer-generated voice. Does not receive your microphone audio | Stores data in Europe; a live conversation may be processed in another region |
 | OpenAI              | Language models that write answers in the standard chat setup. We use several models and pick the smallest one that can do the task       | United States              |
 | Your browser vendor | Built-in dictation, if you use it (for example Google in Chrome)                                                                          | Depends on the vendor      |
@@ -249,9 +247,7 @@ described in the provider's terms. You can ask us for a copy of the
 safeguards that apply. Messaging platforms, Cal.com and Google process
 data under their own terms and may do so outside the EU.
 
-The video concierge demo is a separate case. Nuance Labs processes the
-conversation in the United States, and we cannot guarantee the same
-level of protection there as in the EU. Your voice is sent there only
+The video concierge demo is a separate case. Nuance Labs processes the conversation in the United States, and some of its suppliers elsewhere. The transfer is covered by the EU standard contractual clauses in our data processing agreement with Nuance Labs, but we cannot guarantee the same level of protection there as in the EU. Your voice is sent there only
 with your explicit consent, which you give by pressing Start after
 reading the notice on that page. If you do not want this, do not use the
 video concierge; the chat and voice assistants work without it.
@@ -267,7 +263,7 @@ collected for. The periods below are the ones we apply.
 |-------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
 | Dictation audio                                                                     | Not stored by DM2find                                                                                          |
 | Live voice audio                                                                    | Not stored by DM2find. Audio recording is switched off at ElevenLabs.                                          |
-| Video concierge demo (audio and transcript) | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. Nuance Labs keeps recordings and transcripts under its own policy; you can ask us to request deletion, or write to privacy@nuancelabs.ai |
+| Video concierge demo (audio and transcript) | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. Nuance Labs keeps recordings and transcripts for up to 30 days for safety checks and has them deleted within 60 days; a conversation flagged by its safety systems up to two years. You can ask us to request earlier deletion, or write to privacy@nuancelabs.ai |
 | Video concierge demo at videobey.dm2find.ai | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. What Beyond Presence keeps is set by its own policy |
 | WhatsApp voice messages (audio)                                                     | Not stored by DM2find after transcription                                                                      |
 | WhatsApp voice message transcripts                                                  | No longer than 30 days, then deleted                                                                           |
@@ -323,7 +319,7 @@ aged 18 and over.
 (Autoriteit Persoonsgegevens) or to the authority in your own country.
 
 **Changes.** We will update this policy when our service or the law
-changes, and change the date below. Last updated: 15 December 2026.
+changes, and change the date below. Last updated: 19 December 2026.
 
 **Contact.** DM2find BV, Hilversum, the Netherlands. Chamber of Commerce
 89552407. Email: sales@dm2find.ai.
