@@ -83,6 +83,8 @@ questions the character sends to our destination data search are handled
 on our servers in Germany. The video concierge is not part of the
 "EU-only option" setup.
 
+**Destinations with their own Nuance Labs account.** A destination can connect its own Nuance Labs account to its video concierge. Conversations on that page are then the destination's responsibility, together with Nuance Labs under the destination's own agreement; DM2find runs the page and the search for the destination. Such a destination can also allow the camera. The page then shows a box, unticked, that you can tick before you start. Only if you tick it is your camera image sent to Nuance Labs during the conversation: the character can then see you and anything you show it, and Nuance Labs checks from the image whether you look under 18 (if so, the conversation ends). Nuance Labs keeps the image like the recording, for up to 30 days for safety checks, and does not use it to train its AI. The page names the destination and links to its privacy notice, and you can switch the camera off at any time. On DM2find's own demos the camera is never used.
+
 **Video concierge on the European voice assistant (demo).** At videobey.dm2find.ai we show a second demo in which you talk to an on-screen AI character. It is a DM2find demo, not a destination's assistant, and it is for adults only. Your voice is handled by the European voice assistant described under "EU-only option"; the page does not send your microphone audio to the company that draws the face. That company, Beyond Presence, receives the character's computer-generated voice, which contains the answers and can repeat what you asked, and returns the moving image. Your camera is not used. The page tells you this before you start, and nothing is sent until you press Start.
 
 DM2find does not store dictation audio. The workflow that handles it is
@@ -192,6 +194,7 @@ ones that normally apply.
 | Answer your questions and run the assistant            | Legitimate interests in providing the service you asked for, or performance of a contract |
 | Use of the microphone for voice and dictation          | Your consent, given when you tap the button and allow microphone access in your browser   |
 | Video concierge demo, including sending your voice to Nuance Labs in the United States | Your explicit consent, given when you press Start on that page |
+| Camera image in the video concierge of a destination that allows it | Your explicit consent, given when you tick the box on that page; the destination is responsible for this processing |
 | Keeping a travel profile and using it to tailor answers | Your consent, given on the profile page                                                   |
 | Security, abuse prevention and fixing errors           | Legitimate interests in keeping the service safe and working                              |
 | Improving answer quality and the service               | Legitimate interests, using as little personal data as possible                           |
