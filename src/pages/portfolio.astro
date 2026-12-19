@@ -1,0 +1,103 @@
+---
+import { existsSync } from 'node:fs';
+import Base from '../layouts/Base.astro';
+import { BOOKING_URL, SALES_EMAIL } from '../data/site';
+import raw from '../data/portfolio.json';
+
+/** Examples outside tourism. The list lives in src/data/portfolio.json so
+ *  scripts/fetch-thumbs.mjs and this page never disagree about which videos
+ *  exist. A card with status 'soon' shows no video yet. */
+const here = (p?: string) => !!p && existsSync(`public${p}`);
+const items = (raw as any).items.map((c: any) => ({
+  ...c,
+  live: c.status === 'live' && !!c.yt,
+  vertical: c.ratio === 'vertical',
+  /* Poster frame, self-hosted by the prebuild step: no request to Google
+     until a visitor clicks play. Falls back to a gradient, never a broken image. */
+  poster: c.yt && here(`/channels/yt-${c.yt}.jpg`) ? `/channels/yt-${c.yt}.jpg` : null,
+}));
+const live = items.filter((c: any) => c.live);
+const soon = items.filter((c: any) => !c.live);
+---
+<Base title="Portfolio" angle="business"
+      description="The same AI concierge beyond tourism: product finders, natural ice, golf, real estate, restaurant availability and regional investment. See it in action.">
+  <section class="mx-auto max-w-6xl px-5 py-14">
+    <p class="mb-3 text-xs font-bold tracking-widest text-(--color-ink-3) uppercase">Portfolio</p>
+    <h1 class="h-display">Beyond travel.<br />Same concierge.</h1>
+    <p class="lede mt-5">
+      DM2find started with tourist offices. The idea travels well: your own data, answered in plain
+      language, on WhatsApp, on the web or by voice. Wherever people keep asking
+      “where is…”, “is there…” or “what do you have for…”, a concierge can answer.
+    </p>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a href={BOOKING_URL} target="_blank" rel="noopener"
+         class="rounded-full bg-(--color-pine) px-6 py-3 font-semibold text-white transition hover:brightness-110">Book a walkthrough</a>
+      <a href={`mailto:${SALES_EMAIL}?subject=Concierge%20for%20my%20use%20case`}
+         class="rounded-full border border-(--color-line) px-6 py-3 font-semibold">Tell us your use case</a>
+    </div>
+  </section>
+
+  <section class="border-y border-(--color-line-2) bg-(--color-paper-2) py-12">
+    <div class="mx-auto max-w-6xl px-5">
+      <h2 class="h-section">See it in action</h2>
+      <p class="mt-2 max-w-[64ch] text-sm text-(--color-ink-2)">
+        Short demos of real conversations. Tap a video to play it here.
+      </p>
+      <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {live.map((c: any) => (
+          <article class="flex flex-col overflow-hidden rounded-2xl border border-(--color-line) bg-white">
+            <button data-lb="video" data-yt={c.yt} data-cap={c.cap ?? c.title} data-gallery="portfolio"
+                    data-ratio={c.vertical ? 'vertical' : undefined}
+                    aria-label={`Play video: ${c.title}`}
+                    class={`group relative block aspect-video w-full overflow-hidden ${c.vertical ? 'bg-black' : 'bg-gradient-to-br from-[#4E5C56] to-[#232B28]'}`}>
+              {c.poster && (
+                <img src={c.poster} alt="" loading="lazy" decoding="async" width="1280" height="720"
+                     class={`absolute inset-0 h-full w-full transition duration-300 group-hover:scale-[1.03] ${c.vertical ? 'object-contain' : 'object-cover'}`} />
+              )}
+              <span class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/10"></span>
+              <span class="absolute inset-0 grid place-items-center">
+                <span class="grid h-12 w-12 place-items-center rounded-full bg-white/95 text-lg text-(--color-ink) shadow-lg transition group-hover:scale-110">▶</span>
+              </span>
+            </button>
+            <div class="flex flex-1 flex-col p-5">
+              <span class="text-[11px] font-bold tracking-widest text-(--color-terra) uppercase">{c.tag}</span>
+              <h3 class="mt-2 text-base font-semibold leading-snug">{c.title}</h3>
+              <p class="mt-2 text-sm text-(--color-ink-2)">{c.text}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-5 py-14">
+    <h2 class="h-section">On the way</h2>
+    <p class="mt-2 max-w-[64ch] text-sm text-(--color-ink-2)">
+      More use cases are being filmed. Want one earlier, or yours added? Say so.
+    </p>
+    <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {soon.map((c: any) => (
+        <div class="flex flex-col rounded-xl border border-dashed border-(--color-line) bg-white/60 p-5">
+          <span class="text-[11px] font-bold tracking-widest text-(--color-ink-3) uppercase">{c.tag}</span>
+          <h3 class="mt-2 text-base font-semibold leading-snug">{c.title}</h3>
+          <p class="mt-2 text-sm text-(--color-ink-2)">{c.text}</p>
+          <span class="mt-4 inline-block self-start rounded-full bg-(--color-paper-3) px-2.5 py-0.5 text-[11px] font-semibold text-(--color-ink-2)">Video coming</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="border-t border-(--color-line-2) py-12">
+    <div class="mx-auto max-w-3xl px-5 text-center">
+      <h2 class="h-section">Got a catalogue people keep asking about?</h2>
+      <p class="mt-3 text-(--color-ink-2)">
+        Products, properties, tables, tee times, sites or services. If the answer is in your data, a concierge can give it.
+      </p>
+      <div class="mt-6 flex flex-wrap justify-center gap-3">
+        <a href={BOOKING_URL} target="_blank" rel="noopener"
+           class="rounded-full bg-(--color-pine) px-6 py-3 font-semibold text-white transition hover:brightness-110">Book a walkthrough</a>
+        <a href={`mailto:${SALES_EMAIL}`} class="rounded-full border border-(--color-line) px-6 py-3 font-semibold">{SALES_EMAIL}</a>
+      </div>
+    </div>
+  </section>
+</Base>

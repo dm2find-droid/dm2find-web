@@ -1,0 +1,61 @@
+{
+  "_comment": [
+    "Voorbeelden buiten toerisme voor /portfolio.",
+    "status 'live' = er is een YouTube-video (yt); 'soon' = tegel zonder video, 'Video coming'.",
+    "ratio 'vertical' voor een YouTube Short (9:16).",
+    "scripts/fetch-thumbs.mjs leest dit bestand ook, zodat de posterframes self-hosted zijn",
+    "en de pagina geen verzoeken naar Google doet voordat iemand op een video klikt.",
+    "Een 'soon'-tegel veranderen in 'live': zet status op 'live' en voeg yt toe."
+  ],
+  "items": [
+    {
+      "tag": "Product finder",
+      "title": "Find anything, in a supermarket, a DIY store, a trade fair or a hospital",
+      "text": "Someone asks in their own words, on WhatsApp, and the concierge says where it is. Even a whole project, in walking order.",
+      "status": "live",
+      "yt": "NBYyS1jabPI",
+      "cap": "Product finder on WhatsApp"
+    },
+    {
+      "tag": "Natural ice guide",
+      "title": "Is the ice open? Ask the ice master",
+      "text": "A Dutch natural-ice demo on WhatsApp: whether your local ice club is open, how thick the ice is, and the route there.",
+      "status": "live",
+      "yt": "gV2JBIyU7nI",
+      "ratio": "vertical",
+      "cap": "Natural ice guide on WhatsApp"
+    },
+    {
+      "tag": "Golf resort",
+      "title": "A luxury golf resort with an AI that knows everything",
+      "text": "One concierge for every guest question at a high-end resort, answered from the resort's own information.",
+      "status": "live",
+      "yt": "ka17zD9dL44",
+      "cap": "AI concierge for a luxury golf resort"
+    },
+    {
+      "tag": "Real estate",
+      "title": "Ask for a home the way you would describe it",
+      "text": "Visitors say what they are looking for in plain words and get matching properties from the agency's own listings.",
+      "status": "soon"
+    },
+    {
+      "tag": "Restaurant availability · avatar",
+      "title": "Is there a table tonight? A responsive avatar answers",
+      "text": "Live availability, answered by an avatar that responds while you talk, built with Nuance Labs.",
+      "status": "soon"
+    },
+    {
+      "tag": "Golf · avatar",
+      "title": "The golf concierge, with a face",
+      "text": "The same golf concierge as a responsive avatar: tee times, the course, the clubhouse.",
+      "status": "soon"
+    },
+    {
+      "tag": "Regional development (ROM)",
+      "title": "A regional investment agency that answers investors",
+      "text": "Sites, programmes and funding of a region, answered in plain language for investors and entrepreneurs.",
+      "status": "soon"
+    }
+  ]
+}

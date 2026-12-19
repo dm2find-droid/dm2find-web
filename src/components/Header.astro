@@ -17,6 +17,7 @@ const nav = [
   { href: '/dmo',          label: _('nav.dmo'),          localised: false },
   { href: '/platform',     label: _('nav.platform'),     localised: false },
   { href: '/channels',     label: _('nav.channels'),     localised: false },
+  { href: '/portfolio',    label: _('nav.portfolio'),    localised: false },
 ].map(n => ({ ...n, url: n.localised ? localeHref(locale, n.href) : n.href }));
 
 const path = Astro.url.pathname;
