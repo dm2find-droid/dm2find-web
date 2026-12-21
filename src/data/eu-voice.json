@@ -1,6 +1,6 @@
 {
  "_comment": "Export from tenants (data_residency = eu_sovereign, voice_provider = livekit, web_voice_enabled). Regenerate with the query in README; the site derives every voice count from this file.",
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "stt": {
   "who": "Mistral Voxtral 3",
   "what": "Realtime transcription with automatic language detection",
@@ -308,6 +308,13 @@
    "langs": "de|en|fr|es|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "alcaladehenares-eu",
+   "iso": "ES",
+   "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "alicante-eu",
    "iso": "ES",
    "level": "city",
@@ -330,6 +337,13 @@
   },
   {
    "t": "aragon-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "asturias-eu",
    "iso": "ES",
    "level": "region",
    "main": "es",
@@ -371,6 +385,20 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "cantabria-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "castillalamancha-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "castillayleon-eu",
    "iso": "ES",
    "level": "region",
@@ -385,6 +413,13 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "comunidadmadrid-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "comunitatvalenciana-eu",
    "iso": "ES",
    "level": "region",
@@ -393,6 +428,20 @@
   },
   {
    "t": "cordoba-eu",
+   "iso": "ES",
+   "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "costablanca-eu",
+   "iso": "ES",
+   "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "costadelsol-eu",
    "iso": "ES",
    "level": "city",
    "main": "es",
@@ -414,6 +463,13 @@
   },
   {
    "t": "euskadi-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "extremadura-eu",
    "iso": "ES",
    "level": "region",
    "main": "es",
@@ -462,6 +518,13 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "illesbalears-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "jaen-eu",
    "iso": "ES",
    "level": "city",
@@ -476,6 +539,13 @@
    "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
   },
   {
+   "t": "larioja-eu",
+   "iso": "ES",
+   "level": "region",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
    "t": "madrid-eu",
    "iso": "ES",
    "level": "city",
@@ -484,6 +554,13 @@
   },
   {
    "t": "malaga-eu",
+   "iso": "ES",
+   "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "mallorca-eu",
    "iso": "ES",
    "level": "city",
    "main": "es",
@@ -512,6 +589,13 @@
   },
   {
    "t": "santander-eu",
+   "iso": "ES",
+   "level": "city",
+   "main": "es",
+   "langs": "es|en|fr|de|pt|nl|it|pl|no|ar|zh|ja|ko"
+  },
+  {
+   "t": "segovia-eu",
    "iso": "ES",
    "level": "city",
    "main": "es",

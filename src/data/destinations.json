@@ -513,6 +513,44 @@
     "euTenantId": "albi-eu"
   },
   {
+    "slug": "alcaladehenares",
+    "name": {
+      "en": "Alcalá de Henares"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Madrid",
+    "tenantId": "alcaladehenares-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/alcaladehenares-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.alcalaturismo.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.4818,
+      -3.3643
+    ],
+    "logo": null,
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "alcaladehenares-eu"
+  },
+  {
     "slug": "alencon",
     "name": {
       "en": "Alençon"
@@ -1787,6 +1825,44 @@
     "calendarUrl": "https://www.ditisassen.nl/agenda/agenda-overzicht",
     "website": "https://www.ditisassen.nl/en",
     "euTenantId": "assen-eu"
+  },
+  {
+    "slug": "asturias",
+    "name": {
+      "en": "Asturias"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Asturias",
+    "tenantId": "asturias-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/asturias-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismoasturias.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      43.3619,
+      -5.8494
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/asturias.jpg",
+    "brandColor": "#006DB0",
+    "calendarUrl": "https://www.turismoasturias.es/en/agenda-de-asturias",
+    "voiceAgentId": null,
+    "euTenantId": "asturias-eu"
   },
   {
     "slug": "aube",
@@ -4014,6 +4090,44 @@
     "euTenantId": "cannes-eu"
   },
   {
+    "slug": "cantabria",
+    "name": {
+      "en": "Cantabria"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Cantabria",
+    "tenantId": "cantabria-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/cantabria-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://turismodecantabria.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      43.4623,
+      -3.8099
+    ],
+    "logo": null,
+    "brandColor": "#8EBB23",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "cantabria-eu"
+  },
+  {
     "slug": "cantal",
     "name": {
       "en": "Cantal"
@@ -4184,6 +4298,44 @@
     "calendarUrl": null,
     "voiceAgentId": null,
     "euTenantId": "castellon-eu"
+  },
+  {
+    "slug": "castillalamancha",
+    "name": {
+      "en": "Castilla-La Mancha"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile-La Mancha",
+    "tenantId": "castillalamancha-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/castillalamancha-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismocastillalamancha.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      39.8628,
+      -4.0273
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/castillalamancha.jpg",
+    "brandColor": "#E51A4C",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "castillalamancha-eu"
   },
   {
     "slug": "castillayleon",
@@ -5225,6 +5377,44 @@
     "euTenantId": "cologne-eu"
   },
   {
+    "slug": "comunidadmadrid",
+    "name": {
+      "en": "Comunidad de Madrid"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Madrid",
+    "tenantId": "comunidadmadrid-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/comunidadmadrid-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitmadrid.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.4168,
+      -3.7038
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitmadrid.jpg",
+    "brandColor": "#24B32B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "comunidadmadrid-eu"
+  },
+  {
     "slug": "comunitatvalenciana",
     "name": {
       "en": "Comunitat Valenciana"
@@ -5474,6 +5664,82 @@
     "calendarUrl": "https://www.visit-corsica.com/en/Plan-my-holiday/Events-calendar",
     "website": "https://www.visit-corsica.com/en",
     "euTenantId": "2a-eu"
+  },
+  {
+    "slug": "costablanca",
+    "name": {
+      "en": "Costa Blanca"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Valencian Community",
+    "tenantId": "costablanca-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/costablanca-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.costablanca.org/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      38.3453,
+      -0.4831
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/costablanca.jpg",
+    "brandColor": "#00538E",
+    "calendarUrl": "https://www.costablanca.org/en/inspire/events-agenda",
+    "voiceAgentId": null,
+    "euTenantId": "costablanca-eu"
+  },
+  {
+    "slug": "costadelsol",
+    "name": {
+      "en": "Costa del Sol"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Andalusia",
+    "tenantId": "costadelsol-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/costadelsol-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.visitacostadelsol.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      36.7194,
+      -4.42
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/costadelsol.jpg",
+    "brandColor": "#0075BF",
+    "calendarUrl": "https://www.visitcostadelsol.com/what-s-on",
+    "voiceAgentId": null,
+    "euTenantId": "costadelsol-eu"
   },
   {
     "slug": "cote-d-or",
@@ -7146,6 +7412,44 @@
     "website": "https://tourisme-grandparissud.com/",
     "calendarUrl": "https://tourisme-grandparissud.com/sortir-et-bouger/agenda/",
     "euTenantId": "evry-eu"
+  },
+  {
+    "slug": "extremadura",
+    "name": {
+      "en": "Extremadura"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Extremadura",
+    "tenantId": "extremadura-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/extremadura-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://turismoextremadura.juntaex.es/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      38.9161,
+      -6.3437
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/extremaduraturismo.jpg",
+    "brandColor": "#1D873E",
+    "calendarUrl": "https://turismoextremadura.com/en/que-hacer/festivales-y-eventos",
+    "voiceAgentId": null,
+    "euTenantId": "extremadura-eu"
   },
   {
     "slug": "eze",
@@ -10111,6 +10415,44 @@
     "euTenantId": "35-eu"
   },
   {
+    "slug": "illesbalears",
+    "name": {
+      "en": "Illes Balears"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Balearic Islands",
+    "tenantId": "illesbalears-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/illesbalears-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.illesbalears.travel/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      39.5696,
+      2.6502
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/turismobaleares.jpg",
+    "brandColor": "#E15A28",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "illesbalears-eu"
+  },
+  {
     "slug": "imereti",
     "name": {
       "en": "Imereti"
@@ -11385,6 +11727,44 @@
     "website": "https://www.tourisme-paysdelaon.com/",
     "calendarUrl": "https://www.tourisme-paysdelaon.com/decouvrir/agenda/",
     "euTenantId": "laon-eu"
+  },
+  {
+    "slug": "larioja",
+    "name": {
+      "en": "La Rioja"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "La Rioja",
+    "tenantId": "larioja-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/larioja-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://lariojaturismo.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      42.465,
+      -2.4456
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/lariojaturismo.jpg",
+    "brandColor": "#D12B5B",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "larioja-eu"
   },
   {
     "slug": "laurentides",
@@ -12975,6 +13355,44 @@
       -4.42
     ],
     "euTenantId": "malaga-eu"
+  },
+  {
+    "slug": "mallorca",
+    "name": {
+      "en": "Mallorca"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Balearic Islands",
+    "tenantId": "mallorca-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/mallorca-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://fundaciomallorcaturisme.net/en/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      39.615,
+      2.99
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/visitmallorca.jpg",
+    "brandColor": "#365ABD",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "mallorca-eu"
   },
   {
     "slug": "manche",
@@ -18083,6 +18501,44 @@
     "brandColor": "#447500",
     "calendarUrl": "https://visitseattle.org/things-to-do/events/",
     "euTenantId": null
+  },
+  {
+    "slug": "segovia",
+    "name": {
+      "en": "Segovia"
+    },
+    "country": "ES",
+    "countryName": "Spain",
+    "region": "Castile and León",
+    "tenantId": "segovia-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/segovia-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {},
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.turismodesegovia.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      40.9429,
+      -4.1088
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/turismodesegovia.jpg",
+    "brandColor": "#6682BF",
+    "calendarUrl": null,
+    "voiceAgentId": null,
+    "euTenantId": "segovia-eu"
   },
   {
     "slug": "seine-et-marne",
