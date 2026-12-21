@@ -543,7 +543,7 @@
       40.4818,
       -3.3643
     ],
-    "logo": null,
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/alcala.png",
     "brandColor": "#24B32B",
     "calendarUrl": null,
     "voiceAgentId": null,
@@ -4119,7 +4119,7 @@
       43.4623,
       -3.8099
     ],
-    "logo": null,
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/cantabria-tourism.jpg",
     "brandColor": "#8EBB23",
     "calendarUrl": null,
     "voiceAgentId": null,
