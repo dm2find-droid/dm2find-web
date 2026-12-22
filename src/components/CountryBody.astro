@@ -2,6 +2,7 @@
 import DestinationCard from './DestinationCard.astro';
 import CountryConcierge from './CountryConcierge.astro';
 import countryConcierges from '../data/country-concierges.json';
+import countryRegions from '../data/country-regions.json';
 import { euVoiceOf } from '../lib/euVoice';
 import { t, localeHref, countryName, DEFAULT_LOCALE, type Locale } from '../i18n/ui';
 
@@ -26,26 +27,27 @@ const officialNote = official === 0 ? '.'
   : source ? _('country.official', { n: official, source: source.name })
   : '.';
 
-/* Landen zonder landelijke concierge maar met veel bestemmingen krijgen een
-   pagina per regio (zoals de Spaanse autonome gemeenschappen), met sprongmarkeringen
-   bovenaan. De regio-tenant zelf (bv. Andalucía) staat steeds vooraan in zijn groep. */
-const GROUPED = new Set(['ES']);
-/* Dezelfde regio, twee schrijfwijzen in de tenantdata. */
-const REGION_ALIAS: Record<string, string> = { 'Madrid': 'Community of Madrid' };
+/* Landen met veel bestemmingen krijgen een pagina per regio, met sprongmarkeringen
+   bovenaan. Welke landen en hoe bestemmingen aan een regio hangen staat in
+   src/data/country-regions.json (Spanje: autonome gemeenschappen; Frankrijk:
+   departementen en steden naar hun regio). Binnen een groep staat de
+   regio-tenant zelf voorop, daarna de departementen/provincies, dan de steden. */
+const REGIONS = (countryRegions as Record<string, { aliases?: Record<string, string>; slugs?: Record<string, string> }>)[code];
 const slug = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const groups = GROUPED.has(code)
+const regionOf = (d: any): string => REGIONS?.slugs?.[d.slug] ?? REGIONS?.aliases?.[d.region] ?? d.region ?? '';
+const rank = (d: any) => { const l = euVoiceOf(d)?.level; return l === 'region' ? 0 : l === 'province' ? 1 : 2; };
+const other = _('country.other');
+const groups = REGIONS
   ? [...dests.reduce((m, d) => {
-      const r = REGION_ALIAS[d.region] ?? d.region ?? '';
+      const r = regionOf(d);
       m.set(r, [...(m.get(r) ?? []), d]);
       return m;
     }, new Map<string, any[]>())]
       .map(([region, items]) => ({
-        region, id: 'r-' + slug(region || 'other'),
-        items: items.sort((a, b) =>
-          Number(euVoiceOf(b)?.level === 'region') - Number(euVoiceOf(a)?.level === 'region')
-          || a.name.en.localeCompare(b.name.en)),
+        region: region || other, id: 'r-' + slug(region || 'other'), isOther: region === '',
+        items: items.sort((x, y) => rank(x) - rank(y) || x.name.en.localeCompare(y.name.en)),
       }))
-      .sort((a, b) => Number(a.region === '') - Number(b.region === '') || a.region.localeCompare(b.region))
+      .sort((x, y) => Number(x.isOther) - Number(y.isOther) || x.region.localeCompare(y.region))
   : null;
 
 /* De landelijke concierge staat los van de bestemmingen; ontbreekt hij, dan
@@ -66,13 +68,13 @@ const national = (countryConcierges as any)[code] ?? null;
       {groups.map(g => (
         <a href={`#${g.id}`}
            class="rounded-full border border-(--color-line) bg-white px-3.5 py-1.5 text-sm transition hover:border-(--color-ink-3)">
-          {g.region || '—'} <span class="text-(--color-ink-3)">{g.items.length}</span>
+          {g.region} <span class="text-(--color-ink-3)">{g.items.length}</span>
         </a>
       ))}
     </nav>
     {groups.map(g => (
       <section id={g.id} class="mt-10 scroll-mt-24">
-        <h2 class="h-section">{g.region || '—'} <span class="text-base font-normal text-(--color-ink-3)">{g.items.length}</span></h2>
+        <h2 class="h-section">{g.region} <span class="text-base font-normal text-(--color-ink-3)">{g.items.length}</span></h2>
         <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {g.items.map(d => <DestinationCard d={d} locale={locale} />)}
         </div>
