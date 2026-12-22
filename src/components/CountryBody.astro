@@ -2,6 +2,7 @@
 import DestinationCard from './DestinationCard.astro';
 import CountryConcierge from './CountryConcierge.astro';
 import countryConcierges from '../data/country-concierges.json';
+import { euVoiceOf } from '../lib/euVoice';
 import { t, localeHref, countryName, DEFAULT_LOCALE, type Locale } from '../i18n/ui';
 
 interface Props { dests: any[]; name: string; source: any; locale?: Locale }
@@ -14,6 +15,39 @@ const count = dests.length === 1
   ? _('country.count.one', { n: dests.length, country: label })
   : _('country.count.many', { n: dests.length, country: label });
 
+/* Eén bron noemen mag alleen als alle officiële bestemmingen er echt op
+   draaien. Spanje heeft er tien (elke regio zijn eigen feed); "61 daarvan op
+   Junta de Andalucía" zou dan een onwaarheid zijn. Bij meer dan één feed
+   zeggen we alleen hoeveel er op een officiële feed draaien. */
+const feeds = new Set(dests.filter(d => d.provenance === 'official' && d.dataSource).map(d => d.dataSource));
+const oneSource = feeds.size <= 1 ? source : null;
+const officialNote = official === 0 ? '.'
+  : feeds.size > 1 ? _('country.official.multi', { n: official })
+  : source ? _('country.official', { n: official, source: source.name })
+  : '.';
+
+/* Landen zonder landelijke concierge maar met veel bestemmingen krijgen een
+   pagina per regio (zoals de Spaanse autonome gemeenschappen), met sprongmarkeringen
+   bovenaan. De regio-tenant zelf (bv. Andalucía) staat steeds vooraan in zijn groep. */
+const GROUPED = new Set(['ES']);
+/* Dezelfde regio, twee schrijfwijzen in de tenantdata. */
+const REGION_ALIAS: Record<string, string> = { 'Madrid': 'Community of Madrid' };
+const slug = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const groups = GROUPED.has(code)
+  ? [...dests.reduce((m, d) => {
+      const r = REGION_ALIAS[d.region] ?? d.region ?? '';
+      m.set(r, [...(m.get(r) ?? []), d]);
+      return m;
+    }, new Map<string, any[]>())]
+      .map(([region, items]) => ({
+        region, id: 'r-' + slug(region || 'other'),
+        items: items.sort((a, b) =>
+          Number(euVoiceOf(b)?.level === 'region') - Number(euVoiceOf(a)?.level === 'region')
+          || a.name.en.localeCompare(b.name.en)),
+      }))
+      .sort((a, b) => Number(a.region === '') - Number(b.region === '') || a.region.localeCompare(b.region))
+  : null;
+
 /* De landelijke concierge staat los van de bestemmingen; ontbreekt hij, dan
    rendert het component zichzelf niet. */
 const national = (countryConcierges as any)[code] ?? null;
@@ -24,10 +58,29 @@ const national = (countryConcierges as any)[code] ?? null;
   </nav>
   <h1 class="h-display mt-4">{label}</h1>
   <p class="lede mt-4">
-    {count}{official > 0 && source ? _('country.official', { n: official, source: source.name }) : '.'}
+    {count}{officialNote}
   </p>
-  <CountryConcierge c={national} country={label} sourceName={source?.name} locale={locale} />
-  <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-    {dests.map(d => <DestinationCard d={d} locale={locale} />)}
-  </div>
+  <CountryConcierge c={national} country={label} sourceName={oneSource?.name} locale={locale} />
+  {groups ? (<>
+    <nav aria-label={_('country.regions')} class="mt-8 flex flex-wrap gap-2">
+      {groups.map(g => (
+        <a href={`#${g.id}`}
+           class="rounded-full border border-(--color-line) bg-white px-3.5 py-1.5 text-sm transition hover:border-(--color-ink-3)">
+          {g.region || '—'} <span class="text-(--color-ink-3)">{g.items.length}</span>
+        </a>
+      ))}
+    </nav>
+    {groups.map(g => (
+      <section id={g.id} class="mt-10 scroll-mt-24">
+        <h2 class="h-section">{g.region || '—'} <span class="text-base font-normal text-(--color-ink-3)">{g.items.length}</span></h2>
+        <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {g.items.map(d => <DestinationCard d={d} locale={locale} />)}
+        </div>
+      </section>
+    ))}
+  </>) : (
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {dests.map(d => <DestinationCard d={d} locale={locale} />)}
+    </div>
+  )}
 </section>
