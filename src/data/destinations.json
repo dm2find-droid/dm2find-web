@@ -10801,8 +10801,8 @@
     "tenantId": "izmir",
     "voiceId": null,
     "chatUrl": "https://chat.dm2find.ai/izmir",
-    "provenance": "preview",
-    "dataSource": null,
+    "provenance": "official",
+    "dataSource": "izmir",
     "status": "live",
     "channels": [
       "webchat"

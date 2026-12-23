@@ -418,6 +418,22 @@
       ]
     },
     {
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "eu": false,
+      "open": [
+        "İzmir open data"
+      ],
+      "openNote": "İzmir",
+      "guides": [],
+      "charging": [],
+      "bathing": [],
+      "routes": [],
+      "map": [
+        "OpenStreetMap"
+      ]
+    },
+    {
       "country": "Canada — Québec",
       "flag": "🇨🇦",
       "eu": false,
