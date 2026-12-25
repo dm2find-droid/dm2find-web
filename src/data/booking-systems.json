@@ -8,9 +8,13 @@
     "excluded everywhere: the DB enum values `manual`, `partner_api` and",
     "`experience`, which are not products. Under-claim here; a public number that",
     "cannot be defended costs more than a smaller one.",
-    "mode: api = we read availability. link = we hand over to the venue's own page."
+    "mode: api = we read availability. link = we hand over to the venue's own page.",
+    "prefill = hotels: the guest count and length of stay entered on the hotel card",
+    "are passed to the hotel's own booking system. We do not read availability and",
+    "do not process those details further. The hotel total is shown on /platform",
+    "only; the figure on /pricing covers golf and restaurants."
   ],
-  "totals": { "golf": 15, "restaurant": 30 },
+  "totals": { "golf": 15, "restaurant": 30, "hotel": 9 },
   "systems": [
     { "name": "Lightspeed Golf", "vertical": "golf", "mode": "api", "note": "formerly Chronogolf" },
     { "name": "TeeControl", "vertical": "golf", "mode": "api", "note": null },
@@ -32,6 +36,16 @@
     { "name": "Nappkin", "vertical": "restaurant", "mode": "api", "note": null },
     { "name": "OpenTable", "vertical": "restaurant", "mode": "link", "note": null },
     { "name": "TheFork", "vertical": "restaurant", "mode": "link", "note": null },
-    { "name": "HappyChef", "vertical": "restaurant", "mode": "link", "note": "Belgium" }
+    { "name": "HappyChef", "vertical": "restaurant", "mode": "link", "note": "Belgium" },
+
+    { "name": "Reservit", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Mews", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Mirai", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Neobookings", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Paraty Tech", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Roiback", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "D-EDGE", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "SiteMinder", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Cloudbeds", "vertical": "hotel", "mode": "prefill", "note": null }
   ]
 }
