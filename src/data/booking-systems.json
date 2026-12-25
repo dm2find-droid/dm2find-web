@@ -11,10 +11,10 @@
     "mode: api = we read availability. link = we hand over to the venue's own page.",
     "prefill = hotels: the guest count and length of stay entered on the hotel card",
     "are passed to the hotel's own booking system. We do not read availability and",
-    "do not process those details further. The hotel total is shown on /platform",
-    "only; the figure on /pricing covers golf and restaurants."
+    "do not process those details further. Hotels count in the totals on both",
+    "/platform and /pricing."
   ],
-  "totals": { "golf": 15, "restaurant": 30, "hotel": 9 },
+  "totals": { "golf": 15, "restaurant": 30, "hotel": 13 },
   "systems": [
     { "name": "Lightspeed Golf", "vertical": "golf", "mode": "api", "note": "formerly Chronogolf" },
     { "name": "TeeControl", "vertical": "golf", "mode": "api", "note": null },
@@ -46,6 +46,10 @@
     { "name": "Roiback", "vertical": "hotel", "mode": "prefill", "note": null },
     { "name": "D-EDGE", "vertical": "hotel", "mode": "prefill", "note": null },
     { "name": "SiteMinder", "vertical": "hotel", "mode": "prefill", "note": null },
-    { "name": "Cloudbeds", "vertical": "hotel", "mode": "prefill", "note": null }
+    { "name": "Cloudbeds", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "OnePageBooking", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Net Affinity", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Cubilis", "vertical": "hotel", "mode": "prefill", "note": null },
+    { "name": "Guestcentric", "vertical": "hotel", "mode": "prefill", "note": null }
   ]
 }
