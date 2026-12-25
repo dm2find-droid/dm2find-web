@@ -274,6 +274,18 @@
   "note": "Refreshed daily and matched against our existing Thai records so nothing is added twice. Restaurants and hotels TAT has not updated since 2019 stay switched off unless they match a record we already have."
  },
  {
+  "id": "izmir",
+  "name": "İzmir open data",
+  "geo": "Türkiye — İzmir",
+  "country": "TR",
+  "url": "https://acikveri.bizizmir.com",
+  "status": "connected",
+  "attributionRequired": true,
+  "attribution": "İzmir Büyükşehir Belediyesi – Açık Veri Portalı (CC BY 4.0). Hotels and restaurants: Overture Maps Foundation, overturemaps.org (data from Meta, Microsoft and OpenTravel Alliance under CDLA Permissive 2.0, AllThePlaces under CC0, Foursquare under Apache 2.0; Copyright 2024 Foursquare Labs, Inc. All rights reserved.)",
+  "coverage": "İzmir province only: museums, historic buildings, bazaars and hans, mansions, hamams, fountains and monuments, beaches (Blue Flag beaches included), galleries, theatres and cultural centres, tourist information offices and the weekly neighbourhood markets",
+  "note": "The open data portal of İzmir Metropolitan Municipality, refreshed nightly and matched against our existing records so nothing is added twice. A weekly market is stored once per weekday it is held on; markets without a weekday in the source are left out. Hotels and restaurants are not in this feed: they come from the Overture Maps Foundation places data (release 2026-12-16.0). Libraries are not imported."
+ },
+ {
   "id": "japan-od",
   "name": "Japanese local-government open data",
   "geo": "Japan",
