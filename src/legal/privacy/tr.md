@@ -65,6 +65,8 @@ ABD'li sağlayıcı yer almaz.
 
 **Avrupa sesli asistanı üzerinde görüntülü konsiyerj (demo).** videobey.dm2find.ai adresinde, ekrandaki bir yapay zekâ karakteriyle konuştuğunuz ikinci bir demo sunuyoruz. Bu bir DM2find demosudur, bir destinasyonun asistanı değildir ve yalnızca yetişkinlere yöneliktir. Sesiniz, "Yalnızca AB seçeneği" başlığında açıklanan Avrupa sesli asistanı tarafından işlenir; sayfa mikrofon sesinizi yüzü oluşturan şirkete göndermez. Bu şirket, Beyond Presence, karakterin bilgisayarda üretilen sesini alır; bu ses yanıtları içerir ve sorduğunuz şeyi tekrar edebilir. Şirket hareketli görüntüyü geri gönderir. Kameranız kullanılmaz. Sayfa başlamadan önce sizi bu konuda bilgilendirir ve Start düğmesine basana kadar hiçbir şey gönderilmez. Bazı demo sayfalarında yüzü Beyond Presence yerine Synthesia aynı şekilde oluşturur: karakterin bilgisayarla üretilmiş sesini alır, mikrofonunuzun sesini asla almaz.
 
+**Kendi Beyond Presence veya Synthesia hesabı olan destinasyonlar.** Bir destinasyon kendi Beyond Presence veya Synthesia hesabını videobey.dm2find.ai adresindeki görüntülü konsiyerje bağlayabilir. Bu durumda sayfasındaki görüşmeler, destinasyonun kendi sözleşmesi kapsamında o şirketle birlikte destinasyonun sorumluluğundadır; DM2find sayfayı, Avrupa sesli asistanını ve aramayı destinasyon adına işletir. Demoda olduğu gibi yüzü oluşturan şirket yalnızca karakterin bilgisayarla üretilmiş sesini alır, mikrofonunuzun sesini asla almaz ve kameranız kullanılmaz. Synthesia, AB egemen platformumuzdaki destinasyonlara sunulmaz.
+
 DM2find dikte sesini saklamaz. Bunu işleyen iş akışı, başarılı bir
 istekten sonra ne sesi ne de ortaya çıkan metni saklayacak şekilde
 ayarlanmıştır. Sesli görüşme dökümleri anonimdir ve yalnızca yanıt
@@ -154,7 +156,7 @@ yürütmek için gerektiği ölçüde paylaşırız. Kişisel veri satmayız.
 | ElevenLabs | Standart sesli asistanı kullanan destinasyonlar için canlı sesli görüşmeler | Amerika Birleşik Devletleri |
 | Nuance Labs | video.dm2find.ai adresindeki görüntülü konsiyerj demosunda ses ve ekrandaki karakter; veri işleyenimiz olarak. Görüşmeyi modellerini eğitmek için kullanmaz | Amerika Birleşik Devletleri; bazı tedarikçileri başka yerlerde de işler |
 | Beyond Presence | videobey.dm2find.ai adresindeki görüntülü konsiyerj demosunda ekrandaki karakteri, karakterin bilgisayarda üretilen sesinden oluşturur. Mikrofon sesinizi almaz | Verileri Avrupa'da saklar; canlı bir görüşme başka bir bölgede işlenebilir |
-| Synthesia | videobey.dm2find.ai adresindeki görüntülü konsiyerjin bazı demo sayfalarında, Beyond Presence yerine ekrandaki karakteri karakterin bilgisayarla üretilmiş sesinden oluşturur. Mikrofonunuzun sesini almaz | Synthesia Limited, Londra, Birleşik Krallık; canlı bir görüşmenin hangi bölgede işlendiğini belirtmez |
+| Synthesia | videobey.dm2find.ai adresindeki görüntülü konsiyerjin bazı demo sayfalarında ve kendi Synthesia hesabını bağlayan destinasyonlarda, Beyond Presence yerine ekrandaki karakteri karakterin bilgisayarla üretilmiş sesinden oluşturur. Mikrofonunuzun sesini almaz | Synthesia Limited, Londra, Birleşik Krallık; canlı bir görüşmenin hangi bölgede işlendiğini belirtmez |
 | OpenAI | Standart sohbet yapısında yanıtları yazan dil modelleri. Birkaç model kullanır ve işi yapabilecek en küçüğünü seçeriz | Amerika Birleşik Devletleri |
 | Tarayıcınızın üreticisi | Kullanırsanız yerleşik dikte (örneğin Chrome'da Google) | Üreticiye bağlı |
 | Destinasyon | Sohbeti veri sorumlusu olarak alır ve anonimleştirilmiş istatistikler alabilir | Destinasyon belirler |
@@ -189,7 +191,7 @@ Görüntülü konsiyerj demosu ayrı bir durumdur. Nuance Labs görüşmeyi Amer
 
 videobey.dm2find.ai adresindeki görüntülü konsiyerj demosu yüz için Beyond Presence'ı kullanır. Kendi belgelerine göre Beyond Presence müşteri verilerini Avrupa'da saklar, ancak canlı bir görüşmeyi dünya çapındaki bir ağ içinde en yakın bölgede işler ve bunun AB içinde olacağı garanti edilmez. Aldığı şey sizin sesiniz değil, karakterin bilgisayarda üretilen sesidir. Bunu istemiyorsanız o demoyu kullanmayın; sohbet ve sesli asistanlar onsuz da çalışır.
 
-Bu demo sayfalarının bazıları yüz için bunun yerine Synthesia'yı (Synthesia Limited, Birleşik Krallık) kullanır. Synthesia canlı bir görüşmeyi hangi bölgede işlediğini belirtmez; bu AB dışında olabilir. Synthesia da sizin sesinizi değil, karakterin bilgisayarla üretilmiş sesini alır. Bunu istemiyorsanız bu demo sayfalarını kullanmayın.
+Bu demo sayfalarının bazıları yüz için bunun yerine Synthesia'yı (Synthesia Limited, Birleşik Krallık) kullanır. Synthesia canlı bir görüşmeyi hangi bölgede işlediğini belirtmez; bu AB dışında olabilir. Synthesia da sizin sesinizi değil, karakterin bilgisayarla üretilmiş sesini alır. Bunu istemiyorsanız bu demo sayfalarını kullanmayın. Bir destinasyon kendi Synthesia hesabını bağladığında da aynısı geçerlidir.
 
 ## Verileri ne kadar süre saklıyoruz
 

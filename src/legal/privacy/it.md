@@ -68,6 +68,8 @@ Germania. Non è coinvolto alcun fornitore statunitense.
 
 **Concierge video sull'assistente vocale europeo (demo).** Su videobey.dm2find.ai mostriamo una seconda demo in cui parli con un personaggio IA sullo schermo. È una demo di DM2find, non l'assistente di una destinazione, ed è riservata agli adulti. La tua voce è trattata dall'assistente vocale europeo descritto in «Opzione solo UE»; la pagina non trasmette l'audio del tuo microfono all'azienda che genera il volto. Tale azienda, Beyond Presence, riceve la voce del personaggio generata al computer, che contiene le risposte e può ripetere ciò che hai chiesto, e restituisce l'immagine in movimento. La tua fotocamera non viene utilizzata. La pagina te lo comunica prima di iniziare, e nulla viene inviato finché non premi Start. In alcune pagine demo il volto è generato da Synthesia invece che da Beyond Presence, allo stesso modo: riceve la voce sintetica del personaggio, mai l'audio del tuo microfono.
 
+**Destinazioni con un proprio account Beyond Presence o Synthesia.** Una destinazione può collegare il proprio account Beyond Presence o Synthesia al concierge video su videobey.dm2find.ai. Le conversazioni sulla sua pagina sono allora responsabilità della destinazione, insieme a quella società in base all'accordo proprio della destinazione; DM2find gestisce la pagina, l'assistente vocale europeo e la ricerca per la destinazione. Come nella demo, la società che genera il volto riceve solo la voce sintetica del personaggio, mai l'audio del tuo microfono, e la tua fotocamera non viene utilizzata. Synthesia non è offerto alle destinazioni sulla nostra piattaforma sovrana europea.
+
 DM2find non conserva l'audio della dettatura. Il processo che lo gestisce
 è impostato per non conservare né l'audio né il testo ottenuto dopo una
 richiesta andata a buon fine. Le trascrizioni delle conversazioni vocali
@@ -160,7 +162,7 @@ personali.
 | ElevenLabs | Conversazioni vocali dal vivo per le destinazioni che usano l'assistente vocale standard | Stati Uniti |
 | Nuance Labs | Voce e personaggio sullo schermo nella demo del concierge video su video.dm2find.ai, come nostro responsabile del trattamento. Non usa la conversazione per addestrare i propri modelli | Stati Uniti; alcuni dei suoi fornitori trattano dati anche altrove |
 | Beyond Presence | Genera il personaggio sullo schermo nella demo del concierge video su videobey.dm2find.ai, a partire dalla voce del personaggio generata al computer. Non riceve l'audio del tuo microfono | Conserva i dati in Europa; una conversazione dal vivo può essere trattata in un'altra regione |
-| Synthesia | Genera il personaggio sullo schermo al posto di Beyond Presence in alcune pagine demo del concierge video su videobey.dm2find.ai, a partire dalla voce sintetica del personaggio. Non riceve l'audio del tuo microfono | Synthesia Limited, Londra, Regno Unito; non indica in quale regione viene trattata una conversazione dal vivo |
+| Synthesia | Genera il personaggio sullo schermo al posto di Beyond Presence in alcune pagine demo del concierge video su videobey.dm2find.ai, e per le destinazioni che collegano il proprio account Synthesia, a partire dalla voce sintetica del personaggio. Non riceve l'audio del tuo microfono | Synthesia Limited, Londra, Regno Unito; non indica in quale regione viene trattata una conversazione dal vivo |
 | OpenAI | Modelli linguistici che scrivono le risposte nella configurazione di chat standard. Usiamo diversi modelli e scegliamo il più piccolo in grado di svolgere il compito | Stati Uniti |
 | Il produttore del tuo browser | Dettatura integrata, se la usi (per esempio Google in Chrome) | Dipende dal produttore |
 | La destinazione | Riceve la conversazione come titolare del trattamento e può ricevere statistiche anonimizzate | Stabilito dalla destinazione |
@@ -197,7 +199,7 @@ La demo del concierge video è un caso a parte. Nuance Labs tratta la conversazi
 
 La demo del concierge video su videobey.dm2find.ai si avvale di Beyond Presence per il volto. Secondo la sua documentazione, Beyond Presence conserva i dati dei clienti in Europa, ma tratta una conversazione dal vivo nella regione più vicina all'interno di una rete mondiale, senza garanzia che sia nell'UE. Ciò che riceve è la voce del personaggio generata al computer, non la tua. Se non lo desideri, non usare quella demo; gli assistenti di chat e vocali funzionano anche senza.
 
-Alcune di queste pagine demo usano invece Synthesia (Synthesia Limited, Regno Unito) per il volto. Synthesia non indica in quale regione tratta una conversazione dal vivo, quindi può essere fuori dall'UE. Anche Synthesia riceve la voce sintetica del personaggio, non la tua. Se non lo desideri, non usare quelle pagine demo.
+Alcune di queste pagine demo usano invece Synthesia (Synthesia Limited, Regno Unito) per il volto. Synthesia non indica in quale regione tratta una conversazione dal vivo, quindi può essere fuori dall'UE. Anche Synthesia riceve la voce sintetica del personaggio, non la tua. Se non lo desideri, non usare quelle pagine demo. Lo stesso vale quando una destinazione ha collegato il proprio account Synthesia.
 
 ## Per quanto tempo conserviamo i dati
 
