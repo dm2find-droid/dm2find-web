@@ -2,7 +2,9 @@
 import ConnectLayout from '../../layouts/ConnectLayout.astro';
 import ConnectCodeField from '../../components/ConnectCodeField.astro';
 
-// One page for both video providers. Each destination connects the one it has an account with (or both).
+// One page for the video providers. Each destination connects the one it has an account with (or more).
+// Beyond Presence and Synthesia both draw the face on videobey.dm2find.ai: with both connected, the destination
+// chooses which face its visitors see (28-12-2026).
 const providers = [
   {
     id: 'bey',
@@ -26,9 +28,22 @@ const providers = [
     faceLabel: 'The persona of your concierge',
     note: 'Nuance Labs processes your visitors\' voice in the United States. It is therefore not available for destinations on DM2find\'s EU-sovereign platform.',
   },
+  {
+    id: 'synthesia',
+    name: 'Synthesia',
+    intro: 'A lifelike face on your concierge, drawn from your own Synthesia avatar. It must be an <strong>Interactive Avatar</strong>: an ordinary Synthesia video avatar does not work here.',
+    keySteps: [
+      'Sign in to <a href="https://app.synthesia.io/" target="_blank" rel="noopener">Synthesia</a>. Your plan must include Interactive Avatars.',
+      'Open <em>Developers → API keys</em> and create a key, for example with the name <em>DM2find</em>. Give it access to <strong>Interactive Avatars (write)</strong>; it needs no other access. Copy the key.',
+      'Choose the face. Only a personal avatar or one you made yourself (for example in <em>Avatar Builder</em>) can be used; stock avatars cannot. In Synthesia Studio open <em>Avatars</em>, open the <strong>•••</strong> menu of that avatar and choose <strong>Prepare Interactive ID</strong>. This takes about five minutes.',
+      'Reload the Avatars page and open the <strong>•••</strong> menu again. It now shows <strong>Copy Interactive ID</strong>: copy that one. Do <em>not</em> use <em>Copy ID</em>: that ID is for Synthesia videos and does not work for a live conversation.',
+    ],
+    faceLabel: 'The Interactive ID of your avatar',
+    note: 'Synthesia does not say in which region it processes a live conversation. It is therefore not available for destinations on DM2find\'s EU-sovereign platform.',
+  },
 ];
 ---
-<ConnectLayout title="Connect the video concierge" description="Give the DM2find AI Travel Concierge a face with your own Beyond Presence or Nuance Labs account.">
+<ConnectLayout title="Connect the video concierge" description="Give the DM2find AI Travel Concierge a face with your own Beyond Presence, Nuance Labs or Synthesia account.">
   <h1>Connect the video concierge</h1>
   <p class="lead">Visitors talk to your concierge face to face. The face is drawn by a video provider, on your own account there: your plan, your minutes, your choice of face. Connect the provider you have an account with.</p>
 
@@ -41,7 +56,7 @@ const providers = [
   {providers.map((p) => (
     <section class="card provider" data-provider={p.id} data-name={p.name}>
       <h2>{p.name}</h2>
-      <p class="intro">{p.intro}</p>
+      <p class="intro" set:html={p.intro} />
       {p.note && <p class="small note">{p.note}</p>}
       <p class="blocked warn" hidden></p>
       <div class="setup">
@@ -52,6 +67,12 @@ const providers = [
         <form autocomplete="off">
           <label for={`key-${p.id}`}>{p.name} API key</label>
           <input id={`key-${p.id}`} class="key" type="password" autocomplete="off" spellcheck="false" maxlength="300" placeholder="Paste the whole key" />
+          {p.id === 'synthesia' && (
+            <>
+              <label for="iid-synthesia" class="second">Interactive ID of your avatar</label>
+              <input id="iid-synthesia" class="iid" type="text" autocomplete="off" spellcheck="false" maxlength="80" placeholder="From Copy Interactive ID (not Copy ID)" />
+            </>
+          )}
           <button class="submit" type="submit">Check and connect</button>
         </form>
       </div>
@@ -59,11 +80,19 @@ const providers = [
       <div class="connection" hidden>
         <p class="summary"></p>
         <p class="warning warn" hidden></p>
-        <div class="face-row" hidden>
-          <label for={`face-${p.id}`}>{p.faceLabel}</label>
-          <select id={`face-${p.id}`} class="face"></select>
-          <button class="face-save" type="button">Use this one</button>
-        </div>
+        {p.id === 'synthesia' ? (
+          <div class="iid-row">
+            <label for="iid2-synthesia">{p.faceLabel}</label>
+            <input id="iid2-synthesia" class="iid2" type="text" autocomplete="off" spellcheck="false" maxlength="80" placeholder="From Copy Interactive ID (not Copy ID)" />
+            <button class="iid-save" type="button">Use this ID</button>
+          </div>
+        ) : (
+          <div class="face-row" hidden>
+            <label for={`face-${p.id}`}>{p.faceLabel}</label>
+            <select id={`face-${p.id}`} class="face"></select>
+            <button class="face-save" type="button">Use this one</button>
+          </div>
+        )}
         <p class="open-row" hidden><a class="open button" target="_blank" rel="noopener">Open your video concierge ↗</a></p>
         {p.id === 'nuance' && (
           <fieldset class="camera-row" hidden>
@@ -86,20 +115,30 @@ const providers = [
     </section>
   ))}
 
+  <section class="card" id="choose-face" hidden>
+    <h2>Which face do your visitors see?</h2>
+    <p class="small first">Beyond Presence and Synthesia can both give your concierge its face, on the same video page. Choose the one your visitors see. The other key stays connected, so you can switch back at any time.</p>
+    <label class="check"><input type="radio" name="use-face" value="bey" class="use-choice" /> <span>Beyond Presence</span></label>
+    <label class="check"><input type="radio" name="use-face" value="synthesia" class="use-choice" /> <span>Synthesia</span></label>
+    <button class="use-save" type="button">Use this face</button>
+    <div class="status result-use" hidden></div>
+  </section>
+
   <section class="card">
     <h2>What happens with your key</h2>
     <ul>
       <li>It goes from this page straight to DM2find's video service, which asks the provider whether the key works. A key that does not work is not stored.</li>
       <li>It is stored in DM2find's database and used for one thing: starting the face when a visitor starts a video conversation with your concierge.</li>
       <li>Nobody can read it back from this page, including you. You see only the last four characters. You can replace or remove it here at any time, and you can delete the key at the provider, which stops it everywhere at once.</li>
-      <li>If your key stops working or your minutes or credits run out, video stops for your visitors until the key works again. With Beyond Presence your concierge then keeps answering with voice only.</li>
+      <li>If your key stops working or your minutes or credits run out, video stops for your visitors until the key works again. With Beyond Presence and Synthesia your concierge then keeps answering with voice only.</li>
+      <li>Synthesia gets the Interactive ID of your avatar and the concierge's computer-generated voice, never your visitors' microphone audio. If Synthesia does not know the Interactive ID, or it is not ready yet, this page tells you after the first video conversation.</li>
       <li>The camera (Nuance Labs only) is off unless you switch it on below your key. Even then each visitor decides, and it works only on your own account: if a conversation runs on DM2find's account instead, the character does not see the visitor.</li>
     </ul>
   </section>
 </ConnectLayout>
 
 <style>
-  input[type=password], input[type=url], select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  input[type=password], input[type=url], input[type=text], select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
            background: var(--bg); color: var(--text); font: inherit; font-size: 14px; }
   input[type=password] { font-family: ui-monospace, monospace; }
   .warn { background: var(--errbg); color: var(--err); border-radius: 10px; padding: 12px 14px; }
@@ -115,6 +154,10 @@ const providers = [
   .cam-details { margin: 6px 0 0 28px; }
   .cam-details > label[for] { display: block; margin: 12px 0 4px; }
   .cam-save { margin-top: 14px; }
+  label.second { display: block; margin-top: 14px; }
+  .iid-row { margin-top: 16px; }
+  .iid-row label { display: block; margin-bottom: 4px; }
+  .iid-row button, .use-save { margin-top: 10px; }
   button.link { margin: 0; padding: 0; background: none; color: var(--accent); font-weight: 400; text-decoration: underline; text-underline-offset: 3px; }
 </style>
 
@@ -124,14 +167,17 @@ const providers = [
   interface Face { id: string; name: string }
   interface ProviderState {
     connected?: boolean; hint?: string | null; key_status?: 'ok' | 'refused' | 'no_minutes' | null; checked_at?: string | null;
-    avatar_id?: string | null; faces?: Face[]; lent?: boolean; not_ready?: '' | 'voice' | 'eu'; page?: string;
+    avatar_id?: string | null; faces?: Face[]; lent?: boolean; not_ready?: '' | 'voice' | 'eu'; page?: string; usable?: boolean;
+    face_status?: 'unknown' | 'not_ready' | null; face_checked_at?: string | null;
     camera?: 'off' | 'visitor'; camera_privacy_url?: string | null; camera_confirmed_at?: string | null;
   }
-  interface VideoResult { success: boolean; message?: string; slug?: string; name?: string; providers?: Record<string, ProviderState> }
+  interface VideoResult { success: boolean; message?: string; face_message?: string; slug?: string; name?: string; face?: 'bey' | 'synthesia'; face_choice?: string | null; providers?: Record<string, ProviderState> }
 
   const codeInput = document.getElementById('connect-code') as HTMLInputElement;
   const topStatus = document.getElementById('status') as HTMLElement;
   const cards = Array.from(document.querySelectorAll<HTMLElement>('section.provider'));
+  const chooser = document.getElementById('choose-face') as HTMLElement;
+  const FACE_NAMES: Record<string, string> = { bey: 'Beyond Presence', synthesia: 'Synthesia' };
   codeInput.value = getConnectCode();
 
   async function call(data: Record<string, unknown>): Promise<VideoResult> {
@@ -158,7 +204,9 @@ const providers = [
     const blocked = q(card, '.blocked');
     const eu = s.not_ready === 'eu';
     blocked.hidden = !eu;
-    blocked.textContent = eu ? `${name} cannot be connected for ${r.name ?? 'your destination'}: it is hosted on DM2find's EU-sovereign platform, and ${name} processes voice in the United States.` : '';
+    blocked.textContent = !eu ? '' : card.dataset.provider === 'synthesia'
+      ? `${name} cannot be connected for ${r.name ?? 'your destination'}: it is hosted on DM2find's EU-sovereign platform, and ${name} does not say in which region it processes a live conversation.`
+      : `${name} cannot be connected for ${r.name ?? 'your destination'}: it is hosted on DM2find's EU-sovereign platform, and ${name} processes voice in the United States.`;
     q(card, '.setup').hidden = eu;
     const connection = q(card, '.connection');
     connection.hidden = !s.connected;
@@ -170,12 +218,23 @@ const providers = [
     if (s.key_status === 'refused') problems.push(`${name} refused this key${when ? ' on ' + when : ''}. Create a new key there and paste it above. ${meanwhile}`);
     if (s.key_status === 'no_minutes') problems.push(`Your ${name} account had no minutes or credits left${when ? ' on ' + when : ''}. Your own account is used again as soon as it has them. ${meanwhile}`);
     if (s.not_ready === 'voice') problems.push('Your key is saved. Video starts once DM2find has set up the voice of your concierge: we will let you know.');
+    if (card.dataset.provider === 'synthesia') {
+      const fwhen = day(s.face_checked_at);
+      if (!s.avatar_id) problems.push('Enter the Interactive ID of your avatar below. Without it there is no Synthesia face.');
+      else if (s.face_status === 'unknown') problems.push(`Synthesia did not know this Interactive ID for your key${fwhen ? ' on ' + fwhen : ''}. In Synthesia Studio open Avatars, then the ••• menu of your avatar, and choose Copy Interactive ID (not Copy ID). If the menu only shows Prepare Interactive ID, choose that first and wait a few minutes. Paste the ID below.`);
+      else if (s.face_status === 'not_ready') problems.push(`Synthesia was still preparing this Interactive ID${fwhen ? ' on ' + fwhen : ''}. This usually takes a few minutes. Try a video conversation again later.`);
+      if (s.usable && r.face && r.face !== 'synthesia') problems.push(`Your visitors see the ${FACE_NAMES[r.face]} face at the moment. Choose below which face they see.`);
+    }
     const warning = q(card, '.warning');
     warning.hidden = problems.length === 0;
     warning.textContent = problems.join(' ');
+    const iid2 = card.querySelector<HTMLInputElement>('.iid2');
+    if (iid2) iid2.value = s.avatar_id ?? '';
     const faces = Array.isArray(s.faces) ? s.faces : [];
-    q(card, '.face-row').hidden = faces.length === 0;
-    const select = q<HTMLSelectElement>(card, '.face');
+    const faceRow = card.querySelector<HTMLElement>('.face-row');
+    const select = card.querySelector<HTMLSelectElement>('.face');
+    if (faceRow && select) {
+    faceRow.hidden = faces.length === 0;
     select.replaceChildren();
     if (!s.avatar_id) {
       const o = document.createElement('option');
@@ -187,6 +246,7 @@ const providers = [
       o.value = f.id; o.textContent = f.name;
       if (f.id === s.avatar_id) o.selected = true;
       select.append(o);
+    }
     }
     const camRow = card.querySelector<HTMLFieldSetElement>('.camera-row');
     if (camRow) {
@@ -201,14 +261,20 @@ const providers = [
     q(card, '.open-row').hidden = !ready;
     if (ready) q<HTMLAnchorElement>(card, '.open').href = s.page as string;
   }
-  const showAll = (r: VideoResult) => { if (r.success) for (const c of cards) showProvider(c, r); };
+  function showChooser(r: VideoResult): void {
+    const both = Boolean(r.providers?.bey?.usable && r.providers?.synthesia?.usable);
+    chooser.hidden = !both;
+    if (!both) return;
+    for (const x of Array.from(chooser.querySelectorAll<HTMLInputElement>('.use-choice'))) x.checked = x.value === (r.face ?? 'bey');
+  }
+  const showAll = (r: VideoResult) => { if (r.success) { for (const c of cards) showProvider(c, r); showChooser(r); } };
 
   async function refresh(): Promise<void> {
     const code = codeInput.value.trim();
     if (!isValidConnectCode(code)) return;
     const r = await call({ code, action: 'status' });
     if (r.success) { topStatus.hidden = true; showAll(r); }
-    else { setStatus(topStatus, 'error', 'This page could not load your destination.', r.message ?? ''); for (const c of cards) q(c, '.connection').hidden = true; }
+    else { setStatus(topStatus, 'error', 'This page could not load your destination.', r.message ?? ''); for (const c of cards) q(c, '.connection').hidden = true; chooser.hidden = true; }
   }
   void refresh();
   codeInput.addEventListener('change', () => void refresh());
@@ -220,8 +286,9 @@ const providers = [
     const button = q<HTMLButtonElement>(card, '.submit');
     const result = q(card, '.result');
     const result2 = q(card, '.result2');
-    const select = q<HTMLSelectElement>(card, '.face');
-    const faceSave = q<HTMLButtonElement>(card, '.face-save');
+    const select = card.querySelector<HTMLSelectElement>('.face');
+    const faceSave = card.querySelector<HTMLButtonElement>('.face-save');
+    const iidInput = card.querySelector<HTMLInputElement>('.iid');
     const removeBtn = q<HTMLButtonElement>(card, '.remove');
 
     q<HTMLFormElement>(card, 'form').addEventListener('submit', async (e) => {
@@ -236,16 +303,27 @@ const providers = [
         setStatus(result, 'error', `That does not look like a ${name} API key.`, 'Copy the whole key, without spaces.');
         return;
       }
+      const iid = iidInput ? iidInput.value.trim() : '';
+      if (iidInput && iid && !/^(av_)?[A-Za-z0-9_-]{1,64}$/.test(iid)) {
+        setStatus(result, 'error', 'That does not look like a Synthesia Interactive ID.', 'In Synthesia Studio open Avatars, then the ••• menu of your avatar, and choose Copy Interactive ID (not Copy ID).');
+        return;
+      }
       rememberConnectCode(code);
       button.disabled = true;
       setStatus(result, 'busy', `Checking your key with ${name}…`);
-      const r = await call({ code, action: 'save', provider, key });
+      const r = await call({ code, action: 'save', provider, key, ...(iid ? { avatar_id: iid } : {}) });
       button.disabled = false;
       if (r.success) {
         keyInput.value = '';
+        if (iidInput) iidInput.value = '';
         const n = r.providers?.[provider]?.faces?.length ?? 0;
+        const synth = provider === 'synthesia'
+          ? (r.face_message ? `${name} accepted the key, but the Interactive ID was not saved: ${r.face_message}`
+            : r.providers?.synthesia?.avatar_id ? `${name} accepted the key. Whether it knows your Interactive ID shows at the first video conversation.`
+            : `${name} accepted the key. Now enter the Interactive ID of your avatar below.`)
+          : '';
         setStatus(result, 'ok', `Connected: ${r.name ?? 'your destination'}`,
-          n > 0 ? `${name} accepted the key. Choose below how your concierge looks (${n} available).` : `${name} accepted the key.`);
+          synth || (n > 0 ? `${name} accepted the key. Choose below how your concierge looks (${n} available).` : `${name} accepted the key.`));
         result2.hidden = true;
         showAll(r);
       } else {
@@ -253,8 +331,8 @@ const providers = [
       }
     });
 
-    faceSave.addEventListener('click', async () => {
-      if (!select.value) { setStatus(result2, 'error', 'Choose one first.'); return; }
+    faceSave?.addEventListener('click', async () => {
+      if (!select || !select.value) { setStatus(result2, 'error', 'Choose one first.'); return; }
       faceSave.disabled = true;
       setStatus(result2, 'busy', 'Saving…');
       const r = await call({ code: codeInput.value.trim(), action: 'face', provider, avatar_id: select.value });
@@ -265,6 +343,21 @@ const providers = [
       } else {
         setStatus(result2, 'error', 'Not saved.', r.message ?? '');
       }
+    });
+
+    const iidSave = card.querySelector<HTMLButtonElement>('.iid-save');
+    iidSave?.addEventListener('click', async () => {
+      const v = q<HTMLInputElement>(card, '.iid2').value.trim();
+      if (!/^(av_)?[A-Za-z0-9_-]{1,64}$/.test(v)) {
+        setStatus(result2, 'error', 'That does not look like a Synthesia Interactive ID.', 'In Synthesia Studio open Avatars, then the ••• menu of your avatar, and choose Copy Interactive ID (not Copy ID).');
+        return;
+      }
+      iidSave.disabled = true;
+      setStatus(result2, 'busy', 'Saving…');
+      const r = await call({ code: codeInput.value.trim(), action: 'face', provider, avatar_id: v });
+      iidSave.disabled = false;
+      if (r.success) { showAll(r); setStatus(result2, 'ok', 'Saved.', 'New video conversations use this Interactive ID.'); }
+      else setStatus(result2, 'error', 'Not saved.', r.message ?? '');
     });
 
     const camRow = card.querySelector<HTMLFieldSetElement>('.camera-row');
@@ -317,4 +410,17 @@ const providers = [
       }
     });
   }
+
+  const useSave = chooser.querySelector('.use-save') as HTMLButtonElement;
+  const resultUse = chooser.querySelector('.result-use') as HTMLElement;
+  useSave.addEventListener('click', async () => {
+    const pick = chooser.querySelector<HTMLInputElement>('.use-choice:checked')?.value ?? '';
+    if (!pick) { setStatus(resultUse, 'error', 'Choose one first.'); return; }
+    useSave.disabled = true;
+    setStatus(resultUse, 'busy', 'Saving…');
+    const r = await call({ code: codeInput.value.trim(), action: 'use', provider: pick });
+    useSave.disabled = false;
+    if (r.success) { showAll(r); setStatus(resultUse, 'ok', 'Saved.', `New video conversations show the ${FACE_NAMES[pick]} face.`); }
+    else setStatus(resultUse, 'error', 'Not saved.', r.message ?? '');
+  });
 </script>
