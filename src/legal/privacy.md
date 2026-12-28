@@ -85,7 +85,7 @@ on our servers in Germany. The video concierge is not part of the
 
 **Destinations with their own Nuance Labs account.** A destination can connect its own Nuance Labs account to its video concierge. Conversations on that page are then the destination's responsibility, together with Nuance Labs under the destination's own agreement; DM2find runs the page and the search for the destination. Such a destination can also allow the camera. The page then shows a box, unticked, that you can tick before you start. Only if you tick it is your camera image sent to Nuance Labs during the conversation: the character can then see you and anything you show it, and Nuance Labs checks from the image whether you look under 18 (if so, the conversation ends). Nuance Labs keeps the image like the recording, for up to 30 days for safety checks, and does not use it to train its AI. The page names the destination and links to its privacy notice, and you can switch the camera off at any time. On DM2find's own demos the camera is never used.
 
-**Video concierge on the European voice assistant (demo).** At videobey.dm2find.ai we show a second demo in which you talk to an on-screen AI character. It is a DM2find demo, not a destination's assistant, and it is for adults only. Your voice is handled by the European voice assistant described under "EU-only option"; the page does not send your microphone audio to the company that draws the face. That company, Beyond Presence, receives the character's computer-generated voice, which contains the answers and can repeat what you asked, and returns the moving image. Your camera is not used. The page tells you this before you start, and nothing is sent until you press Start.
+**Video concierge on the European voice assistant (demo).** At videobey.dm2find.ai we show a second demo in which you talk to an on-screen AI character. It is a DM2find demo, not a destination's assistant, and it is for adults only. Your voice is handled by the European voice assistant described under "EU-only option"; the page does not send your microphone audio to the company that draws the face. That company, Beyond Presence, receives the character's computer-generated voice, which contains the answers and can repeat what you asked, and returns the moving image. Your camera is not used. The page tells you this before you start, and nothing is sent until you press Start. On some demo pages, Synthesia draws the face instead of Beyond Presence, in the same way: it receives the character's computer-generated voice, never your microphone audio.
 
 DM2find does not store dictation audio. The workflow that handles it is
 set not to keep the audio or the resulting text after a successful
@@ -220,6 +220,7 @@ needed to run the service. We do not sell personal data.
 | ElevenLabs          | Live voice conversations for destinations that use the standard voice assistant                                                           | United States              |
 | Nuance Labs | Voice and on-screen character in the video concierge demo at video.dm2find.ai, as our processor. Does not use the conversation to train its models | United States; some of its suppliers also process elsewhere |
 | Beyond Presence | Draws the on-screen character in the video concierge demo at videobey.dm2find.ai, from the character's computer-generated voice. Does not receive your microphone audio | Stores data in Europe; a live conversation may be processed in another region |
+| Synthesia | Draws the on-screen character instead of Beyond Presence on some demo pages of the video concierge at videobey.dm2find.ai, from the character's computer-generated voice. Does not receive your microphone audio | Synthesia Limited, London, United Kingdom; does not say in which region a live conversation is processed |
 | OpenAI              | Language models that write answers in the standard chat setup. We use several models and pick the smallest one that can do the task       | United States              |
 | Your browser vendor | Built-in dictation, if you use it (for example Google in Chrome)                                                                          | Depends on the vendor      |
 | The destination     | Receives the conversation as the data controller, and may receive anonymised statistics                                                   | Set by the destination     |
@@ -257,6 +258,8 @@ video concierge; the chat and voice assistants work without it.
 
 The video concierge demo at videobey.dm2find.ai uses Beyond Presence for the face. According to its documentation, Beyond Presence stores customer data in Europe, but handles a live conversation in the region nearest to it within a worldwide network, which is not guaranteed to be in the EU. What it receives is the character's computer-generated voice, not yours. If you do not want this, do not use that demo; the chat and voice assistants work without it.
 
+Some of those demo pages use Synthesia (Synthesia Limited, United Kingdom) for the face instead. Synthesia does not say in which region it processes a live conversation, so this may be outside the EU. It too receives the character's computer-generated voice, not yours. If you do not want this, do not use those demo pages.
+
 ## How long we keep data
 
 We keep personal data no longer than needed for the purpose it was
@@ -267,7 +270,7 @@ collected for. The periods below are the ones we apply.
 | Dictation audio                                                                     | Not stored by DM2find                                                                                          |
 | Live voice audio                                                                    | Not stored by DM2find. Audio recording is switched off at ElevenLabs.                                          |
 | Video concierge demo (audio and transcript) | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. Nuance Labs keeps recordings and transcripts for up to 30 days for safety checks and has them deleted within 60 days; a conversation flagged by its safety systems up to two years. You can ask us to request earlier deletion, or write to privacy@nuancelabs.ai |
-| Video concierge demo at videobey.dm2find.ai | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. What Beyond Presence keeps is set by its own policy |
+| Video concierge demo at videobey.dm2find.ai | Not stored by DM2find. The search questions the character sends to our servers are kept like other voice transcripts. What Beyond Presence or Synthesia keeps is set by their own policies |
 | WhatsApp voice messages (audio)                                                     | Not stored by DM2find after transcription                                                                      |
 | WhatsApp voice message transcripts                                                  | No longer than 30 days, then deleted                                                                           |
 | Chat conversations and voice transcripts, except WhatsApp voice message transcripts | As long as they are useful to improve answer quality, and no longer than 12 months, then deleted or anonymised |
@@ -322,7 +325,7 @@ aged 18 and over.
 (Autoriteit Persoonsgegevens) or to the authority in your own country.
 
 **Changes.** We will update this policy when our service or the law
-changes, and change the date below. Last updated: 19 December 2026.
+changes, and change the date below. Last updated: 28 December 2026.
 
 **Contact.** DM2find BV, Hilversum, the Netherlands. Chamber of Commerce
 89552407. Email: sales@dm2find.ai.
