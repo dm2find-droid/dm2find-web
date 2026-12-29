@@ -39,18 +39,25 @@ const providers = [
       'Reload the Avatars page and open the <strong>•••</strong> menu again. It now shows <strong>Copy Interactive ID</strong>: copy that one. Do <em>not</em> use <em>Copy ID</em>: that ID is for Synthesia videos and does not work for a live conversation.',
     ],
     faceLabel: 'The Interactive ID of your avatar',
+    idLabel: 'Interactive ID of your avatar',
+    idLabel2: 'The Interactive ID of your avatar',
+    idPlaceholder: 'From Copy Interactive ID (not Copy ID)',
     note: 'Synthesia does not say in which region it processes a live conversation. It is therefore not available for destinations on DM2find\'s EU-sovereign platform.',
   },
   {
     id: 'heygen',
     name: 'HeyGen',
-    intro: 'A live face on your concierge from HeyGen <strong>LiveAvatar</strong>, HeyGen\'s product for real-time conversations. You need a <strong>LiveAvatar</strong> API key: an ordinary HeyGen API key does not work here.',
+    intro: 'A live face on your concierge from HeyGen <strong>LiveAvatar</strong>, HeyGen\'s product for real-time conversations. You need two things from <a href="https://app.liveavatar.com/" target="_blank" rel="noopener">app.liveavatar.com</a>: an <strong>API key</strong> and the <strong>avatar ID</strong> of the face you want. An ordinary HeyGen API key or a HeyGen video avatar ID from app.heygen.com does not work here.',
     keySteps: [
-      'Sign in to <a href="https://app.liveavatar.com/" target="_blank" rel="noopener">LiveAvatar</a>. LiveAvatar has its own credits, separate from your HeyGen plan and HeyGen API credits; a live conversation uses them per minute.',
+      'Sign in to <a href="https://app.liveavatar.com/" target="_blank" rel="noopener">app.liveavatar.com</a>. LiveAvatar has its own credits, separate from your HeyGen plan and HeyGen API credits; a live conversation uses them per minute.',
       'Open <a href="https://app.liveavatar.com/developers" target="_blank" rel="noopener">Developers</a> and create an API key, for example with the name <em>DM2find</em>. Copy the key.',
-      'Paste the key below. This page then lists the faces your key may use: your own LiveAvatar avatars that are ready, and LiveAvatar\'s public ones. Choose the face of your concierge.',
+      'Still in app.liveavatar.com, open the avatar you want as the face of your concierge (one of your own, or a public one) and copy its <strong>avatar ID</strong>. It looks like <code>8ac65921-0579-4116-abe3-fb46aafcf567</code>.',
+      'Paste the API key and the avatar ID below. No avatar ID at hand? Leave it empty: after connecting, this page lists the faces your key may use, to choose from.',
     ],
     faceLabel: 'Face of your concierge',
+    idLabel: 'Avatar ID (from app.liveavatar.com)',
+    idLabel2: 'Or paste an avatar ID from app.liveavatar.com',
+    idPlaceholder: 'For example 8ac65921-0579-4116-abe3-fb46aafcf567',
     note: 'HeyGen stores its customers\' data in the United States. It is therefore not available for destinations on DM2find\'s EU-sovereign platform.',
   },
 ];
@@ -79,10 +86,10 @@ const providers = [
         <form autocomplete="off">
           <label for={`key-${p.id}`}>{p.name} API key</label>
           <input id={`key-${p.id}`} class="key" type="password" autocomplete="off" spellcheck="false" maxlength="300" placeholder="Paste the whole key" />
-          {p.id === 'synthesia' && (
+          {p.idLabel && (
             <>
-              <label for="iid-synthesia" class="second">Interactive ID of your avatar</label>
-              <input id="iid-synthesia" class="iid" type="text" autocomplete="off" spellcheck="false" maxlength="80" placeholder="From Copy Interactive ID (not Copy ID)" />
+              <label for={`iid-${p.id}`} class="second">{p.idLabel}</label>
+              <input id={`iid-${p.id}`} class="iid" type="text" autocomplete="off" spellcheck="false" maxlength="80" placeholder={p.idPlaceholder} />
             </>
           )}
           <button class="submit" type="submit">Check and connect</button>
@@ -92,17 +99,18 @@ const providers = [
       <div class="connection" hidden>
         <p class="summary"></p>
         <p class="warning warn" hidden></p>
-        {p.id === 'synthesia' ? (
-          <div class="iid-row">
-            <label for="iid2-synthesia">{p.faceLabel}</label>
-            <input id="iid2-synthesia" class="iid2" type="text" autocomplete="off" spellcheck="false" maxlength="80" placeholder="From Copy Interactive ID (not Copy ID)" />
-            <button class="iid-save" type="button">Use this ID</button>
-          </div>
-        ) : (
+        {p.id !== 'synthesia' && (
           <div class="face-row" hidden>
             <label for={`face-${p.id}`}>{p.faceLabel}</label>
             <select id={`face-${p.id}`} class="face"></select>
             <button class="face-save" type="button">Use this one</button>
+          </div>
+        )}
+        {p.idLabel2 && (
+          <div class="iid-row">
+            <label for={`iid2-${p.id}`}>{p.idLabel2}</label>
+            <input id={`iid2-${p.id}`} class="iid2" type="text" autocomplete="off" spellcheck="false" maxlength="80" placeholder={p.idPlaceholder} />
+            <button class="iid-save" type="button">Use this ID</button>
           </div>
         )}
         <p class="open-row" hidden><a class="open button" target="_blank" rel="noopener">Open your video concierge ↗</a></p>
@@ -193,6 +201,13 @@ const providers = [
   const cards = Array.from(document.querySelectorAll<HTMLElement>('section.provider'));
   const chooser = document.getElementById('choose-face') as HTMLElement;
   const FACE_NAMES: Record<string, string> = { bey: 'Beyond Presence', synthesia: 'Synthesia', heygen: 'HeyGen' };
+  // What a typed-in face ID must look like, and what to say when it does not
+  const ID_RULES: Record<string, { re: RegExp; bad: string; how: string; saved: string }> = {
+    synthesia: { re: /^(av_)?[A-Za-z0-9_-]{1,64}$/, bad: 'That does not look like a Synthesia Interactive ID.',
+      how: 'In Synthesia Studio open Avatars, then the ••• menu of your avatar, and choose Copy Interactive ID (not Copy ID).', saved: 'New video conversations use this Interactive ID.' },
+    heygen: { re: /^[A-Za-z0-9-]{8,80}$/, bad: 'That does not look like a LiveAvatar avatar ID.',
+      how: 'In app.liveavatar.com open your avatar and copy its avatar ID (not an ID from app.heygen.com).', saved: 'New video conversations use this avatar.' },
+  };
   codeInput.value = getConnectCode();
 
   async function call(data: Record<string, unknown>): Promise<VideoResult> {
@@ -244,9 +259,8 @@ const providers = [
     }
     if (card.dataset.provider === 'heygen') {
       const fwhen = day(s.face_checked_at);
-      if (!s.avatar_id && (s.faces?.length ?? 0) > 0) problems.push('Choose the face of your concierge below. Without it there is no HeyGen face.');
-      if (!s.avatar_id && (s.faces?.length ?? 0) === 0) problems.push('Your key lists no faces that are ready. Create or activate an avatar in LiveAvatar, then paste the key again to refresh the list.');
-      else if (s.face_status === 'unknown') problems.push(`HeyGen did not find this face for your key${fwhen ? ' on ' + fwhen : ''}. Paste the key again to refresh the list, and choose another face.`);
+      if (!s.avatar_id) problems.push('Choose the face of your concierge below, or paste the avatar ID from app.liveavatar.com. Without it there is no HeyGen face.');
+      else if (s.face_status === 'unknown') problems.push(`LiveAvatar did not know this avatar ID for your key${fwhen ? ' on ' + fwhen : ''}. In app.liveavatar.com open your avatar and copy its avatar ID (an ID from app.heygen.com does not work), then paste it below.`);
       if (s.usable && r.face && r.face !== 'heygen') problems.push(`Your visitors see the ${FACE_NAMES[r.face]} face at the moment. Choose below which face they see.`);
     }
     const warning = q(card, '.warning');
@@ -329,8 +343,9 @@ const providers = [
         return;
       }
       const iid = iidInput ? iidInput.value.trim() : '';
-      if (iidInput && iid && !/^(av_)?[A-Za-z0-9_-]{1,64}$/.test(iid)) {
-        setStatus(result, 'error', 'That does not look like a Synthesia Interactive ID.', 'In Synthesia Studio open Avatars, then the ••• menu of your avatar, and choose Copy Interactive ID (not Copy ID).');
+      const rule = ID_RULES[provider];
+      if (iidInput && iid && rule && !rule.re.test(iid)) {
+        setStatus(result, 'error', rule.bad, rule.how);
         return;
       }
       rememberConnectCode(code);
@@ -346,6 +361,10 @@ const providers = [
           ? (r.face_message ? `${name} accepted the key, but the Interactive ID was not saved: ${r.face_message}`
             : r.providers?.synthesia?.avatar_id ? `${name} accepted the key. Whether it knows your Interactive ID shows at the first video conversation.`
             : `${name} accepted the key. Now enter the Interactive ID of your avatar below.`)
+          : provider === 'heygen'
+          ? (r.face_message ? `${name} accepted the key, but the avatar ID was not saved: ${r.face_message}`
+            : r.providers?.heygen?.avatar_id ? `${name} accepted the key and the avatar ID. Whether LiveAvatar knows that avatar shows at the first video conversation.`
+            : `${name} accepted the key. Now choose the face below, or paste the avatar ID from app.liveavatar.com.`)
           : '';
         setStatus(result, 'ok', `Connected: ${r.name ?? 'your destination'}`,
           synth || (n > 0 ? `${name} accepted the key. Choose below how your concierge looks (${n} available).` : `${name} accepted the key.`));
@@ -373,15 +392,16 @@ const providers = [
     const iidSave = card.querySelector<HTMLButtonElement>('.iid-save');
     iidSave?.addEventListener('click', async () => {
       const v = q<HTMLInputElement>(card, '.iid2').value.trim();
-      if (!/^(av_)?[A-Za-z0-9_-]{1,64}$/.test(v)) {
-        setStatus(result2, 'error', 'That does not look like a Synthesia Interactive ID.', 'In Synthesia Studio open Avatars, then the ••• menu of your avatar, and choose Copy Interactive ID (not Copy ID).');
+      const rule = ID_RULES[provider];
+      if (rule && !rule.re.test(v)) {
+        setStatus(result2, 'error', rule.bad, rule.how);
         return;
       }
       iidSave.disabled = true;
       setStatus(result2, 'busy', 'Saving…');
       const r = await call({ code: codeInput.value.trim(), action: 'face', provider, avatar_id: v });
       iidSave.disabled = false;
-      if (r.success) { showAll(r); setStatus(result2, 'ok', 'Saved.', 'New video conversations use this Interactive ID.'); }
+      if (r.success) { showAll(r); setStatus(result2, 'ok', 'Saved.', ID_RULES[provider]?.saved ?? 'Saved.'); }
       else setStatus(result2, 'error', 'Not saved.', r.message ?? '');
     });
 
