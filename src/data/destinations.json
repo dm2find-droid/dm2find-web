@@ -19159,6 +19159,50 @@
     "euTenantId": "sonderjylland-eu"
   },
   {
+    "slug": "st-maarten",
+    "name": {
+      "en": "St. Maarten"
+    },
+    "country": "SX",
+    "countryName": "Sint Maarten",
+    "region": null,
+    "tenantId": "sintmaarten-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/sintmaarten-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "golf": 1,
+      "events": 45,
+      "swimming": 11,
+      "attractions": 66,
+      "restaurants": 230
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://www.vacationstmaarten.com/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      18.0237,
+      -63.0458
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/vacationstmaarten.jpg",
+    "brandColor": "#0B5FA5",
+    "calendarUrl": "https://www.vacationstmaarten.com/events/",
+    "voiceAgentId": null,
+    "euTenantId": "sintmaarten-eu"
+  },
+  {
     "slug": "steenwijk",
     "name": {
       "en": "Steenwijk Vestingstad"
