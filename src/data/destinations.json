@@ -18462,6 +18462,51 @@
     "euTenantId": "santiagodecompostela-eu"
   },
   {
+    "slug": "santorini",
+    "name": {
+      "en": "Santorini"
+    },
+    "country": "GR",
+    "countryName": "Greece",
+    "region": null,
+    "tenantId": "santorini-eu",
+    "voiceId": null,
+    "chatUrl": "https://chat.dm2find.ai/santorini-eu",
+    "provenance": "preview",
+    "dataSource": null,
+    "status": "live",
+    "channels": [
+      "webchat",
+      "voice"
+    ],
+    "languages": [],
+    "inventory": {
+      "events": 21,
+      "trails": 5,
+      "swimming": 15,
+      "districts": 20,
+      "attractions": 113,
+      "restaurants": 608
+    },
+    "enrichments": [],
+    "sampleQuestions": {},
+    "dtFeed": false,
+    "website": "https://santorini.gr/",
+    "dmo": {
+      "name": null,
+      "claimed": false
+    },
+    "coords": [
+      36.4169,
+      25.432
+    ],
+    "logo": "https://supabase.dm2find.ai/storage/v1/object/public/assets/venues/santorini-theone.jpg",
+    "brandColor": "#3B8CCB",
+    "calendarUrl": "https://santorini.gr/events/",
+    "voiceAgentId": null,
+    "euTenantId": "santorini-eu"
+  },
+  {
     "slug": "sapporo",
     "name": {
       "en": "Sapporo"
