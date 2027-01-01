@@ -24,8 +24,7 @@ const country = countryName(locale, d.country, d.countryName);
 
 /* EU-first. A destination with a European tenant opens THAT chat: the page
    must deliver what the badge promises. The international tenant stays
-   reachable one click away, because it has features the EU chain does not
-   (photo recognition runs on a non-EU model). */
+   reachable one click away for visitors who prefer it. */
 const eu = !!d.euTenantId;
 const chatUrl = eu ? `https://chat.dm2find.ai/${d.euTenantId}` : d.chatUrl;
 /* Voice on the EU chain only when the tenant export says so (src/data/eu-voice.json):

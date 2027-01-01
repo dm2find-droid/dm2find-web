@@ -40,6 +40,7 @@ const chain = [
   { k: 'Built',          who: 'DM2find',                  where: 'the Netherlands', eu: true },
   { k: 'Hosting',        who: 'Our own servers — app, workflows and database, self-hosted', where: 'Germany', eu: true },
   { k: 'Language model', who: 'Mistral',                  where: 'Paris',           eu: true },
+  { k: 'Photos',         who: 'Mistral',                  where: 'Paris',           eu: true },
   { k: 'Web search',     who: 'Mistral',                  where: 'Paris',           eu: true },
   { k: 'Event emails',   who: 'Scaleway',                 where: 'Paris',           eu: true },
   { k: 'Tourism data',   who: andList(euSources),         where: 'EU open data',    eu: true },
@@ -196,8 +197,8 @@ const chain = [
         <p class="mt-4 text-sm text-(--color-ink-2)">
           Every destination already runs on our own servers in Germany. For EU destinations, everything
           the question touches on its way to an answer stays in Europe as well — every link in the list,
-          voice included. The international edition, with US AI and extras such as photo recognition,
-          is available on request.
+          voice and photo recognition included. The international edition, with US AI, is available on
+          request.
         </p>
         {/* Nieuw venster, expliciet: linkAttrs() en het vangnet in Base houden
             chat.dm2find.ai bewust in hetzelfde tabblad, maar hier moet de
