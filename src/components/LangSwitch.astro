@@ -11,7 +11,7 @@ const { locale, basePath, label } = Astro.props;
     </svg>
     {locale.toUpperCase()}
   </button>
-  <div hidden class="absolute right-0 z-50 mt-1 min-w-[9rem] overflow-hidden rounded-xl border border-(--color-line) bg-white py-1 shadow-lg">
+  <div hidden class="absolute right-0 z-50 mt-1 min-w-[9rem] max-h-[70vh] overflow-y-auto rounded-xl border border-(--color-line) bg-white py-1 shadow-lg">
     {LOCALES.map(l => (
       <a href={localeHref(l, basePath)} hreflang={langTag(l)} lang={langTag(l)}
          class={`block px-3 py-2 text-sm ${l === locale ? 'font-semibold text-(--color-pine)' : 'text-(--color-ink-2) hover:bg-(--color-paper-2)'}`}>

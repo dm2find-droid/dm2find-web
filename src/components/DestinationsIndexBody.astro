@@ -44,7 +44,13 @@ const nationals = Object.entries(countryConcierges as Record<string, any>)
    's-Hertogenbosch. Region and country are included because people search
    "normandie" or "tirol" as often as they search a town. */
 const fold = (s: string) => (s ?? '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
-const key = (d: any) => [d.name.en, d.region, d.countryName, d.slug].filter(Boolean).map(fold).join(' ');
+const key = (d: any) => [d.name.en, d.region, d.countryName, countryName(locale, d.country, d.countryName), d.slug].filter(Boolean).map(fold).join(' ');
+
+/* The filter shows country names in the page's language; data-v stays the
+   English name from the data, because the script compares on that. */
+const chips = countries
+  .map(v => ({ v, label: countryName(locale, all.find(d => d.countryName === v)?.country ?? '', v) }))
+  .sort((a, b) => a.label.localeCompare(b.label, locale));
 ---
 <section class="mx-auto max-w-6xl px-5 py-12">
   <h1 class="h-display">{_('index.title')}</h1>
@@ -67,7 +73,7 @@ const key = (d: any) => [d.name.en, d.region, d.countryName, d.slug].filter(Bool
       <span class="w-24 pt-2 text-xs font-bold tracking-widest text-(--color-ink-3) uppercase">{_('index.country')}</span>
       <div class="flex flex-1 flex-wrap gap-1.5">
         <button class="f-chip" data-k="country" data-v="All">{_('index.all')}</button>
-        {countries.map(c => <button class="f-chip" data-k="country" data-v={c}>{c}</button>)}
+        {chips.map(c => <button class="f-chip" data-k="country" data-v={c.v}>{c.label}</button>)}
       </div>
     </div>
     <div class="flex flex-wrap items-start gap-2 border-b border-(--color-line-2) py-3">

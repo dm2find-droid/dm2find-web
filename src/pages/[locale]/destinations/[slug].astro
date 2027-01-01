@@ -4,7 +4,7 @@
 import Base from '../../../layouts/Base.astro';
 import DestinationBody from '../../../components/DestinationBody.astro';
 import { destinationProps } from '../../../lib/pageData';
-import { t, langTag, LOCALES, DEFAULT_LOCALE, type Locale } from '../../../i18n/ui';
+import { t, countryName, langTag, LOCALES, DEFAULT_LOCALE, type Locale } from '../../../i18n/ui';
 
 export async function getStaticPaths() {
   const rows = await destinationProps();
@@ -27,7 +27,7 @@ const jsonLd = {
 ---
 <Base title={_('dest.title', { place: d.name.en })} angle="traveller" jsonLd={jsonLd}
       description={official
-        ? _('dest.meta.official', { place: d.name.en, country: d.countryName, source: source?.name ?? '' })
+        ? _('dest.meta.official', { place: d.name.en, country: countryName(locale as Locale, d.country, d.countryName), source: source?.name ?? '' })
         : _('dest.meta.preview', { place: d.name.en })}>
   <DestinationBody d={d} source={source} siblings={siblings} curatedCount={curatedCount} locale={locale} />
 </Base>

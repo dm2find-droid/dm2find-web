@@ -66,6 +66,9 @@ const TEMPLATES: Template[] = [
       zh: '{name}这个周末有什么活动？',
       ja: '今週末、{name}では何がありますか？',
       ko: '이번 주말 {name}에서 뭘 할 수 있나요?',
+      hr: "{name}: što se događa ovog vikenda?",
+      pt: "O que há em {name} este fim de semana?",
+      el: "Τι γίνεται αυτό το Σαββατοκύριακο στην περιοχή {name};",
     },
   },
   {
@@ -82,6 +85,9 @@ const TEMPLATES: Template[] = [
       zh: '今晚在哪吃饭？想避开游客街区',
       ja: '今夜の食事、観光客の多い通りを外して',
       ko: '오늘 저녁 식사, 관광객 많은 거리 말고',
+      hr: "Gdje večerati večeras, daleko od turističkih ulica?",
+      pt: "Onde jantar hoje, longe das ruas turísticas?",
+      el: "Πού να φάω απόψε, μακριά από τους τουριστικούς δρόμους;",
     },
   },
   {
@@ -116,6 +122,9 @@ const TEMPLATES: Template[] = [
       zh: '{name}附近 2 小时的骑行路线？',
       ja: '{name}周辺で 2 時間のサイクリングコースは？',
       ko: '{name} 근처 2시간 자전거 코스는?',
+      hr: "{name}: dvosatna biciklistička ruta u blizini?",
+      pt: "Um passeio de bicicleta de 2 horas perto de {name}?",
+      el: "Ποδηλατική διαδρομή 2 ωρών κοντά στην περιοχή {name};",
     },
   },
   {
@@ -132,6 +141,9 @@ const TEMPLATES: Template[] = [
       zh: '{name}附近 2 小时的徒步路线？',
       ja: '{name}周辺で 2 時間の散策コースは？',
       ko: '{name} 근처 2시간 걷기 코스는?',
+      hr: "{name}: dvosatna šetnja u blizini?",
+      pt: "Uma caminhada de 2 horas perto de {name}?",
+      el: "Περίπατος 2 ωρών κοντά στην περιοχή {name};",
     },
   },
   {
@@ -148,6 +160,9 @@ const TEMPLATES: Template[] = [
       zh: '住在哪个城区比较好？',
       ja: 'どの地区に泊まるのがいいですか？',
       ko: '어느 동네에 묵는 게 좋을까요?',
+      hr: "U kojoj je četvrti najbolje odsjesti?",
+      pt: "Em que bairro devo ficar?",
+      el: "Σε ποια γειτονιά να μείνω;",
     },
   },
   {
@@ -164,6 +179,9 @@ const TEMPLATES: Template[] = [
       zh: '预订明天 19:30 两人的餐位',
       ja: '明日 19:30 に 2 名でテーブルを予約',
       ko: '내일 저녁 7시 30분 2인 테이블 예약',
+      hr: "Rezerviraj stol za dvoje sutra u 19:30",
+      pt: "Reservar uma mesa para dois amanhã às 19h30",
+      el: "Κράτηση τραπεζιού για δύο αύριο στις 19:30",
     },
   },
   {
@@ -187,6 +205,9 @@ const TEMPLATES: Template[] = [
       zh: '{name}附近哪里可以游泳？',
       ja: '{name}の近くで泳げる場所は？',
       ko: '{name} 근처에서 수영할 만한 곳은?',
+      hr: "{name}: gdje se mogu kupati u blizini?",
+      pt: "Onde posso nadar perto de {name}?",
+      el: "Πού μπορώ να κολυμπήσω κοντά στην περιοχή {name};",
     },
   },
   {
@@ -203,6 +224,9 @@ const TEMPLATES: Template[] = [
       zh: '周六上午还有空的开球时间吗？',
       ja: '土曜の午前にスタート時間の空きはありますか？',
       ko: '토요일 오전에 티타임 남아 있나요?',
+      hr: "Ima li slobodnih termina za golf u subotu ujutro?",
+      pt: "Há um tee time livre no sábado de manhã?",
+      el: "Υπάρχει ελεύθερο tee time για γκολφ το Σάββατο το πρωί;",
     },
   },
   {
@@ -219,6 +243,9 @@ const TEMPLATES: Template[] = [
       zh: '下雨天有适合孩子的活动吗？',
       ja: '雨の日に子ども向けのものはありますか？',
       ko: '비 오는 날 아이와 갈 만한 곳이 있나요?',
+      hr: "Nešto za djecu za kišnog dana?",
+      pt: "Algo para crianças num dia de chuva?",
+      el: "Κάτι για παιδιά μια βροχερή μέρα;",
     },
   },
   {
@@ -235,6 +262,9 @@ const TEMPLATES: Template[] = [
       zh: '只有一天的话，值得看什么？',
       ja: '1 日しかない場合、何を見るべきですか？',
       ko: '하루밖에 없다면 뭘 봐야 할까요?',
+      hr: "Što vidjeti ako imam samo jedan dan?",
+      pt: "O que vale a pena ver se só tiver um dia?",
+      el: "Τι αξίζει να δω αν έχω μόνο μία μέρα;",
     },
   },
   {
@@ -251,6 +281,9 @@ const TEMPLATES: Template[] = [
       zh: '{name}附近 10 公里以内的徒步路线',
       ja: '{name}周辺の 10 km 以内の散策コース',
       ko: '{name} 근처 10km 이내 걷기 코스',
+      hr: "{name}: pješačka ruta u blizini, kraća od 10 km",
+      pt: "Um percurso a pé perto de {name}, com menos de 10 km",
+      el: "Πεζοπορία κοντά στην περιοχή {name}, κάτω από 10 km",
     },
   },
   {
@@ -267,6 +300,9 @@ const TEMPLATES: Template[] = [
       zh: '现在营业，无麸质',
       ja: 'いま営業中、グルテンフリー',
       ko: '지금 영업 중, 글루텐 프리',
+      hr: "Otvoreno sada, bez glutena",
+      pt: "Aberto agora, sem glúten",
+      el: "Ανοιχτά τώρα, χωρίς γλουτένη",
     },
   },
 ];
@@ -282,6 +318,9 @@ const PASS_QUESTION: Record<string, string> = {
   zh: '两天的话，{pass}值得买吗？',
   ja: '2 日間なら {pass} は元が取れますか？',
   ko: '이틀이라면 {pass}는 살 만한가요?',
+  hr: "Isplati li se {pass} za dva dana?",
+  pt: "O {pass} compensa para dois dias?",
+  el: "Αξίζει το {pass} για δύο μέρες;",
 };
 
 /** De vorm die dit van een bestemmingsrecord nodig heeft. Bewust smal. */
